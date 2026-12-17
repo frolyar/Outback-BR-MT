@@ -16,6 +16,7 @@
 	</romid>
 
 	<include>32BITBASE</include>
+	<scaling name="Temp_C_SR" units="°C" toexpr="x" frexpr="x" format="%.0f" min="-40" max="150" inc="1" storagetype="float" endian="big"/>
 	<scaling name="Multiplier_U8_SR" units="multiplier" toexpr="x*0.0078125" frexpr="x/0.0078125" format="%.3f" min="0" max="2" inc="0.01" storagetype="uint8" endian="big"/>
 	<scaling name="Multiplier_U16_488_SR" units="multiplier" toexpr="x*0.0004882813" frexpr="x/0.0004882813" format="%.4f" min="0" max="32" inc="0.01" storagetype="uint16" endian="big"/>
 	<scaling name="Offset_U16_305_SR" units="offset" toexpr="x*0.00003051758-1" frexpr="(x+1)/0.00003051758" format="%.4f" min="-1" max="1" inc="0.001" storagetype="uint16" endian="big"/>
@@ -38,6 +39,24 @@
 	<scaling name="Knock_Noise_Float_SR" units="volts/raw" toexpr="x" frexpr="x" format="%.3f" min="-100" max="2000" inc="0.1" storagetype="float" endian="big"/>
 	<scaling name="Load_Comp_U8_SR" units="multiplier" toexpr="x*0.00390625+0.5" frexpr="(x-0.5)/0.00390625" format="%.4f" min="0.5" max="1.5" inc="0.004" storagetype="uint8" endian="big"/>
 	<scaling name="Percent_U8_255_SR" units="%" toexpr="x*0.3921568" frexpr="x/0.3921568" format="%.1f" min="0" max="100" inc="0.4" storagetype="uint8" endian="big"/>
+	<scaling name="Multiplier_U16_390_SR" units="multiplier" toexpr="x*0.00390625" frexpr="x/0.00390625" format="%.3f" min="0" max="256" inc="0.01" storagetype="uint16" endian="big"/>
+	<scaling name="Multiplier_U16_305_100_SR" units="%" toexpr="x*0.003051758" frexpr="x/0.003051758" format="%.2f" min="0" max="200" inc="0.1" storagetype="uint16" endian="big"/>
+	<scaling name="Multiplier_U16_762_SR" units="multiplier" toexpr="x*0.00007629395" frexpr="x/0.00007629395" format="%.4f" min="0" max="5" inc="0.001" storagetype="uint16" endian="big"/>
+	<scaling name="Multiplier_U16_457_SR" units="multiplier" toexpr="x*0.004577637" frexpr="x/0.004577637" format="%.3f" min="0" max="300" inc="0.1" storagetype="uint16" endian="big"/>
+	<scaling name="Multiplier_U16_061_SR" units="multiplier" toexpr="x*0.00006103516" frexpr="x/0.00006103516" format="%.4f" min="0" max="4" inc="0.001" storagetype="uint16" endian="big"/>
+	<scaling name="Multiplier_U16_152_SR" units="multiplier" toexpr="x*0.00001525879" frexpr="x/0.00001525879" format="%.5f" min="0" max="1" inc="0.001" storagetype="uint16" endian="big"/>
+	<scaling name="Multiplier_U16_012_SR" units="multiplier" toexpr="x*0.0001220703" frexpr="x/0.0001220703" format="%.4f" min="0" max="8" inc="0.001" storagetype="uint16" endian="big"/>
+	<scaling name="Offset_U16_16_SR" units="offset" toexpr="x*0.0004882813-16" frexpr="(x+16)/0.0004882813" format="%.4f" min="-16" max="16" inc="0.01" storagetype="uint16" endian="big"/>
+	<scaling name="Offset_U8_05_SR" units="offset" toexpr="x*0.00390625-0.5" frexpr="(x+0.5)/0.00390625" format="%.4f" min="-0.5" max="0.5" inc="0.01" storagetype="uint8" endian="big"/>
+	<scaling name="Throttle_Pct_U16_SR" units="%" toexpr="x*0.001907349" frexpr="x/0.001907349" format="%.2f" min="0" max="125" inc="0.1" storagetype="uint16" endian="big"/>
+	<scaling name="Fuel_IPW_U16_8_SR" units="us" toexpr="x*8" frexpr="x/8" format="%.0f" min="0" max="524280" inc="8" storagetype="uint16" endian="big"/>
+	<scaling name="Comp_U16_1000_SR" units="value" toexpr="x*0.03051758-1000" frexpr="(x+1000)/0.03051758" format="%.2f" min="-1000" max="1000" inc="1" storagetype="uint16" endian="big"/>
+	<scaling name="Comp_U16_100_SR" units="value" toexpr="x*0.003051758-100" frexpr="(x+100)/0.003051758" format="%.3f" min="-100" max="100" inc="0.1" storagetype="uint16" endian="big"/>
+	<scaling name="Comp_U16_320_SR" units="value" toexpr="x*0.009765625-320" frexpr="(x+320)/0.009765625" format="%.2f" min="-320" max="320" inc="0.5" storagetype="uint16" endian="big"/>
+	<scaling name="Base_Enrich_U8_02_SR" units="value" toexpr="x*0.2" frexpr="x/0.2" format="%.1f" min="0" max="51" inc="0.2" storagetype="uint8" endian="big"/>
+	<scaling name="Fuel_Consumption_Corr_SR" units="multiplier" toexpr="x" frexpr="x" format="%.3f" min="0.1" max="5.0" inc="0.01" storagetype="float" endian="big"/>
+	<scaling name="Throttle_Angle_Idle_SR" units="degrees" toexpr="x*0.007629395-62.5" frexpr="(x+62.5)/0.007629395" format="%.2f" min="-62.5" max="437.5" inc="0.1" storagetype="uint16" endian="big"/>
+	<scaling name="AF3_Adder_U16_SR" units="offset" toexpr="x*0.0000009536743-0.03125" frexpr="(x+0.03125)/0.0000009536743" format="%.5f" min="-0.03125" max="0.03125" inc="0.0001" storagetype="uint16" endian="big"/>
 
 
 	<table name="Rear O2 Compensation" category="ALPHA - Fueling - Closed Loop" address="3083c" type="2D" scaling="A/FLearning#1Limits(%)">
@@ -487,8 +506,9 @@
 	<table name="A/F Learning #1 Airflow Ranges" address="c7fc0">
 	</table>
 
-	<table name="MAF Limit (Maximum)" address="c3e58">
-	</table>
+	<table name="MAF Limit (Maximum)" address="c3e58"/>
+	
+	<table name="MAF Adder (CPC Multiplier)" address="c3e64"/>
 
 	<table name="MAF Sensor Scaling" address="d3118">
 		<table name="MAF sensor" address="d3058" elements="48"/>
@@ -502,8 +522,8 @@
 	<table name="Engine Load Limit (Maximum)" address="226ec">
 	</table>
 
-	<table name="Engine Load Limit B Maximum (RPM)" address="cfe88">
-		<table name="Engine Speed" address="cfe80"/>
+	<table name="Engine Load Limit B Maximum (RPM)" category="Mass Airflow / Engine Load" address="cfe88" type="2D" scaling="Multiplier_U16_488_SR">
+		<table name="Engine Speed" address="cfe80" type="Y Axis" elements="2" scaling="Float_Raw_SR"/>
 	</table>
 
 	<table name="Engine Load Compensation A (MP)" address="c49bc">
@@ -1233,51 +1253,51 @@
 	
 		<!-- ================= IDLE CONTROL (ХОЛОСТОЙ ХОД И ПРОГРЕВ) ================= -->
 	<table name="Idle Airflow Min Target Base A (ECT)" category="Idle Control - Added" address="d044a" type="2D" scaling="Airflow_g_sec_SR">
-		<table name="Coolant Temperature" address="d0188" type="Y Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="d0188" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="Idle Airflow Min Target Base B (ECT)" category="Idle Control - Added" address="d046a" type="2D" scaling="Airflow_g_sec_SR">
-		<table name="Coolant Temperature" address="d0188" type="Y Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="d0188" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="Idle Airflow Min Target Base C (ECT)" category="Idle Control - Added" address="d048a" type="2D" scaling="Airflow_g_sec_SR">
-		<table name="Coolant Temperature" address="d0188" type="Y Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="d0188" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="Idle Airflow Min Target Base D (ECT)" category="Idle Control - Added" address="d04aa" type="2D" scaling="Airflow_g_sec_SR">
-		<table name="Coolant Temperature" address="d0188" type="Y Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="d0188" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="Idle Airflow Min Target Base E (ECT)" category="Idle Control - Added" address="d04ca" type="2D" scaling="Airflow_g_sec_SR">
-		<table name="Coolant Temperature" address="d0188" type="Y Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="d0188" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="Idle Airflow Min Target Base F (ECT)" category="Idle Control - Added" address="d04ea" type="2D" scaling="Airflow_g_sec_SR">
-		<table name="Coolant Temperature" address="d0188" type="Y Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="d0188" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="Idle Airflow Min Target Decel Adder (Veh. Speed)" category="Idle Control - Added" address="d05d0" type="2D" scaling="Airflow_g_sec_SR">
-		<table name="Vehicle Speed" address="d05ac" type="Y Axis" elements="9" scaling="VehicleSpeed(km/h)"/>
+		<table name="Vehicle Speed" address="d05ac" type="Y Axis" elements="9" scaling="Float_Raw_SR"/>
 	</table>
 
 	<table name="Idle Airflow Min Target Adder A (ECT)" category="Idle Control - Added" address="d0916" type="2D" scaling="Airflow_g_sec_SR">
-		<table name="Coolant Temperature" address="d0188" type="Y Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="d0188" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="Idle Airflow Min Target Adder B (ECT)" category="Idle Control - Added" address="d0936" type="2D" scaling="Airflow_g_sec_SR">
-		<table name="Coolant Temperature" address="d0188" type="Y Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="d0188" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="Idle Airflow Min Target Adder C (ECT)" category="Idle Control - Added" address="d0956" type="2D" scaling="Airflow_g_sec_SR">
-		<table name="Coolant Temperature" address="d0188" type="Y Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="d0188" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="Idle Airflow Min Target Adder D (ECT)" category="Idle Control - Added" address="d0976" type="2D" scaling="Airflow_g_sec_SR">
-		<table name="Coolant Temperature" address="d0188" type="Y Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="d0188" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="Cranking Idle Air Initial Position (ECT)" category="Idle Control - Added" address="d0c70" type="2D" scaling="Airflow_g_sec_SR">
-		<table name="Coolant Temperature" address="d0188" type="Y Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="d0188" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
 	</table>
 
 	<!-- ================= DBW / TORQUE (ДРОССЕЛЬ И МОМЕНТ) ================= -->
@@ -1324,36 +1344,36 @@
 	</table>
 
 	<table name="Post-Start / Warmup Timing Compensation A (ECT)" category="Ignition - Added" address="cd32c" type="2D" scaling="Timing_Deg_SR">
-		<table name="Coolant Temperature" address="cd1e0" type="Y Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="cd1e0" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="Post-Start / Warmup Timing Compensation B (ECT)" category="Ignition - Added" address="cd33c" type="2D" scaling="Timing_Deg_SR">
-		<table name="Coolant Temperature" address="cd1e0" type="Y Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="cd1e0" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="Idle / Warmup Base Timing A (ECT)" category="Ignition - Added" address="cd4cd" type="2D" scaling="Timing_Deg_SR">
-		<table name="Coolant Temperature" address="cd1e0" type="Y Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="cd1e0" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="Catalyst Warmup Timing Retard A (ECT)" category="Ignition - Added" address="cd53d" type="2D" scaling="Timing_Deg_SR">
-		<table name="Coolant Temperature" address="cd220" type="Y Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="cd220" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="Catalyst Warmup Timing Retard B (ECT)" category="Ignition - Added" address="cd54d" type="2D" scaling="Timing_Deg_SR">
-		<table name="Coolant Temperature" address="cd220" type="Y Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="cd220" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="Catalyst Warmup Timing Retard C (ECT)" category="Ignition - Added" address="cd56d" type="2D" scaling="Timing_Deg_SR">
-		<table name="Coolant Temperature" address="cd1e0" type="Y Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="cd1e0" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="Timing Compensation Per Cylinder F (ECT/Load)" category="Ignition - Added" address="cf048" type="3D" scaling="Timing_Deg_SR">
-		<table name="Coolant Temperature" address="cf000" type="X Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="cf000" type="X Axis" elements="16" scaling="Temp_C_SR"/>
 		<table name="Engine Load" address="cf040" type="Y Axis" elements="2" scaling="EngineLoad(g/rev)"/>
 	</table>
 
 	<table name="Timing Compensation Per Cylinder G (ECT/Load)" category="Ignition - Added" address="cf0a8" type="3D" scaling="Timing_Deg_SR">
-		<table name="Coolant Temperature" address="cd1e0" type="X Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="cd1e0" type="X Axis" elements="16" scaling="Temp_C_SR"/>
 		<table name="Engine Load" address="cf0a0" type="Y Axis" elements="2" scaling="EngineLoad(g/rev)"/>
 	</table>
 
@@ -1379,47 +1399,47 @@
 	</table>
 	<!-- ================= FUELING: CRANKING &amp; WARMUP (ПУСК И ПРОГРЕВ) ================= -->
 	<table name="Cranking Fuel Decay / Multiplier A (ECT)" category="Fueling - Cranking Added" address="c855c" type="2D" scaling="Multiplier_U8_SR">
-		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="Cranking Fuel Decay / Multiplier B (ECT)" category="Fueling - Cranking Added" address="c8619" type="2D" scaling="Multiplier_U8_SR">
-		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="Cranking Fuel Decay / Multiplier C (ECT)" category="Fueling - Cranking Added" address="c8629" type="2D" scaling="Multiplier_U8_SR">
-		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="Cranking Fuel Decay / Multiplier D (ECT)" category="Fueling - Cranking Added" address="c86b2" type="2D" scaling="Multiplier_U8_SR">
-		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="Post-Start Enrichment Initial A (ECT)" category="Fueling - Cranking Added" address="c8e62" type="2D" scaling="Multiplier_U16_SR">
-		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="Post-Start Enrichment Initial B (ECT)" category="Fueling - Cranking Added" address="c8e82" type="2D" scaling="Multiplier_U16_SR">
-		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="Post-Start Enrichment Initial C (ECT)" category="Fueling - Cranking Added" address="c8ea2" type="2D" scaling="Multiplier_U16_SR">
-		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="Post-Start Enrichment Initial D (ECT)" category="Fueling - Cranking Added" address="c8ec2" type="2D" scaling="Multiplier_U16_SR">
-		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="Warmup Enrichment A (ECT)" category="Fueling - Cranking Added" address="c90c2" type="2D" scaling="Multiplier_U16_488_SR">
-		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="Warmup Enrichment B (ECT)" category="Fueling - Cranking Added" address="c90e2" type="2D" scaling="Multiplier_U16_488_SR">
-		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="Warmup Enrichment C (ECT)" category="Fueling - Cranking Added" address="c9102" type="2D" scaling="Multiplier_U16_488_SR">
-		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="Warmup Enrichment Multiplier (RPM)" category="Fueling - Cranking Added" address="c9174" type="2D" scaling="Multiplier_U16_488_SR">
@@ -1427,30 +1447,30 @@
 	</table>
 
 	<table name="Cranking Fuel IPW Compensation C (RPM/ECT)" category="Fueling - Cranking Added" address="ca8fc" type="3D" scaling="Multiplier_U8_SR">
-		<table name="Engine Speed" address="ca8cc" type="X Axis" elements="5" scaling="RPM"/>
-		<table name="Coolant Temperature" address="ca8e0" type="Y Axis" elements="7" scaling="Temp"/>
+		<table name="Engine Speed" address="ca8cc" type="X Axis" elements="5" scaling="Float_Raw_SR"/>
+		<table name="Coolant Temperature" address="ca8e0" type="Y Axis" elements="7" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="Cranking Fuel IPW Compensation D (RPM/ECT)" category="Fueling - Cranking Added" address="ca9ac" type="3D" scaling="Multiplier_U8_SR">
-		<table name="Engine Speed" address="ca974" type="X Axis" elements="5" scaling="RPM"/>
-		<table name="Coolant Temperature" address="ca988" type="Y Axis" elements="9" scaling="Temp"/>
+		<table name="Engine Speed" address="ca974" type="X Axis" elements="5" scaling="Float_Raw_SR"/>
+		<table name="Coolant Temperature" address="ca988" type="Y Axis" elements="9" scaling="Temp_C_SR"/>
 	</table>
-
+	
 	<!-- ================= FUELING: TIP-IN &amp; ACCELERATION (УСКОРИТЕЛЬНЫЙ НАСОС) ================= -->
 	<table name="Tip-in Enrichment Delay (ECT)" category="Fueling - Tip-in Added" address="ca300" type="2D" scaling="U16_Raw_SR">
-		<table name="Coolant Temperature" address="c83dc" type="Y Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="c83dc" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="Tip-in Enrichment Threshold A (ECT)" category="Fueling - Tip-in Added" address="ca360" type="2D" scaling="Multiplier_U16_SR">
-		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="Tip-in Enrichment RPM Limit A (ECT)" category="Fueling - Tip-in Added" address="ca380" type="2D" scaling="RPM_U16_195_SR">
-		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="Tip-in Enrichment RPM Limit B (ECT)" category="Fueling - Tip-in Added" address="ca3a0" type="2D" scaling="RPM_U16_195_SR">
-		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="Tip-in Enrichment Throttle Adder A" category="Fueling - Tip-in Added" address="ca3d8" type="2D" scaling="RPM_U16_195_SR">
@@ -1462,28 +1482,28 @@
 	</table>
 
 	<table name="Tip-in Enrichment Minimum RPM (ECT)" category="Fueling - Tip-in Added" address="ca48c" type="2D" scaling="RPM_U16_195_SR">
-		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="Tip-in Enrichment Compensation E (ECT)" category="Fueling - Tip-in Added" address="ca574" type="2D" scaling="Float_Raw_SR">
-		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
 	</table>
 
 	<!-- ================= FUELING: CL/OL &amp; OVERRUN (ЗАКРЫТЫЙ ЦИКЛ И ПХХ) ================= -->
 	<table name="Overrun Fueling RPM Resume Threshold A (ECT)" category="Fueling - CL/OL &amp; Overrun Added" address="c9c5e" type="2D" scaling="Multiplier_U16_305_SR">
-		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="Overrun Fueling RPM Resume Threshold B (ECT)" category="Fueling - CL/OL &amp; Overrun Added" address="c9c7e" type="2D" scaling="Multiplier_U16_305_SR">
-		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="CL Fueling Target Compensation E (ECT)" category="Fueling - CL/OL &amp; Overrun Added" address="c9d90" type="2D" scaling="Float_Raw_SR">
-		<table name="Coolant Temperature" address="c9d4c" type="Y Axis" elements="17" scaling="Temp"/>
+		<table name="Coolant Temperature" address="c9d4c" type="Y Axis" elements="17" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="CL Fueling Target Compensation F (ECT)" category="Fueling - CL/OL &amp; Overrun Added" address="c9df8" type="2D" scaling="Float_Raw_SR">
-		<table name="Coolant Temperature" address="c9db4" type="Y Axis" elements="17" scaling="Temp"/>
+		<table name="Coolant Temperature" address="c9db4" type="Y Axis" elements="17" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="CL Fueling Load Offset A" category="Fueling - CL/OL &amp; Overrun Added" address="c9e50" type="2D" scaling="Offset_U16_305_SR">
@@ -1513,23 +1533,23 @@
 
 	<table name="Min Primary Base Enrichment 1 Non-Cruise" category="Fueling - CL/OL &amp; Overrun Added" address="cab8c" type="3D" scaling="Multiplier_U8_SR">
 		<table name="Manifold Pressure" address="cab6c" type="X Axis" elements="5" scaling="Float_Raw_SR"/>
-		<table name="Coolant Temperature" address="cab80" type="Y Axis" elements="3" scaling="Temp"/>
+		<table name="Coolant Temperature" address="cab80" type="Y Axis" elements="3" scaling="Temp_C_SR"/>
 	</table>
 
-	<table name="Base Enrichment 3D Map A" category="Fueling - CL/OL &amp; Overrun Added" address="cac88" type="3D" scaling="Float_Raw_SR">
+	<table name="Base Enrichment 3D Map A" category="Fueling - CL/OL and Overrun Added" address="cac88" type="3D" scaling="Base_Enrich_U8_02_SR">
 		<table name="Throttle / Airflow" address="cac3c" type="X Axis" elements="10" scaling="Float_Raw_SR"/>
-		<table name="Engine Speed" address="cac64" type="Y Axis" elements="9" scaling="RPM"/>
+		<table name="Engine Speed" address="cac64" type="Y Axis" elements="9" scaling="Float_Raw_SR"/>
 	</table>
 
-	<table name="Base Enrichment 3D Map B" category="Fueling - CL/OL &amp; Overrun Added" address="cad4c" type="3D" scaling="Float_Raw_SR">
+	<table name="Base Enrichment 3D Map B" category="Fueling - CL/OL and Overrun Added" address="cad4c" type="3D" scaling="Multiplier_U8_SR">
 		<table name="Counter / Time" address="cace4" type="X Axis" elements="16" scaling="Float_Raw_SR"/>
-		<table name="Coolant Temperature" address="cad24" type="Y Axis" elements="10" scaling="Temp"/>
+		<table name="Coolant Temperature" address="cad24" type="Y Axis" elements="10" scaling="Temp_C_SR"/>
 	</table>
 
 	<!-- ================= EVAP &amp; FUELING REMAINDER (ПРОДУВКА АДСОРБЕРА И КОРРЕКЦИИ) ================= -->
-	<table name="Fueling Compensation 3D Map (Airflow/Temp)" category="Fueling - CL/OL &amp; Overrun Added" address="cb28c" type="3D" scaling="Multiplier_U8_SR">
+<table name="Fueling Compensation 3D Map (Airflow/Temp)" category="Fueling - CL/OL and Overrun Added" address="cb28c" type="3D" scaling="Multiplier_U8_SR">
 		<table name="Mass Airflow" address="cb21c" type="X Axis" elements="16" scaling="Float_Raw_SR"/>
-		<table name="Coolant Temperature" address="cb25c" type="Y Axis" elements="12" scaling="Temp"/>
+		<table name="Coolant Temperature" address="cb25c" type="Y Axis" elements="12" scaling="Temp_C_SR"/>
 	</table>
 
 	<table name="EVAP Purge Duty Cycle A (MAP/Load)" category="EVAP &amp; Emissions - Added" address="c569c" type="3D" scaling="Multiplier_U16_488_SR">
@@ -1665,9 +1685,591 @@
 		<table name="Gear" address="d1580" type="Y Axis" elements="5" scaling="Float_Raw_SR"/>
 	</table>
 
-		<table name="System Compensation 3D (RPM/ECT)" category="Cooling &amp; A/C - Added" address="d1ce0" type="3D" scaling="Airflow_g_sec_SR">
+	<table name="System Compensation 3D (RPM/ECT)" category="Cooling &amp; A/C - Added" address="d1ce0" type="3D" scaling="Airflow_g_sec_SR">
 		<table name="Engine Speed" address="d1c60" type="X Axis" elements="16" scaling="RPM"/>
-		<table name="Coolant Temperature" address="d1ca0" type="Y Axis" elements="16" scaling="Temp"/>
+		<table name="Coolant Temperature" address="d1ca0" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
 	</table>
+
+	<table name="System Calibration 2D 0xC02B0" category="Misc - System Added" address="c02b0" type="2D" scaling="Multiplier_U16_390_SR">
+		<table name="Y" address="c0270" type="Y Axis" elements="16" scaling="Float_Raw_SR"/>
+	</table>
+		<!-- ================= REMAINING 75 TABLES: PART A (38 TABLES) ================= -->
+	<table name="System Calibration 2D 0xC02B0" category="Misc - System Added" address="c02b0" type="2D" scaling="Multiplier_U16_390_SR">
+		<table name="Y" address="c0270" type="Y Axis" elements="16" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="System Calibration 2D 0xC0310" category="Misc - System Added" address="c0310" type="2D" scaling="Multiplier_U16_390_SR">
+		<table name="Y" address="c02d0" type="Y Axis" elements="16" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="System Calibration 2D 0xC03A8" category="Misc - System Added" address="c03a8" type="2D" scaling="Multiplier_U8_SR">
+		<table name="Battery Volts" address="c0394" type="Y Axis" elements="5" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="System Calibration 2D 0xC03DC" category="Misc - System Added" address="c03dc" type="2D" scaling="Multiplier_U16_305_100_SR">
+		<table name="Y" address="c03b0" type="Y Axis" elements="11" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="System Calibration 2D 0xC0420" category="Misc - System Added" address="c0420" type="2D" scaling="Multiplier_U16_305_100_SR">
+		<table name="Y" address="c03f4" type="Y Axis" elements="11" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="System Calibration 2D 0xC0464" category="Misc - System Added" address="c0464" type="2D" scaling="Multiplier_U16_305_100_SR">
+		<table name="Y" address="c0438" type="Y Axis" elements="11" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="System Calibration 2D 0xC0498" category="Misc - System Added" address="c0498" type="2D" scaling="U16_Raw_SR">
+		<table name="Temperature" address="c047c" type="Y Axis" elements="7" scaling="Temp_C_SR"/>
+	</table>
+
+	<table name="System Calibration 2D 0xC04BC" category="Misc - System Added" address="c04bc" type="2D" scaling="Multiplier_U16_305_100_SR">
+		<table name="Y" address="c04a8" type="Y Axis" elements="5" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="System Calibration 2D 0xC04DC" category="Misc - System Added" address="c04dc" type="2D" scaling="Multiplier_U16_305_100_SR">
+		<table name="Y" address="c04c8" type="Y Axis" elements="5" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="System Calibration 3D 0xC0518" category="Misc - System Added" address="c0518" type="3D" scaling="Multiplier_U16_305_100_SR">
+		<table name="Engine Speed" address="c04e8" type="X Axis" elements="6" scaling="RPM"/>
+		<table name="Engine Load" address="c0500" type="Y Axis" elements="6" scaling="EngineLoad(g/rev)"/>
+	</table>
+
+	<table name="AF Sensor Calibration 2D 0xC0820" category="Misc - Sensors Added" address="c0820" type="2D" scaling="Float_Raw_SR">
+		<table name="Y" address="c080c" type="Y Axis" elements="5" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="AF Sensor Calibration 2D 0xC0854" category="Misc - Sensors Added" address="c0854" type="2D" scaling="Float_Raw_SR">
+		<table name="Y" address="c0834" type="Y Axis" elements="8" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="AF Sensor Comp 2D 0xC0894" category="Misc - Sensors Added" address="c0894" type="2D" scaling="Float_Raw_SR">
+		<table name="Temperature" address="c0874" type="Y Axis" elements="8" scaling="Temp_C_SR"/>
+	</table>
+
+	<table name="AF Sensor Comp 2D 0xC08D4" category="Misc - Sensors Added" address="c08d4" type="2D" scaling="Float_Raw_SR">
+		<table name="Temperature" address="c08b4" type="Y Axis" elements="8" scaling="Temp_C_SR"/>
+	</table>
+
+	<table name="AF Sensor Comp 2D 0xC0914" category="Misc - Sensors Added" address="c0914" type="2D" scaling="Float_Raw_SR">
+		<table name="Temperature" address="c08f4" type="Y Axis" elements="8" scaling="Temp_C_SR"/>
+	</table>
+
+	<table name="AF Sensor Comp 2D 0xC0954" category="Misc - Sensors Added" address="c0954" type="2D" scaling="Float_Raw_SR">
+		<table name="Temperature" address="c0934" type="Y Axis" elements="8" scaling="Temp_C_SR"/>
+	</table>
+
+	<table name="Sensor Scaling 2D 0xC09B0" category="Misc - Sensors Added" address="c09b0" type="2D" scaling="Float_Raw_SR">
+		<table name="Volts" address="c0974" type="Y Axis" elements="15" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="CL Fueling Comp 2D 0xC0BA4" category="Fueling - Misc Added" address="c0ba4" type="2D" scaling="Multiplier_U8_SR">
+		<table name="Engine Speed" address="c0b9c" type="Y Axis" elements="2" scaling="RPM"/>
+	</table>
+
+	<table name="CL Fueling Comp 2D 0xC0BB4" category="Fueling - Misc Added" address="c0bb4" type="2D" scaling="Multiplier_U8_SR">
+		<table name="Engine Speed" address="c0ba8" type="Y Axis" elements="3" scaling="RPM"/>
+	</table>
+
+	<table name="CL Fueling Comp 2D 0xC0C04" category="Fueling - Misc Added" address="c0c04" type="2D" scaling="Multiplier_U16_SR">
+		<table name="Engine Speed" address="c0bb8" type="Y Axis" elements="19" scaling="RPM"/>
+	</table>
+
+	<table name="CL Fueling Comp 2D 0xC0C44" category="Fueling - Misc Added" address="c0c44" type="2D" scaling="Multiplier_U16_390_SR">
+		<table name="Y" address="c0c2c" type="Y Axis" elements="6" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="CL Fueling Comp 2D 0xC0CE0" category="Fueling - Misc Added" address="c0ce0" type="2D" scaling="Multiplier_U16_762_SR">
+		<table name="Y" address="c0cd4" type="Y Axis" elements="3" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="CL Fueling Comp 2D 0xC0D04" category="Fueling - Misc Added" address="c0d04" type="2D" scaling="Multiplier_U16_762_SR">
+		<table name="Engine Load" address="c0ce8" type="Y Axis" elements="7" scaling="EngineLoad(g/rev)"/>
+	</table>
+
+	<table name="CL Fueling Comp 2D 0xC0D50" category="Fueling - Misc Added" address="c0d50" type="2D" scaling="Float_Raw_SR">
+		<table name="Engine Speed" address="c0d14" type="Y Axis" elements="15" scaling="RPM"/>
+	</table>
+
+	<table name="CL Fueling Comp 2D 0xC0DC8" category="Fueling - Misc Added" address="c0dc8" type="2D" scaling="Float_Raw_SR">
+		<table name="Engine Speed" address="c0d8c" type="Y Axis" elements="15" scaling="RPM"/>
+	</table>
+
+	<table name="CL Fueling Comp 2D 0xC0E40" category="Fueling - Misc Added" address="c0e40" type="2D" scaling="Float_Raw_SR">
+		<table name="Engine Speed" address="c0e04" type="Y Axis" elements="15" scaling="RPM"/>
+	</table>
+
+	<table name="CL Fueling Comp 2D 0xC0E94" category="Fueling - Misc Added" address="c0e94" type="2D" scaling="Float_Raw_SR">
+		<table name="Y" address="c0e8c" type="Y Axis" elements="2" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="CL Fueling Comp 2D 0xC0EA4" category="Fueling - Misc Added" address="c0ea4" type="2D" scaling="Float_Raw_SR">
+		<table name="Y" address="c0e9c" type="Y Axis" elements="2" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="CL Fueling Comp 2D 0xC0EEC" category="Fueling - Misc Added" address="c0eec" type="2D" scaling="Float_Raw_SR">
+		<table name="Engine Load" address="c0eac" type="Y Axis" elements="16" scaling="EngineLoad(g/rev)"/>
+	</table>
+
+	<table name="CL Fueling Comp 2D 0xC0F44" category="Fueling - Misc Added" address="c0f44" type="2D" scaling="Float_Raw_SR">
+		<table name="Y" address="c0f2c" type="Y Axis" elements="6" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="CL Fueling Comp 3D 0xC1878" category="Fueling - Misc Added" address="c1878" type="3D" scaling="Comp_U16_1000_SR">
+		<table name="Engine Speed" address="c17d4" type="X Axis" elements="16" scaling="RPM"/>
+		<table name="Throttle Position" address="c1814" type="Y Axis" elements="25" scaling="AcceleratorPedalAngle(%)1"/>
+	</table>
+
+	<table name="CL Fueling Comp 2D 0xC1EE8" category="Fueling - Misc Added" address="c1ee8" type="2D" scaling="Offset_U16_16_SR">
+		<table name="Y" address="c1ed0" type="Y Axis" elements="6" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="CL Fueling Comp 2D 0xC1F0C" category="Fueling - Misc Added" address="c1f0c" type="2D" scaling="Offset_U16_16_SR">
+		<table name="Y" address="c1ef4" type="Y Axis" elements="6" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="CL Fueling Comp 2D 0xC1F3C" category="Fueling - Misc Added" address="c1f3c" type="2D" scaling="Multiplier_U16_488_SR">
+		<table name="Y" address="c1f18" type="Y Axis" elements="9" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="CL Fueling Comp 2D 0xC1F74" category="Fueling - Misc Added" address="c1f74" type="2D" scaling="Multiplier_U16_488_SR">
+		<table name="Y" address="c1f50" type="Y Axis" elements="9" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="CL Fueling Comp 2D 0xC1FAC" category="Fueling - Misc Added" address="c1fac" type="2D" scaling="Multiplier_U16_488_SR">
+		<table name="Y" address="c1f88" type="Y Axis" elements="9" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="CL Fueling Comp 2D 0xC1FFC" category="Fueling - Misc Added" address="c1ffc" type="2D" scaling="Multiplier_U16_488_SR">
+		<table name="Y" address="c1fd8" type="Y Axis" elements="9" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="CL Fueling Comp 2D 0xC2054" category="Fueling - Misc Added" address="c2054" type="2D" scaling="Multiplier_U16_488_SR">
+		<table name="Y" address="c2030" type="Y Axis" elements="9" scaling="Float_Raw_SR"/>
+	</table>
+	<!-- ================= REMAINING 75 TABLES: PART B (37 TABLES) ================= -->
+	<table name="System Calibration 2D 0xC208C" category="Misc - System Added" address="c208c" type="2D" scaling="Multiplier_U16_488_SR">
+		<table name="Y" address="c2068" type="Y Axis" elements="9" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="System Calibration 2D 0xC20E4" category="Misc - System Added" address="c20e4" type="2D" scaling="Multiplier_U16_488_SR">
+		<table name="Y" address="c20c0" type="Y Axis" elements="9" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="System Calibration 2D 0xC211C" category="Misc - System Added" address="c211c" type="2D" scaling="Multiplier_U16_488_SR">
+		<table name="Y" address="c20f8" type="Y Axis" elements="9" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="System Calibration 2D 0xC2174" category="Misc - System Added" address="c2174" type="2D" scaling="Multiplier_U16_488_SR">
+		<table name="Y" address="c2150" type="Y Axis" elements="9" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="System Calibration 2D 0xC2344" category="Misc - System Added" address="c2344" type="2D" scaling="Float_Raw_SR">
+		<table name="Y" address="c233c" type="Y Axis" elements="2" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="System Calibration 2D 0xC2354" category="Misc - System Added" address="c2354" type="2D" scaling="Float_Raw_SR">
+		<table name="Y" address="c234c" type="Y Axis" elements="2" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="System Calibration 3D 0xC2634" category="Misc - System Added" address="c2634" type="3D" scaling="Multiplier_U16_457_SR">
+		<table name="X" address="c25e4" type="X Axis" elements="4" scaling="Float_Raw_SR"/>
+		<table name="Y" address="c25f4" type="Y Axis" elements="16" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="System Calibration 3D 0xC26F4" category="Misc - System Added" address="c26f4" type="3D" scaling="Comp_U16_100_SR">
+		<table name="X" address="c26b4" type="X Axis" elements="9" scaling="Float_Raw_SR"/>
+		<table name="Y" address="c26d8" type="Y Axis" elements="7" scaling="Float_Raw_SR"/>
+	</table>
+
+<table name="System Calibration 3D 0xC27B4" category="Misc - System Added" address="c27b4" type="3D" scaling="Comp_U16_100_SR">
+		<table name="X" address="c2774" type="X Axis" elements="9" scaling="Float_Raw_SR"/>
+		<table name="Y" address="c2798" type="Y Axis" elements="7" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="System Calibration 3D 0xC2880" category="Misc - System Added" address="c2880" type="3D" scaling="Comp_U16_320_SR">
+		<table name="X" address="c2834" type="X Axis" elements="15" scaling="Float_Raw_SR"/>
+		<table name="Y" address="c2870" type="Y Axis" elements="4" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="System Calibration 3D 0xC29A0" category="Misc - System Added" address="c29a0" type="3D" scaling="Comp_U16_320_SR">
+		<table name="X" address="c2954" type="X Axis" elements="15" scaling="Float_Raw_SR"/>
+		<table name="Y" address="c2990" type="Y Axis" elements="4" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="System Calibration 3D 0xC2AC0" category="Misc - System Added" address="c2ac0" type="3D" scaling="Comp_U16_320_SR">
+		<table name="X" address="c2a74" type="X Axis" elements="15" scaling="Float_Raw_SR"/>
+		<table name="Y" address="c2ab0" type="Y Axis" elements="4" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="Gear / Speed Comp 3D 0xC2BD8" category="Misc - System Added" address="c2bd8" type="3D" scaling="Multiplier_U16_488_SR">
+		<table name="Vehicle Speed" address="c2b94" type="X Axis" elements="11" scaling="Float_Raw_SR"/>
+		<table name="Gear" address="c2bc0" type="Y Axis" elements="6" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="Gear / Speed Comp 3D 0xC2CA0" category="Misc - System Added" address="c2ca0" type="3D" scaling="Multiplier_U16_488_SR">
+		<table name="Vehicle Speed" address="c2c5c" type="X Axis" elements="11" scaling="Float_Raw_SR"/>
+		<table name="Gear" address="c2c88" type="Y Axis" elements="6" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="System Calibration 3D 0xC2D4C" category="Misc - System Added" address="c2d4c" type="3D" scaling="Multiplier_U16_488_SR">
+		<table name="X" address="c2d24" type="X Axis" elements="5" scaling="Float_Raw_SR"/>
+		<table name="Y" address="c2d38" type="Y Axis" elements="5" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="System Calibration 3D 0xC2DA8" category="Misc - System Added" address="c2da8" type="3D" scaling="Multiplier_U16_488_SR">
+		<table name="X" address="c2d80" type="X Axis" elements="5" scaling="Float_Raw_SR"/>
+		<table name="Y" address="c2d94" type="Y Axis" elements="5" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="System Calibration 3D 0xC2E1C" category="Misc - System Added" address="c2e1c" type="3D" scaling="Comp_U16_100_SR">
+		<table name="X" address="c2ddc" type="X Axis" elements="9" scaling="Float_Raw_SR"/>
+		<table name="Y" address="c2e00" type="Y Axis" elements="7" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="System Calibration 3D 0xC2EDC" category="Misc - System Added" address="c2edc" type="3D" scaling="Comp_U16_100_SR">
+		<table name="X" address="c2e9c" type="X Axis" elements="9" scaling="Float_Raw_SR"/>
+		<table name="Y" address="c2ec0" type="Y Axis" elements="7" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="System Calibration 3D 0xC2F9C" category="Misc - System Added" address="c2f9c" type="3D" scaling="Comp_U16_100_SR">
+		<table name="X" address="c2f5c" type="X Axis" elements="9" scaling="Float_Raw_SR"/>
+		<table name="Y" address="c2f80" type="Y Axis" elements="7" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="Load / Airflow Comp 2D 0xC4230" category="Load and Airflow - Added" address="c4230" type="2D" scaling="RPM_U16_195_SR">
+		<table name="Coolant Temperature" address="c41e0" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
+	</table>
+
+	<table name="Load / Airflow Comp 2D 0xC4354" category="Load and Airflow - Added" address="c4354" type="2D" scaling="Multiplier_U16_305_SR">
+		<table name="Atmospheric Pressure" address="c4344" type="Y Axis" elements="4" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="Load / Airflow Comp 2D 0xC435C" category="Load and Airflow - Added" address="c435c" type="2D" scaling="Multiplier_U16_061_SR">
+		<table name="Coolant Temperature" address="c41a0" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
+	</table>
+
+	<table name="Load / Airflow Comp 2D 0xC4474" category="Load and Airflow - Added" address="c4474" type="2D" scaling="U16_Raw_SR">
+		<table name="Coolant Temperature" address="c41e0" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
+	</table>
+
+	<table name="Load / Airflow Comp 2D 0xC4578" category="Load and Airflow - Added" address="c4578" type="2D" scaling="Float_Raw_SR">
+		<table name="Engine Speed" address="c453c" type="Y Axis" elements="15" scaling="RPM"/>
+	</table>
+
+	<table name="MAF Sensor Comp 2D 0xC46BC" category="Load and Airflow - Added" address="c46bc" type="2D" scaling="Float_Raw_SR">
+		<table name="Y" address="c45f4" type="Y Axis" elements="50" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="MAF Sensor Comp 2D 0xC47C8" category="Load and Airflow - Added" address="c47c8" type="2D" scaling="Float_Raw_SR">
+		<table name="Coolant Temperature" address="c4784" type="Y Axis" elements="17" scaling="Temp_C_SR"/>
+	</table>
+
+	<table name="MAF Sensor Comp 2D 0xC4884" category="Load and Airflow - Added" address="c4884" type="2D" scaling="Float_Raw_SR">
+		<table name="Y" address="c480c" type="Y Axis" elements="30" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="EVAP / EGR Comp 2D 0xC559C" category="EVAP and Emissions - Added" address="c559c" type="2D" scaling="Multiplier_U16_305_SR">
+		<table name="Y" address="c5580" type="Y Axis" elements="7" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="EVAP / EGR Comp 2D 0xC5608" category="EVAP and Emissions - Added" address="c5608" type="2D" scaling="Multiplier_U16_488_SR">
+		<table name="Manifold Pressure" address="c55d0" type="Y Axis" elements="14" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="Fueling Comp 2D 0xC89A8" category="Fueling - Misc Added" address="c89a8" type="2D" scaling="Float_Raw_SR">
+		<table name="Engine Speed" address="c8968" type="Y Axis" elements="16" scaling="RPM"/>
+	</table>
+
+	<table name="Fueling Comp 2D 0xC8CE2" category="Fueling - Misc Added" address="c8ce2" type="2D" scaling="U16_Raw_SR">
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
+	</table>
+
+	<table name="Fueling Comp 2D 0xC8D22" category="Fueling - Misc Added" address="c8d22" type="2D" scaling="U16_Raw_SR">
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
+	</table>
+
+	<table name="Fueling Comp 2D 0xC9184" category="Fueling - Misc Added" address="c9184" type="2D" scaling="Multiplier_U16_488_SR">
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
+	</table>
+
+	<table name="Fueling Comp 2D 0xC9204" category="Fueling - Misc Added" address="c9204" type="2D" scaling="Multiplier_U16_488_SR">
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
+	</table>
+
+	<table name="Fueling Comp 2D 0xC9224" category="Fueling - Misc Added" address="c9224" type="2D" scaling="Multiplier_U16_488_SR">
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
+	</table>
+
+	<table name="System Compensation 3D (Vehicle Speed/RPM)" category="Cooling and A/C - Added" address="d253c" type="3D" scaling="Multiplier_U16_488_SR">
+		<table name="Engine Speed" address="d24c0" type="X Axis" elements="14" scaling="RPM"/>
+		<table name="Vehicle Speed" address="d24f8" type="Y Axis" elements="17" scaling="Float_Raw_SR"/>
+	</table>
+	
+	<table name="Alternator / Electrical Load Compensation 3D" category="Cooling and A/C - Added" address="d2d40" type="3D" scaling="Multiplier_U16_305_SR">
+		<table name="Engine Speed" address="d2d10" type="X Axis" elements="6" scaling="RPM"/>
+		<table name="Engine Load" address="d2d28" type="Y Axis" elements="6" scaling="EngineLoad(g/rev)"/>
+	</table>
+
+	<table name="Load B Max(RPM) mul" category="Mass Airflow / Engine Load" address="cfe88" type="2D" scaling="Multiplier_U16_488_SR">
+		<table name="Engine Speed" address="cfe80" type="Y Axis" elements="2" scaling="Float_Raw_SR"/>
+	</table>
+	
+	<table name="Cluster Display Fuel Consumption Correction" category="Fueling - Misc Added" address="c1c88" type="1D" scaling="Float_Raw_SR"/>
+	<table name="Info Panel Fuel Consumption Correction" category="Fueling - Misc Added" address="c1c88" type="1D" scaling="Fuel_Consumption_Corr_SR"/>
+
+	<table name="Rev Limit (Fuel Cut)" category="Fueling - Limits" address="c82ac" type="1D" scaling="Float_Raw_SR"/>
+
+	<table name="Rev Limiter (RPM) A" category="Fueling - Limits" address="c82ac" type="1D" scaling="Float_Raw_SR"/>
+
+	<table name="Rev Limit B" category="Fueling - Limits" address="c82b4" type="1D" scaling="Float_Raw_SR"/>
+
+	<table name="Rev Limiter (RPM) B" category="Fueling - Limits" address="c82b4" type="1D" scaling="Float_Raw_SR"/>
+	
+	<table name="Rev Limit Fuel Resume (MP)" category="Fueling - Limits" address="c82bc" type="1D" scaling="Float_Raw_SR"/>
+
+	<table name="Throttle_Angle_Idle_Airflow_Target" category="Idle Control - Added" address="d0d38" type="2D" scaling="Throttle_Angle_Idle_SR">
+		<table name="Idle Airflow Target" address="d0cfc" type="Y Axis" elements="15" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="AF 3 Correction Adder (Increase)" category="ALPHA - AF Correction / Learning" address="c9acc" type="2D" scaling="AF3_Adder_U16_SR">
+		<table name="Rear O2 Voltage Error" address="c9aa8" type="Y Axis" elements="9" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="AF 3 Correction Adder (Decrease)" category="ALPHA - AF Correction / Learning" address="c9b04" type="2D" scaling="AF3_Adder_U16_SR">
+		<table name="Rear O2 Voltage Error" address="c9ae0" type="Y Axis" elements="9" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="MAF Multiplier (Global)" category="Load and Airflow - Added" address="c3e5c" type="1D" scaling="Fuel_Consumption_Corr_SR"/>
+
+	<!-- ================= MAF 1D CONSTANTS & FILTERS (БЛОК КОНСТАНТ ДМРВ) ================= -->
+	<table name="MAF Multiplier (Global)" category="Load and Airflow - Added" address="c3e5c" type="1D" scaling="Fuel_Consumption_Corr_SR"/>
+
+	<table name="MAF Smoothing Factor / Filter A" category="Load and Airflow - Added" address="c3e60" type="1D" scaling="Fuel_Consumption_Corr_SR"/>
+
+	<table name="MAF Adder (CPC Minimum Step)" category="Load and Airflow - Added" address="c3e68" type="1D" scaling="Float_Raw_SR"/>
+
+	<table name="MAF Adder (CPC Secondary Multiplier)" category="Load and Airflow - Added" address="c3e6c" type="1D" scaling="Fuel_Consumption_Corr_SR"/>
+	
+	<table name="MAF Adder (CPC Multiplier) A" category="Load and Airflow - Added" address="c3e64" type="1D" scaling="Fuel_Consumption_Corr_SR"/>
+
+	<table name="MAF Adder (CPC Multiplier) B (Sensor Block)" category="Load and Airflow - Added" address="d3008" type="1D" scaling="Fuel_Consumption_Corr_SR"/>
+
+
+	<!-- ================= MAF & AIRFLOW 2D TABLES (ДОПОЛНИТЕЛЬНЫЕ 2D КАРТЫ ВОЗДУХА) ================= -->
+	<table name="Airflow / Cranking Comp 2D 0xC4220" category="Load and Airflow - Added" address="c4220" type="2D" scaling="U8_Raw_SR">
+		<table name="Coolant Temperature" address="c41a0" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
+	</table>
+
+	<table name="Airflow / Load Comp 2D 0xC43BC" category="Load and Airflow - Added" address="c43bc" type="2D" scaling="Multiplier_U16_488_SR">
+		<table name="Engine Speed" address="c437c" type="Y Axis" elements="16" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="Airflow / Load Comp 2D 0xC441C" category="Load and Airflow - Added" address="c441c" type="2D" scaling="Multiplier_U16_488_SR">
+		<table name="Engine Speed" address="c43dc" type="Y Axis" elements="16" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="Airflow / Load Limit 2D 0xC4454" category="Load and Airflow - Added" address="c4454" type="2D" scaling="U16_Raw_SR">
+		<table name="Coolant Temperature" address="c41e0" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
+	</table>
+
+	<table name="Airflow / Load Limit 2D 0xC4494" category="Load and Airflow - Added" address="c4494" type="2D" scaling="U16_Raw_SR">
+		<table name="Coolant Temperature" address="c41e0" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
+	</table>
+
+	<table name="Airflow Comp 2D 0xC44CC" category="Load and Airflow - Added" address="c44cc" type="2D" scaling="Multiplier_U16_152_SR">
+		<table name="Engine Speed" address="c44b4" type="Y Axis" elements="6" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="Airflow Comp 2D 0xC44E4" category="Load and Airflow - Added" address="c44e4" type="2D" scaling="Multiplier_U16_152_SR">
+		<table name="Y" address="c44d8" type="Y Axis" elements="3" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="Airflow Comp 2D 0xC44F8" category="Load and Airflow - Added" address="c44f8" type="2D" scaling="Multiplier_U16_152_SR">
+		<table name="Y" address="c44ec" type="Y Axis" elements="3" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="Airflow Comp 2D 0xC4510" category="Load and Airflow - Added" address="c4510" type="2D" scaling="U16_Raw_SR">
+		<table name="Y" address="c4500" type="Y Axis" elements="4" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="Airflow Comp 2D 0xC4528" category="Load and Airflow - Added" address="c4528" type="2D" scaling="Multiplier_U16_390_SR">
+		<table name="Y" address="c4518" type="Y Axis" elements="4" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="Airflow Comp 2D 0xC45A0" category="Load and Airflow - Added" address="c45a0" type="2D" scaling="Throttle_Pct_U16_SR">
+		<table name="Y" address="c4598" type="Y Axis" elements="2" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="Airflow Comp 2D 0xC45CC" category="Load and Airflow - Added" address="c45cc" type="2D" scaling="Float_Raw_SR">
+		<table name="Engine Speed" address="c45a4" type="Y Axis" elements="10" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="CPC Valve Flow Scaling (EVAP)" category="EVAP and Emissions - Added" address="d3018" type="2D" scaling="Float_Raw_SR">
+		<table name="CPC Valve Duty / Pressure" address="d2fd8" type="Y Axis" elements="16" scaling="Float_Raw_SR"/>
+	</table>
+
+	<!-- ================= SENSOR & SYSTEM TABLES (0xD2E4C - 0xD2ED4) ================= -->
+	<table name="Lambda / Fueling Comp 2D 0xD2E4C" category="Misc - Sensors Added" address="d2e4c" type="2D" scaling="Float_Raw_SR">
+		<table name="Lambda" address="d2e08" type="Y Axis" elements="17" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="System Calibration 2D 0xD2ED4" category="Misc - System Added" address="d2ed4" type="2D" scaling="Float_Raw_SR">
+		<table name="Engine Speed" address="d2e90" type="Y Axis" elements="17" scaling="Float_Raw_SR"/>
+	</table>
+	<!-- ================= AVLS 1D THRESHOLDS & DELAYS (ДОПОЛНИТЕЛЬНЫЕ ПОРОГИ AVLS) ================= -->
+	<table name="AVLS Minimum Run Time High Mode On B" category="EXPERIMENTAL - AVLS" address="d3c08" type="1D" scaling="U16_Raw_SR"/>
+
+	<table name="AVLS Switchover Delay (Low to High)" category="EXPERIMENTAL - AVLS" address="d3c0a" type="1D" scaling="U16_Raw_SR"/>
+
+	<table name="AVLS Minimum Run Time Low Mode" category="EXPERIMENTAL - AVLS" address="d3c0c" type="1D" scaling="U16_Raw_SR"/>
+
+	<table name="AVLS Switchover Debounce Counter A" category="EXPERIMENTAL - AVLS" address="d3c0e" type="1D" scaling="U16_Raw_SR"/>
+
+	<table name="AVLS Switchover Debounce Counter B" category="EXPERIMENTAL - AVLS" address="d3c10" type="1D" scaling="U16_Raw_SR"/>
+
+	<table name="AVLS Vehicle Speed Min (High Mode)" category="EXPERIMENTAL - AVLS" address="d3c34" type="2D" scaling="Float_Raw_SR">
+		<table name="Vehicle Speed (km/h)" type="Static X Axis" elements="2">
+			<data>Disable</data>
+			<data>Enable</data>
+		</table>
+	</table>
+
+	<table name="AVLS Atmospheric Pressure Min" category="EXPERIMENTAL - AVLS" address="d3c48" type="2D" scaling="Float_Raw_SR">
+		<table name="Atm. Pressure (mmHg)" type="Static X Axis" elements="2">
+			<data>Disable</data>
+			<data>Enable</data>
+		</table>
+	</table>
+
+	<table name="AVLS Maximum RPM High Mode" category="EXPERIMENTAL - AVLS" address="d3c50" type="2D" scaling="Float_Raw_SR">
+		<table name="Engine Speed (RPM)" type="Static X Axis" elements="2">
+			<data>Enable</data>
+			<data>Disable</data>
+		</table>
+	</table>
+
+	<table name="AVLS Base Switchover RPM" category="EXPERIMENTAL - AVLS" address="d3c90" type="1D" scaling="Float_Raw_SR"/>
+
+	<table name="AVLS Throttle Switchover Limits" category="EXPERIMENTAL - AVLS" address="d3ca8" type="2D" scaling="Float_Raw_SR">
+		<table name="Throttle (%)" type="Static X Axis" elements="2">
+			<data>Min</data>
+			<data>Max</data>
+		</table>
+	</table>
+
+	<table name="AVLS Minimum Engine Load (g/rev)" category="EXPERIMENTAL - AVLS" address="d3cb8" type="1D" scaling="Float_Raw_SR"/>
+
+	<table name="AVLS Maximum Engine Load (g/rev)" category="EXPERIMENTAL - AVLS" address="d3cc0" type="1D" scaling="Float_Raw_SR"/>
+
+	<!-- ================= FUELING 1D CONSTANTS (0xC7DB0 - 0xC8388) ================= -->
+	<table name="Cranking Fuel Max RPM Threshold" category="Fueling - Cranking Added" address="c7dbc" type="1D" scaling="Float_Raw_SR"/>
+
+	<table name="Maximum Injector Pulse Width (us)" category="Fueling - Injector Added" address="c7dd8" type="1D" scaling="Float_Raw_SR"/>
+
+	<table name="Minimum Injector Pulse Width (us)" category="Fueling - Injector Added" address="c7ddc" type="1D" scaling="Float_Raw_SR"/>
+
+	<table name="A/F Correction #1 Limits (High / Low)" category="ALPHA - AF Correction / Learning" address="c7e10" type="2D" scaling="Float_Raw_SR">
+		<table name="Limits (%)" type="Static X Axis" elements="2">
+			<data>High</data>
+			<data>Low</data>
+		</table>
+	</table>
+
+	<table name="Closed Loop Activation ECT Thresholds" category="Fueling - CL/OL and Overrun Added" address="c7ed0" type="2D" scaling="Temp_C_SR">
+		<table name="ECT (°C)" type="Static X Axis" elements="2">
+			<data>Disable</data>
+			<data>Enable</data>
+		</table>
+	</table>
+
+	<table name="Closed Loop Minimum RPM Thresholds" category="Fueling - CL/OL and Overrun Added" address="c7ed8" type="2D" scaling="Float_Raw_SR">
+		<table name="Engine Speed (RPM)" type="Static X Axis" elements="2">
+			<data>Disable</data>
+			<data>Enable</data>
+		</table>
+	</table>
+
+	<table name="Open Loop Minimum RPM Thresholds" category="Fueling - CL/OL and Overrun Added" address="c80a0" type="2D" scaling="Float_Raw_SR">
+		<table name="Mode" type="Static X Axis" elements="3">
+			<data>Cruise</data>
+			<data>Non-Cruise</data>
+			<data>Maximum</data>
+		</table>
+	</table>
+
+	<table name="Overrun Fueling Minimum ECT Thresholds" category="Fueling - CL/OL and Overrun Added" address="c80b4" type="2D" scaling="Temp_C_SR">
+		<table name="ECT (°C)" type="Static X Axis" elements="3">
+			<data>Cold</data>
+			<data>Warm</data>
+			<data>Normal</data>
+		</table>
+	</table>
+
+	<table name="Tip-in Enrichment RPM Activation Thresholds" category="Fueling - Tip-in Added" address="c8258" type="2D" scaling="Float_Raw_SR">
+		<table name="Engine Speed (RPM)" type="Static X Axis" elements="2">
+			<data>Low</data>
+			<data>High</data>
+		</table>
+	</table>
+
+	<table name="Overrun Fuel Resume RPM (A/C Off / On)" category="Fueling - CL/OL and Overrun Added" address="c8330" type="2D" scaling="Float_Raw_SR">
+		<table name="A/C State" type="Static X Axis" elements="2">
+			<data>A/C Off</data>
+			<data>A/C On</data>
+		</table>
+	</table>
+
+	<table name="Overrun Fuel Cut RPM (A/C Off / On)" category="Fueling - CL/OL and Overrun Added" address="c8338" type="2D" scaling="Float_Raw_SR">
+		<table name="A/C State" type="Static X Axis" elements="2">
+			<data>A/C Off</data>
+			<data>A/C On</data>
+		</table>
+	</table>
+
+	<table name="Stoichiometric / Target AFR Constant" category="Fueling - CL/OL and Overrun Added" address="c8384" type="1D" scaling="Float_Raw_SR"/>
+
+	<!-- ================= KNOCK & IGNITION 1D CONSTANTS (0xCD02C - 0xCD1BC) ================= -->
+	<table name="Extended Feedback Correction Limits (Advance / Retard)" category="Knock Control - Added" address="cd02c" type="2D" scaling="Float_Raw_SR">
+		<table name="Limits (deg)" type="Static X Axis" elements="2">
+			<data>Advance</data>
+			<data>Retard</data>
+		</table>
+	</table>
+
+	<table name="Extended Feedback Correction Minimum RPM" category="Knock Control - Added" address="cd040" type="2D" scaling="Float_Raw_SR">
+		<table name="Engine Speed (RPM)" type="Static X Axis" elements="2">
+			<data>Disable</data>
+			<data>Enable</data>
+		</table>
+	</table>
+
+	<table name="Idle Timing Compensation Limits (Advance / Retard)" category="Ignition - Added" address="cd048" type="2D" scaling="Float_Raw_SR">
+		<table name="Limits (deg)" type="Static X Axis" elements="2">
+			<data>Max Advance</data>
+			<data>Max Retard</data>
+		</table>
+	</table>
+
+	<table name="Total Timing Advance Maximum Limits (A / B)" category="Ignition - Added" address="cd07c" type="2D" scaling="Float_Raw_SR">
+		<table name="Mode" type="Static X Axis" elements="2">
+			<data>Limit A</data>
+			<data>Limit B</data>
+		</table>
+	</table>
+
+	<table name="Feedback Correction Negative Advance Step" category="Knock Control - Added" address="cd110" type="1D" scaling="Float_Raw_SR"/>
+
+	<table name="Feedback Correction Minimum Coolant Temp" category="Knock Control - Added" address="cd114" type="1D" scaling="Temp_C_SR"/>
+
+	<table name="Feedback Correction Maximum Retard Limit" category="Knock Control - Added" address="cd118" type="1D" scaling="Float_Raw_SR"/>
+
+	<table name="Advance Multiplier (IAM) Minimum Step" category="Knock Control - Added" address="cd150" type="1D" scaling="Float_Raw_SR"/>
+
+	<table name="Advance Multiplier (IAM) Fine Step" category="Knock Control - Added" address="cd15c" type="1D" scaling="Float_Raw_SR"/>
+
+	<table name="Fine Correction Maximum Retard Limit" category="Knock Control - Added" address="cd1b8" type="1D" scaling="Float_Raw_SR"/>
+
+	<table name="Fine Correction Retard Step Value" category="Knock Control - Added" address="cd1bc" type="1D" scaling="Float_Raw_SR"/>
 
 </rom>
