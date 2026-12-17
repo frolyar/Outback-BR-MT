@@ -57,6 +57,7 @@
 	<scaling name="Fuel_Consumption_Corr_SR" units="multiplier" toexpr="x" frexpr="x" format="%.3f" min="0.1" max="5.0" inc="0.01" storagetype="float" endian="big"/>
 	<scaling name="Throttle_Angle_Idle_SR" units="degrees" toexpr="x*0.007629395-62.5" frexpr="(x+62.5)/0.007629395" format="%.2f" min="-62.5" max="437.5" inc="0.1" storagetype="uint16" endian="big"/>
 	<scaling name="AF3_Adder_U16_SR" units="offset" toexpr="x*0.0000009536743-0.03125" frexpr="(x+0.03125)/0.0000009536743" format="%.5f" min="-0.03125" max="0.03125" inc="0.0001" storagetype="uint16" endian="big"/>
+	<scaling name="Alt_Volt_Comp_U8_SR" units="value" toexpr="x*0.01953125" frexpr="x/0.01953125" format="%.3f" min="0" max="5" inc="0.02" storagetype="uint8" endian="big"/>
 
 
 	<table name="Rear O2 Compensation" category="ALPHA - Fueling - Closed Loop" address="3083c" type="2D" scaling="A/FLearning#1Limits(%)">
@@ -2271,5 +2272,211 @@
 	<table name="Fine Correction Maximum Retard Limit" category="Knock Control - Added" address="cd1b8" type="1D" scaling="Float_Raw_SR"/>
 
 	<table name="Fine Correction Retard Step Value" category="Knock Control - Added" address="cd1bc" type="1D" scaling="Float_Raw_SR"/>
+	<!-- ================= DBW & SPEED LIMIT 1D CONSTANTS (0xDC600 - 0xDC750) ================= -->
+	<table name="Speed Limiting Throttle Reduction Min RPM" category="DBW / Torque - Added" address="dc600" type="1D" scaling="Float_Raw_SR"/>
+
+	<table name="Throttle Plate Opening / Closing Rate Limits" category="DBW / Torque - Added" address="dc618" type="2D" scaling="Float_Raw_SR">
+		<table name="Rate" type="Static X Axis" elements="2">
+			<data>Opening</data>
+			<data>Closing</data>
+		</table>
+	</table>
+
+	<table name="Throttle Damping Threshold (%)" category="DBW / Torque - Added" address="dc620" type="1D" scaling="Float_Raw_SR"/>
+
+	<table name="Requested Torque Maximum Limits (A / B)" category="DBW / Torque - Added" address="dc694" type="2D" scaling="Torque_Nm_SR">
+		<table name="Limit (Nm)" type="Static X Axis" elements="2">
+			<data>Limit A</data>
+			<data>Ceiling B</data>
+		</table>
+	</table>
+
+	<table name="Target Throttle Plate Position Absolute Max (%)" category="DBW / Torque - Added" address="dc6f8" type="1D" scaling="Float_Raw_SR"/>
+
+	<table name="Requested Torque Minimum (Nm)" category="DBW / Torque - Added" address="dc700" type="1D" scaling="Torque_Nm_SR"/>
+
+	<table name="Requested Torque Maximum (Nm)" category="DBW / Torque - Added" address="dc708" type="1D" scaling="Torque_Nm_SR"/>
+
+	<table name="Requested Torque Minimum RPM" category="DBW / Torque - Added" address="dc70c" type="1D" scaling="Float_Raw_SR"/>
+
+	<table name="Speed Limiting Secondary Thresholds (km/h)" category="DBW / Torque - Added" address="dc740" type="2D" scaling="Float_Raw_SR">
+		<table name="Speed (km/h)" type="Static X Axis" elements="2">
+			<data>Disable</data>
+			<data>Enable</data>
+		</table>
+	</table>
+
+	<table name="Throttle Plate Failsafe Max Angle (%)" category="DBW / Torque - Added" address="dc750" type="1D" scaling="Float_Raw_SR"/>
+
+	<!-- ================= IDLE CONTROL 1D CONSTANTS (0xD0154 - 0xD0184) ================= -->
+	<table name="Idle Control Vehicle Speed Threshold A (km/h)" category="Idle Control - Added" address="d0154" type="1D" scaling="Float_Raw_SR"/>
+
+	<table name="Idle Control Vehicle Speed Threshold B (km/h)" category="Idle Control - Added" address="d0158" type="1D" scaling="Float_Raw_SR"/>
+
+	<table name="Idle Control Vehicle Speed Hysteresis (km/h)" category="Idle Control - Added" address="d0168" type="1D" scaling="Float_Raw_SR"/>
+
+	<table name="Idle Airflow Target Maximum Limit (g/s)" category="Idle Control - Added" address="d016c" type="1D" scaling="Float_Raw_SR"/>
+
+	<table name="Idle Control Decel Adder Speed Cutoff (km/h)" category="Idle Control - Added" address="d017c" type="1D" scaling="Float_Raw_SR"/>
+
+	<table name="Idle Airflow Target Minimum Limit (g/s)" category="Idle Control - Added" address="d0180" type="1D" scaling="Float_Raw_SR"/>
+
+	<table name="Idle Airflow Target Failsafe Max (g/s)" category="Idle Control - Added" address="d0184" type="1D" scaling="Float_Raw_SR"/>
+	
+		<!-- ================= ALTERNATOR & CHARGING CONTROL (0xD2C68 - 0xD2CEE) ================= -->
+	<table name="Alternator Control Battery Voltage Comp" category="Cooling and A/C - Added" address="d2c68" type="2D" scaling="Alt_Volt_Comp_U8_SR">
+		<table name="Battery Volts" address="d2c54" type="Y Axis" elements="5" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="Alternator Economy Mode Engine Load Threshold" category="Cooling and A/C - Added" address="d2c84" type="2D" scaling="Multiplier_U16_061_SR">
+		<table name="Engine Speed" address="d2c70" type="Y Axis" elements="5" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="Alternator Mode Switch Delay (Temp)" category="Cooling and A/C - Added" address="d2c8e" type="2D" scaling="U16_Raw_SR">
+		<table name="Temperature" address="d2c14" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
+	</table>
+
+	<table name="Alternator Target Duty High Mode (Temp)" category="Cooling and A/C - Added" address="d2cae" type="2D" scaling="Multiplier_U16_305_100_SR">
+		<table name="Temperature" address="d2c14" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
+	</table>
+
+	<table name="Alternator Target Duty Economy Mode (Temp)" category="Cooling and A/C - Added" address="d2cce" type="2D" scaling="Multiplier_U16_305_100_SR">
+		<table name="Temperature" address="d2c14" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
+	</table>
+
+	<table name="Alternator Target Duty Minimum Base (Temp)" category="Cooling and A/C - Added" address="d2cee" type="2D" scaling="Multiplier_U16_305_100_SR">
+		<table name="Temperature" address="d2c14" type="Y Axis" elements="16" scaling="Temp_C_SR"/>
+	</table>
+
+	<!-- ================= ALTERNATOR & CHARGING 1D CONSTANTS (0xD2BEC - 0xD2C10) ================= -->
+	<table name="Alternator Post-Start Stabilization Delay (s)" category="Cooling and A/C - Added" address="d2bec" type="1D" scaling="U16_Raw_SR"/>
+
+	<table name="Alternator High Charge Hold Timer (s)" category="Cooling and A/C - Added" address="d2bee" type="1D" scaling="U16_Raw_SR"/>
+
+	<table name="Alternator Battery Voltage Min Limit (V)" category="Cooling and A/C - Added" address="d2bf4" type="1D" scaling="Float_Raw_SR"/>
+
+	<table name="Alternator Battery Voltage Max Cutoff (V)" category="Cooling and A/C - Added" address="d2bf8" type="1D" scaling="Float_Raw_SR"/>
+
+	<table name="Alternator Control Max RPM" category="Cooling and A/C - Added" address="d2bfc" type="1D" scaling="Float_Raw_SR"/>
+
+	<table name="Alternator Cold Weather Charge Temp (°C)" category="Cooling and A/C - Added" address="d2c00" type="1D" scaling="Temp_C_SR"/>
+
+	<table name="Alternator Duty Cycle Step" category="Cooling and A/C - Added" address="d2c04" type="1D" scaling="Float_Raw_SR"/>
+
+	<table name="Alternator Economy Mode Disable Temp (°C)" category="Cooling and A/C - Added" address="d2c08" type="1D" scaling="Temp_C_SR"/>
+
+	<table name="Alternator Economy Mode Min Vehicle Speed (km/h)" category="Cooling and A/C - Added" address="d2c10" type="1D" scaling="Float_Raw_SR"/>
+
+	<!-- ================= RADIATOR FAN & COOLING THRESHOLDS (0xD36D0 - 0xD38C8) ================= -->
+	<table name="Radiator Fan Base Temp Thresholds (4 Stages)" category="Cooling and A/C - Added" address="d36d0" type="2D" scaling="Temp_C_SR">
+		<table name="Stage (°C)" type="Static X Axis" elements="4">
+			<data>Stage 1</data>
+			<data>Stage 2</data>
+			<data>Stage 3</data>
+			<data>Stage 4</data>
+		</table>
+	</table>
+
+	<table name="Radiator Fan Temp Thresholds Mode A (Off / On)" category="Cooling and A/C - Added" address="d3750" type="2D" scaling="Temp_C_SR">
+		<table name="Fan State (°C)" type="Static X Axis" elements="4">
+			<data>Low Off</data>
+			<data>Low On</data>
+			<data>High Off</data>
+			<data>High On</data>
+		</table>
+	</table>
+
+	<table name="Radiator Fan Temp Thresholds Mode B (Off / On)" category="Cooling and A/C - Added" address="d3760" type="2D" scaling="Temp_C_SR">
+		<table name="Fan State (°C)" type="Static X Axis" elements="4">
+			<data>Low Off</data>
+			<data>Low On</data>
+			<data>High Off</data>
+			<data>High On</data>
+		</table>
+	</table>
+
+	<table name="Radiator Fan Vehicle Speed Thresholds (Off / On)" category="Cooling and A/C - Added" address="d3770" type="2D" scaling="Float_Raw_SR">
+		<table name="Speed (km/h)" type="Static X Axis" elements="4">
+			<data>Low Disable</data>
+			<data>Low Enable</data>
+			<data>High Disable</data>
+			<data>High Enable</data>
+		</table>
+	</table>
+
+	<table name="Radiator Fan Failsafe Emergency Temp (Off / On)" category="Cooling and A/C - Added" address="d3780" type="2D" scaling="Temp_C_SR">
+		<table name="Temp (°C)" type="Static X Axis" elements="2">
+			<data>Off</data>
+			<data>On</data>
+		</table>
+	</table>
+
+	<table name="Radiator Fan Duty 2D A (ECT)" category="Cooling and A/C - Added" address="d37f0" type="2D" scaling="Float_Raw_SR">
+		<table name="Coolant Temperature" address="d37cc" type="Y Axis" elements="9" scaling="Temp_C_SR"/>
+	</table>
+
+	<table name="Radiator Fan Duty 2D B (ECT)" category="Cooling and A/C - Added" address="d3838" type="2D" scaling="Float_Raw_SR">
+		<table name="Coolant Temperature" address="d3814" type="Y Axis" elements="9" scaling="Temp_C_SR"/>
+	</table>
+
+	<table name="Radiator Fan Duty 2D C (ECT)" category="Cooling and A/C - Added" address="d3880" type="2D" scaling="Float_Raw_SR">
+		<table name="Coolant Temperature" address="d385c" type="Y Axis" elements="9" scaling="Temp_C_SR"/>
+	</table>
+
+	<table name="Radiator Fan Duty 2D D (Engine Load)" category="Cooling and A/C - Added" address="d38c8" type="2D" scaling="Float_Raw_SR">
+		<table name="Engine Load" address="d38a4" type="Y Axis" elements="9" scaling="Float_Raw_SR"/>
+	</table>
+
+	<!-- ================= CRUISE CONTROL & GEAR DETERMINATION (0xC3ED8 - 0xC414B) ================= -->
+	<table name="Cruise Control Min Speed Thresholds (km/h)" category="Transmission &amp; Cruise - Added" address="c3ed8" type="2D" scaling="Float_Raw_SR">
+		<table name="Threshold (km/h)" type="Static X Axis" elements="3">
+			<data>Min Disable</data>
+			<data>Set Min</data>
+			<data>Resume Min</data>
+		</table>
+	</table>
+
+	<table name="Cruise Control Max RPM Cutoff" category="Transmission &amp; Cruise - Added" address="c3f0c" type="2D" scaling="Float_Raw_SR">
+		<table name="Engine Speed (RPM)" type="Static X Axis" elements="2">
+			<data>Enable</data>
+			<data>Disable</data>
+		</table>
+	</table>
+
+	<table name="Cruise Control Max Speed Limit (km/h)" category="Transmission &amp; Cruise - Added" address="c3f18" type="1D" scaling="Float_Raw_SR"/>
+
+	<table name="Cruise Control Extended Speed Limits (Min / Max)" category="Transmission &amp; Cruise - Added" address="c3f3c" type="2D" scaling="Float_Raw_SR">
+		<table name="Speed (km/h)" type="Static X Axis" elements="2">
+			<data>Min Ceiling</data>
+			<data>Max Ceiling</data>
+		</table>
+	</table>
+
+	<table name="Gear Determination Thresholds A (5 Thresholds)" category="Transmission &amp; Cruise - Added" address="c4124" type="2D" scaling="Float_Raw_SR">
+		<table name="Gear Switch Point" type="Static X Axis" elements="5">
+			<data>1st-2nd</data>
+			<data>2nd-3rd</data>
+			<data>3rd-4th</data>
+			<data>4th-5th</data>
+			<data>5th-6th</data>
+		</table>
+	</table>
+
+	<table name="Gear Determination Thresholds B (5 Thresholds)" category="Transmission &amp; Cruise - Added" address="c4138" type="2D" scaling="Float_Raw_SR">
+		<table name="Gear Switch Point" type="Static X Axis" elements="5">
+			<data>1st-2nd</data>
+			<data>2nd-3rd</data>
+			<data>3rd-4th</data>
+			<data>4th-5th</data>
+			<data>5th-6th</data>
+		</table>
+	</table>
+
+	<!-- ================= END OF CALIBRATION BLOCK: 3D TORQUE / AIRFLOW MODEL (0xDF1A4) ================= -->
+	<table name="Calculated Engine Torque / Airflow Model 3D (Pedal/RPM)" category="DBW / Torque - Added" address="df1a4" type="3D" scaling="Float_Raw_SR">
+		<table name="Accelerator Pedal Angle" address="df144" type="X Axis" elements="16" scaling="AcceleratorPedalAngle(%)1"/>
+		<table name="Engine Speed" address="df184" type="Y Axis" elements="8" scaling="RPM"/>
+	</table>
+
 
 </rom>
