@@ -1,0 +1,1673 @@
+<rom>
+	<romid>
+		<xmlid>EE5I500B</xmlid>
+		<internalidaddress>2004</internalidaddress>
+		<internalidstring>EE5I500B</internalidstring>
+		<ecuid>7532164007</ecuid>
+		<make>Subaru</make>
+		<market>EDM</market>
+		<model>Outback</model>
+		<submodel>2.5i</submodel>
+		<transmission>MT</transmission>
+		<year>10</year>
+		<flashmethod>subarucan</flashmethod>
+		<memmodel>SH7058</memmodel>
+		<checksummodule>subarudbw</checksummodule>
+	</romid>
+
+	<include>32BITBASE</include>
+	<scaling name="Multiplier_U8_SR" units="multiplier" toexpr="x*0.0078125" frexpr="x/0.0078125" format="%.3f" min="0" max="2" inc="0.01" storagetype="uint8" endian="big"/>
+	<scaling name="Multiplier_U16_488_SR" units="multiplier" toexpr="x*0.0004882813" frexpr="x/0.0004882813" format="%.4f" min="0" max="32" inc="0.01" storagetype="uint16" endian="big"/>
+	<scaling name="Offset_U16_305_SR" units="offset" toexpr="x*0.00003051758-1" frexpr="(x+1)/0.00003051758" format="%.4f" min="-1" max="1" inc="0.001" storagetype="uint16" endian="big"/>
+	<scaling name="Offset_U16_05_SR" units="offset" toexpr="x*0.00001525879-0.5" frexpr="(x+0.5)/0.00001525879" format="%.4f" min="-0.5" max="0.5" inc="0.001" storagetype="uint16" endian="big"/>
+	<scaling name="RPM_U16_195_SR" units="RPM" toexpr="x*0.1953125" frexpr="x/0.1953125" format="%.0f" min="0" max="10000" inc="5" storagetype="uint16" endian="big"/>
+	<scaling name="U8_Raw_SR" units="raw" toexpr="x" frexpr="x" format="%.0f" min="0" max="255" inc="1" storagetype="uint8" endian="big"/>
+	<scaling name="Airflow_g_sec_SR" units="g/s" toexpr="x*0.001525879" frexpr="x/0.001525879" format="%.2f" min="0" max="100" inc="0.1" storagetype="uint16" endian="big"/>
+	<scaling name="Torque_Nm_SR" units="Nm" toexpr="x" frexpr="x" format="%.1f" min="0" max="500" inc="1" storagetype="float" endian="big"/>
+	<scaling name="Timing_Deg_SR" units="degrees" toexpr="x*0.3515625-20" frexpr="(x+20)/0.3515625" format="%.2f" min="-20" max="60" inc="0.35" storagetype="uint8" endian="big"/>
+	<scaling name="Timing_Deg45_SR" units="degrees" toexpr="x*0.3515625-45" frexpr="(x+45)/0.3515625" format="%.2f" min="-45" max="45" inc="0.35" storagetype="uint8" endian="big"/>
+	<scaling name="Idle_Timing_Comp_SR" units="degrees" toexpr="x*0.078125-10" frexpr="(x+10)/0.078125" format="%.2f" min="-10" max="10" inc="0.08" storagetype="uint8" endian="big"/>
+	<scaling name="Multiplier_U16_SR" units="multiplier" toexpr="x*0.0078125" frexpr="x/0.0078125" format="%.3f" min="0" max="512" inc="0.01" storagetype="uint16" endian="big"/>
+	<scaling name="Multiplier_U16_305_SR" units="multiplier" toexpr="x*0.00003051758" frexpr="x/0.00003051758" format="%.4f" min="0" max="2" inc="0.001" storagetype="uint16" endian="big"/>
+	<scaling name="Load_Delta_SR" units="g/rev" toexpr="x" frexpr="x" format="%.3f" min="-1" max="1" inc="0.01" storagetype="float" endian="big"/>
+	<scaling name="Float_Raw_SR" units="raw" toexpr="x" frexpr="x" format="%.2f" min="-1000" max="10000" inc="1" storagetype="float" endian="big"/>
+	<scaling name="U16_Raw_SR" units="raw" toexpr="x" frexpr="x" format="%.0f" min="0" max="65535" inc="1" storagetype="uint16" endian="big"/>
+	<scaling name="steps" units="steps" toexpr="x" frexpr="x" format="%.0f" min="0" max="128" inc="1" storagetype="uint16" endian="big"/>
+	<scaling name="Misfire_Thresh_SR" units="threshold" toexpr="x*0.1220703" frexpr="x/0.1220703" format="%.1f" min="0" max="8000" inc="1" storagetype="uint16" endian="big"/>
+	<scaling name="Knock_Advance_U8_SR" units="degrees" toexpr="x*0.3515625" frexpr="x/0.3515625" format="%.2f" min="0" max="90" inc="0.35" storagetype="uint8" endian="big"/>
+	<scaling name="Knock_Noise_Float_SR" units="volts/raw" toexpr="x" frexpr="x" format="%.3f" min="-100" max="2000" inc="0.1" storagetype="float" endian="big"/>
+	<scaling name="Load_Comp_U8_SR" units="multiplier" toexpr="x*0.00390625+0.5" frexpr="(x-0.5)/0.00390625" format="%.4f" min="0.5" max="1.5" inc="0.004" storagetype="uint8" endian="big"/>
+	<scaling name="Percent_U8_255_SR" units="%" toexpr="x*0.3921568" frexpr="x/0.3921568" format="%.1f" min="0" max="100" inc="0.4" storagetype="uint8" endian="big"/>
+
+
+	<table name="Rear O2 Compensation" category="ALPHA - Fueling - Closed Loop" address="3083c" type="2D" scaling="A/FLearning#1Limits(%)">
+		<table name="Limits" type="Static X Axis" elements="2">
+			<data>High</data>
+			<data>Low</data>
+		</table>
+	</table>
+
+	<table name="A/F Correction #3 Limits" category="ALPHA - AF Correction / Learning" address="31f7c" type="2D" scaling="A/FLearning#1Limits(%)">
+		<table name="Limits" type="Static X Axis" elements="2">
+			<data>High</data>
+			<data>Low</data>
+		</table>
+	</table>
+
+	<table name="AF 3 Correction Limits" address="31f7c" scaling="A/FLearning#1Limits(%)"/>
+
+	<table name="A/F Learning #3 Limits" category="ALPHA - AF Correction / Learning" address="335a0" type="2D" scaling="A/FLearning#1Limits(%)">
+		<table name="Limits" type="Static X Axis" elements="2">
+			<data>High</data>
+			<data>Low</data>
+		</table>
+	</table>
+
+	<table name="EGR Valve A" category="EXPERIMENTAL - EGR" address="cca1c" type="3D" scaling="steps">
+		<table name="Engine Load (g/rev)" address="cc9b0" type="X Axis" elements="10" scaling="g/rev"/>
+		<table name="Engine Speed (RPM)" address="cc9d8" type="Y Axis" elements="17" scaling="RPM"/>
+	</table>
+
+	<table name="EGR Valve B" category="EXPERIMENTAL - EGR" address="ccbdc" type="3D" scaling="steps">
+		<table name="Engine Load (g/rev)" address="ccb70" type="X Axis" elements="10" scaling="g/rev"/>
+		<table name="Engine Speed (RPM)" address="ccb98" type="Y Axis" elements="17" scaling="RPM"/>
+	</table>
+
+	<table name="ECT Min" category="EXPERIMENTAL - AVLS" address="d3c24" type="2D" scaling="DegreesF">
+		<table name="Coolant Temperature" type="Static X Axis" elements="2">
+			<data>Low</data>
+			<data>High</data>
+		</table>
+	</table>
+
+	<table name="ECT Max" category="EXPERIMENTAL - AVLS" address="d3c2c" type="2D" scaling="DegreesF">
+		<table name="Coolant Temperature" type="Static X Axis" elements="2">
+			<data>Low</data>
+			<data>High</data>
+		</table>
+	</table>
+
+	<table name="TPS Required High Mode Switchover Maximum" category="EXPERIMENTAL - AVLS" address="d3edc" type="2D" scaling="AcceleratorPedalAngle(%)1">
+		<table name="Engine Speed (RPM)" address="d3ec0" type="X Axis" elements="7" scaling="RPM"/>
+	</table>
+
+	<table name="TPS Required High Mode Switchover Non-Cruise" category="EXPERIMENTAL - AVLS" address="d3e6c" type="2D" scaling="AcceleratorPedalAngle(%)1">
+		<table name="Engine Speed (RPM)" address="d3e50" type="X Axis" elements="7" scaling="RPM"/>
+	</table>
+
+	<table name="TPS Required High Mode Switchover Cruise" category="EXPERIMENTAL - AVLS" address="d3ea4" type="2D" scaling="AcceleratorPedalAngle(%)1">
+		<table name="Engine Speed (RPM)" address="d3e88" type="X Axis" elements="7" scaling="RPM"/>
+	</table>
+
+	<table name="Minimum RPM High Mode A" category="EXPERIMENTAL - AVLS" address="d3c58" type="2D" scaling="RPM">
+		<table name="Engine Speed (RPM)" type="Static X Axis" elements="2">
+			<data>Low</data>
+			<data>High</data>
+		</table>
+	</table>
+
+	<table name="Minimum RPM High Mode B" category="EXPERIMENTAL - AVLS" address="d3c60" type="2D" scaling="RPM">
+		<table name="Engine Speed (RPM)" type="Static X Axis" elements="2">
+			<data>Low</data>
+			<data>High</data>
+		</table>
+	</table>
+
+	<table name="Maximum RPM Low Mode A" category="EXPERIMENTAL - AVLS" address="d3c68" type="2D" scaling="RPM">
+		<table name="Engine Speed (RPM)" type="Static X Axis" elements="2">
+			<data>Low</data>
+			<data>High</data>
+		</table>
+	</table>
+
+	<table name="Maximum RPM Low Mode B" category="EXPERIMENTAL - AVLS" address="d3c3c" type="2D" scaling="RPM">
+		<table name="Engine Speed (RPM)" type="Static X Axis" elements="2">
+			<data>Low</data>
+			<data>High</data>
+		</table>
+	</table>
+
+	<table name="Minimum Run Time High Mode On" category="EXPERIMENTAL - AVLS" address="d3c06" type="1D" scaling="counterthreshold1"/>
+
+	<table name="Engine Load Limit" category="EXPERIMENTAL - Mass Airflow / Engine Limit" address="c42bc" type="2D" scaling="EngineLoad(g/rev)">
+		<table name="Y" address="c4270" type="X Axis" elements="19" scaling="RPM"/>
+	</table>
+
+	<table name="Manifold Pressure Sensor Scaling" address="d2f88">
+	</table>
+
+	<table name="Manifold Pressure Sensor Limits (CEL)" address="d2f50">
+	</table>
+
+	<table name="Manifold Pressure Sensor CEL Delays" address="d2f1d">
+	</table>
+
+	<table name="Primary Open Loop Fueling Additive" address="cae18">
+		<table name="Engine Load" address="cadec" elements="8"/>
+		<table name="Engine Speed" address="cae0c" elements="3"/>
+	</table>
+
+	<table name="Primary Open Loop Fueling A" address="cae8c">
+		<table name="Engine Load" address="cae30" elements="13"/>
+		<table name="Engine Speed" address="cae64" elements="10"/>
+	</table>
+
+	<table name="Primary Open Loop Fueling B" address="caf70">
+		<table name="Engine Load" address="caf10" elements="13"/>
+		<table name="Engine Speed" address="caf44" elements="11"/>
+	</table>
+
+	<table name="Primary Open Loop Fueling (Failsafe)" address="caf70">
+		<table name="Engine Load" address="caf10" elements="13"/>
+		<table name="Engine Speed" address="caf44" elements="11"/>
+	</table>
+
+	<table name="Primary Open Loop Fuel Map Switch (IAM)" address="c8048">
+	</table>
+
+	<table name="Minimum Active Primary Open Loop Enrichment" address="c804c">
+	</table>
+
+	<table name="Primary Open Loop Fueling Compensation (ECT)" address="c9764">
+		<table name="Coolant Temperature" address="c839c"/>
+	</table>
+
+	<table name="Front Oxygen Sensor Scaling" address="d320c">
+		<table name="Front Oxygen Sensor" address="d31d8"/>
+	</table>
+
+	<table name="Front Oxygen Sensor Rich Limit" address="237c4">
+	</table>
+
+	<table name="Front Oxygen Sensor Compensation (Atm. Pressure)" address="c444c">
+		<table name="Atmospheric Pressure" address="c443c"/>
+	</table>
+
+	<table name="CL Fueling Target Compensation (Load)" address="c1008">
+		<table name="Engine Load" address="c0f5c" elements="24"/>
+		<table name="Engine Speed" address="c0fbc" elements="19"/>
+	</table>
+
+	<table name="CL Fueling Target Compensation (Load)(MT)" address="c1444">
+		<table name="Engine Load" address="c1398" elements="24"/>
+		<table name="Engine Speed" address="c13f8" elements="19"/>
+	</table>
+
+	<table name="CL Fueling Target Compensation A (Load)" address="cb794">
+		<table name="Engine Load" address="cb71c"/>
+		<table name="Engine Speed" address="cb748" elements="19"/>
+	</table>
+
+	<table name="CL Fueling Target Compensation B (Load)" address="cb9b0">
+		<table name="Engine Load" address="cb938"/>
+		<table name="Engine Speed" address="cb964" elements="19"/>
+	</table>
+
+	<table name="CL Fueling Target Compensation C (Load)" address="cbbd0">
+		<table name="Engine Load" address="cbb54"/>
+		<table name="Engine Speed" address="cbb80" elements="20"/>
+	</table>
+
+	<table name="CL Fueling Target Compensation D (Load)" address="cbe04">
+		<table name="Engine Load" address="cbd88"/>
+		<table name="Engine Speed" address="cbdb4" elements="20"/>
+	</table>
+
+	<table name="CL Fueling Target Compensation (ECT)" address="cb6bc">
+		<table name="Coolant Temperature" address="c839c"/>
+		<table name="Engine Load" address="cb6b0"/>
+	</table>
+
+	<table name="CL Fueling Target Compensation (ECT) Disable" address="c7ee8">
+	</table>
+
+	<table name="CL to OL Delay" address="c7d08">
+		<table name="Delay Values" elements="2"/>
+	</table>
+
+	<table name="CL to OL Delay A (Atm. Pressure)" address="c9c24">
+		<table name="Atmospheric Pressure" address="c9c08"/>
+	</table>
+
+	<table name="CL to OL Delay B (Atm. Pressure)" address="c9c50">
+		<table name="Atmospheric Pressure" address="c9c34"/>
+	</table>
+
+	<table name="CL to OL Transition with Delay (Accelerator)" address="c89a8">
+		<table name="Engine Speed" address="c8968"/>
+	</table>
+
+	<table name="CL to OL Transition with Delay Throttle Hysteresis" address="c8050">
+	</table>
+
+	<table name="CL to OL Transition with Delay (Base Pulse Width)" address="c9be8">
+		<table name="Engine Speed" address="c9ba8"/>
+	</table>
+
+	<table name="CL to OL Transition with Delay A (Base Pulse Width)" address="c9be8">
+		<table name="Engine Speed" address="c9ba8"/>
+	</table>
+
+	<table name="CL to OL Transition with Delay B (Base Pulse Width)" address="c9ce0">
+		<table name="Engine Speed" address="c9ca0"/>
+	</table>
+
+	<table name="CL to OL Transition with Delay BPW Hysteresis" address="c8054">
+	</table>
+
+	<table name="CL Delay Minimum (ECT)" address="c8058">
+	</table>
+	
+	<table name="CL Delay Maximum Engine Speed A" address="c8064">
+	</table>
+
+	<table name="CL Delay Maximum Engine Speed B" address="c8060">
+	</table>
+
+	<table name="CL Delay Engine Speed B Counter Threshold" address="c7d02">
+	</table>
+
+	<table name="CL Delay Maximum (Throttle) A" address="c805c">
+	</table>
+
+	<table name="CL Delay Throttle A Counter Threshold" address="c7d00">
+	</table>
+
+	<table name="CL Delay Maximum (Throttle) B (ECT)" address="c89b8">
+		<table name="Coolant Temperature" address="c839c"/>
+	</table>
+
+	<table name="Injector Latency_" address="cb4d8">
+		<table name="Battery Output" address="cb4b8"/>
+		<table name="Manifold Pressure" address="cb4cc"/>
+	</table>
+
+	<table name="Injector Flow Scaling" address="c7da8">
+	</table>
+
+	<table name="Per Injector Primary Fuel Offset Compensation A" address="cb088">
+		<table name="Last Calculated Base Pulse Width" address="cb04c"/>
+		<table name="Engine Speed" address="cb06c" elements="7"/>
+	</table>
+
+	<table name="Per Injector Primary Fuel Offset Compensation B" address="cb0fc">
+		<table name="Last Calculated Base Pulse Width" address="cb0c0"/>
+		<table name="Engine Speed" address="cb0e0" elements="7"/>
+	</table>
+
+	<table name="Per Injector Primary Fuel Offset Compensation C" address="cb170">
+		<table name="Last Calculated Base Pulse Width" address="cb134"/>
+		<table name="Engine Speed" address="cb154" elements="7"/>
+	</table>
+
+	<table name="Per Injector Primary Fuel Offset Compensation D" address="cb1e4">
+		<table name="Last Calculated Base Pulse Width" address="cb1a8"/>
+		<table name="Engine Speed" address="cb1c8" elements="7"/>
+	</table>
+
+	<table name="Per Injector Pulse Width Compensation A" address="cb088">
+		<table name="Last Calculated Base Pulse Width" address="cb04c" elements="8"/>
+		<table name="Engine Speed" address="cb06c" elements="7"/>
+	</table>
+
+	<table name="Per Injector Pulse Width Compensation B" address="cb0fc">
+		<table name="Last Calculated Base Pulse Width" address="cb0c0" elements="8"/>
+		<table name="Engine Speed" address="cb0e0" elements="7"/>
+	</table>
+
+	<table name="Per Injector Pulse Width Compensation C" address="cb170">
+		<table name="Last Calculated Base Pulse Width" address="cb134" elements="8"/>
+		<table name="Engine Speed" address="cb154" elements="7"/>
+	</table>
+
+	<table name="Per Injector Pulse Width Compensation D" address="cb1e4">
+		<table name="Last Calculated Base Pulse Width" address="cb1a8" elements="8"/>
+		<table name="Engine Speed" address="cb1c8" elements="7"/>
+	</table>
+
+	<table name="Cranking Fuel Injector Pulse Width A (ECT)" address="c8d42">
+		<table name="Coolant Temperature" address="c839c"/>
+	</table>
+
+	<table name="Cranking Fuel Injector Pulse Width B (ECT)" address="c8d62">
+		<table name="Coolant Temperature" address="c839c"/>
+	</table>
+
+	<table name="Cranking Fuel Injector Pulse Width C (ECT)" address="c8d82">
+		<table name="Coolant Temperature" address="c839c"/>
+	</table>
+
+	<table name="Cranking Fuel Injector Pulse Width D (ECT)" address="c8da2">
+		<table name="Coolant Temperature" address="c839c"/>
+	</table>
+
+	<table name="Cranking Fuel Injector Pulse Width E (ECT)" address="c8dc2">
+		<table name="Coolant Temperature" address="c839c"/>
+	</table>
+
+	<table name="Cranking Fuel Injector Pulse Width F (ECT)" address="c8de2">
+		<table name="Coolant Temperature" address="c839c"/>
+	</table>
+
+	<table name="Cranking Fuel Injector Pulse Width G (ECT)" address="c8e02">
+		<table name="Coolant Temperature" address="c839c"/>
+	</table>
+
+	<table name="Cranking Fuel Injector Pulse Width H (ECT)" address="c8e22">
+		<table name="Coolant Temperature" address="c839c"/>
+	</table>
+
+	<table name="Cranking Fuel Injector Pulse Width I (ECT)" address="c8e42">
+		<table name="Coolant Temperature" address="c839c"/>
+	</table>
+
+	<table name="Cranking Fuel IPW Compensation A (RPM)" address="ca950">
+		<table name="Engine Speed" address="ca920"/>
+		<table name="Coolant Temperature" address="ca934"/>
+	</table>
+
+	<table name="Cranking Fuel IPW Compensation B (RPM)" address="caa14">
+		<table name="Engine Speed" address="ca9dc"/>
+		<table name="Coolant Temperature" address="ca9f0"/>
+	</table>
+
+	<table name="Cranking Fuel IPW Compensation (MAP)" address="c8594">
+		<table name="Manifold Pressure" address="c856c"/>
+	</table>
+
+	<table name="Cranking Fuel IPW Compensation (Accelerator)" address="c85b8">
+		<table name="Accelerator Pedal Angle" address="c85a0"/>
+	</table>
+
+	<table name="Cranking Fuel IPW Compensation (IAT)" address="c85d4">
+		<table name="Intake Temperature" address="c85c0"/>
+	</table>
+
+	<table name="Throttle Tip-in Enrichment A" address="ca230">
+		<table name="Throttle Angle Change" address="ca1e8"/>
+	</table>
+
+	<table name="Throttle Tip-in Enrichment B" address="ca29c">
+		<table name="Throttle Angle Change" address="ca254"/>
+	</table>
+
+	<table name="Minimum Tip-in Enrichment Activation" address="c8230">
+	</table>
+
+	<table name="Minimum Tip-in Enrichment Activation (Throttle)" address="c822c">
+	</table>
+
+	<table name="Tip-in Enrichment Compensation (RPM)" address="c8bbc">
+		<table name="Engine Speed" address="c8b98"/>
+	</table>
+
+	<table name="Tip-in Enrichment Compensation (MRP)" address="c8bec">
+		<table name="Manifold Pressure" address="c8bc8"/>
+	</table>
+
+	<table name="Tip-in Enrichment Compensation A (ECT)" address="c8bf5">
+		<table name="Coolant Temperature" address="c839c"/>
+	</table>
+
+	<table name="Tip-in Enrichment Compensation B (ECT)" address="ca2c0">
+		<table name="Coolant Temperature" address="c839c"/>
+	</table>
+
+	<table name="Tip-in Enrichment Compensation C (ECT)" address="ca2e0">
+		<table name="Coolant Temperature" address="c839c"/>
+	</table>
+
+	<table name="Tip-in Enrichment Compensation D (ECT)" address="ca320">
+		<table name="Coolant Temperature" address="c83dc"/>
+	</table>
+
+	<table name="Tip-in Enrichment Compensation D (ECT) Activation" address="c8234">
+	</table>
+
+	<table name="Tip-in Enrichment Disable Applied Counter Threshold" address="c7cc3">
+	</table>
+
+	<table name="Tip-in Enrichment Disable Applied Counter Threshold A (ECT)" address="c8c05">
+		<table name="Coolant Temperature" address="c839c"/>
+	</table>
+
+	<table name="Tip-in Enrichment Disable Applied Counter Threshold B (ECT)" address="c8c15">
+		<table name="Coolant Temperature" address="c839c"/>
+	</table>
+
+	<table name="Tip-in Enrichment Applied Counter Reset" address="c7cc4">
+	</table>
+
+	<table name="Tip-in Enrichment Disable Throttle Cumulative Threshold" address="c824c">
+	</table>
+
+	<table name="Tip-in Enrichment Disable Throttle Cumulative Threshold A (ECT)" address="ca340">
+		<table name="Coolant Temperature" address="c839c"/>
+	</table>
+
+	<table name="Tip-in Enrichment Disable Throttle Cumulative Threshold B (ECT)" address="ca340">
+		<table name="Coolant Temperature" address="c839c"/>
+	</table>
+
+	<table name="Tip-in Throttle Cumulative Reset" address="c7cc5">
+	</table>
+
+	<table name="Min Primary Base Enrichment 1 Cruise" address="cabbc">
+		<table name="Coolant Temperature" address="c839c"/>
+		<table name="Engine Load" address="cab9c" elements="8"/>
+	</table>
+
+	<table name="Min Primary Base Enrich 2 Initial Start 1A" address="c8f22">
+		<table name="Coolant Temperature" address="c839c"/>
+	</table>
+
+	<table name="Min Primary Base Enrich 2 Initial Start 1B" address="c8f42">
+		<table name="Coolant Temperature" address="c839c"/>
+	</table>
+
+	<table name="Min Primary Base Enrich 2 Initial Start 2A" address="c8f82">
+		<table name="Coolant Temperature" address="c839c"/>
+	</table>
+
+	<table name="Min Primary Base Enrich 2 Initial Start 2B" address="c8fe2">
+		<table name="Coolant Temperature" address="c839c"/>
+	</table>
+
+	<table name="Min Primary Base Enrich 2 Decay Step 1" address="c8fa2">
+		<table name="Coolant Temperature" address="c839c"/>
+	</table>
+
+	<table name="Min Primary Base Enrich 2 Decay Step 2" address="c8fc2">
+		<table name="Coolant Temperature" address="c839c"/>
+	</table>
+
+	<table name="A/F Learning #1 Limits" address="c7fa0">
+	</table>
+
+	<table name="A/F Learning #1 Airflow Ranges" address="c7fc0">
+	</table>
+
+	<table name="MAF Limit (Maximum)" address="c3e58">
+	</table>
+
+	<table name="MAF Sensor Scaling" address="d3118">
+		<table name="MAF sensor" address="d3058" elements="48"/>
+	</table>
+
+	<table name="MAF Compensation (IAT)" address="c4930">
+		<table name="Intake Temperature" address="c48fc"/>
+		<table name="Mass Airflow" address="c4910"/>
+	</table>
+
+	<table name="Engine Load Limit (Maximum)" address="226ec">
+	</table>
+
+	<table name="Engine Load Limit B Maximum (RPM)" address="cfe88">
+		<table name="Engine Speed" address="cfe80"/>
+	</table>
+
+	<table name="Engine Load Compensation A (MP)" address="c49bc">
+		<table name="Manifold Pressure" address="c4958"/>
+		<table name="Engine Speed" address="c4984"/>
+	</table>
+
+	<table name="Engine Load Compensation B (MP)" address="c4abc">
+		<table name="Manifold Pressure" address="c4a58"/>
+		<table name="Engine Speed" address="c4a84"/>
+	</table>
+
+	<table name="Base Timing A" address="ce824">
+		<table name="Engine Load" address="ce79c"/>
+		<table name="Engine Speed" address="ce7d8" elements="19"/>
+	</table>
+
+	<table name="Base Timing B" address="ce9cc">
+		<table name="Engine Load" address="ce944"/>
+		<table name="Engine Speed" address="ce980" elements="19"/>
+	</table>
+
+	<table name="Base Timing C" address="ceb74">
+		<table name="Engine Load" address="ceaec"/>
+		<table name="Engine Speed" address="ceb28" elements="19"/>
+	</table>
+
+	<table name="Base Timing D" address="ced1c">
+		<table name="Engine Load" address="cec94"/>
+		<table name="Engine Speed" address="cecd0" elements="19"/>
+	</table>
+
+	<table name="Base Timing E" address="cf504">
+		<table name="Engine Load" address="cf47c"/>
+		<table name="Engine Speed" address="cf4b8" elements="19"/>
+	</table>
+
+	<table name="Base Timing F" address="cf6ac">
+		<table name="Engine Load" address="cf624" elements="15"/>
+		<table name="Engine Speed" address="cf660" elements="19"/>
+	</table>
+
+	<table name="Base Timing Primary Cruise" address="ce824">
+		<table name="Engine Load" address="ce79c" elements="15"/>
+		<table name="Engine Speed" address="ce7d8" elements="19"/>
+	</table>
+
+	<table name="Base Timing Reference Cruise (AVCS related)" address="ceb74">
+		<table name="Engine Load" address="ceaec"/>
+		<table name="Engine Speed" address="ceb28"/>
+	</table>
+
+	<table name="Base Timing Primary Non-Cruise" address="ce9cc">
+		<table name="Engine Load" address="ce944"/>
+		<table name="Engine Speed" address="ce980"/>
+	</table>
+
+	<table name="Base Timing Reference Non-Cruise (AVCS related)" address="ced1c">
+		<table name="Engine Load" address="cec94"/>
+		<table name="Engine Speed" address="cecd0"/>
+	</table>
+
+	<table name="Base Timing Idle (In-Gear)(Above Speed Threshold)_" address="ce75c">
+		<table name="Engine Speed" address="ce70c" elements="16"/>
+		<table name="Coolant Temperature" address="ce74c"/>
+	</table>
+
+	<table name="Base Timing Idle (In-Gear)(Below Speed Threshold)" address="cd465">
+		<table name="Engine Speed" address="cd260"/>
+	</table>
+
+	<table name="Base Timing Idle (Neutral)" address="cd4c4">
+		<table name="Engine Speed" address="cd4a0"/>
+	</table>
+
+	<table name="Base Timing Idle Vehicle Speed Threshold" address="cce80">
+	</table>
+
+	<table name="Knock Correction Advance Max A" address="cf504">
+		<table name="Engine Load" address="cf47c" elements="15"/>
+		<table name="Engine Speed" address="cf4b8" elements="19"/>
+	</table>
+
+	<table name="Knock Correction Advance Max B" address="cf6ac">
+		<table name="Engine Load" address="cf624" elements="15"/>
+		<table name="Engine Speed" address="cf660" elements="19"/>
+	</table>
+
+	<table name="Timing Compensation (IAT)" address="cd600">
+		<table name="Intake Temperature" address="cd5c0"/>
+	</table>
+
+	<table name="Timing Compensation (IAT) Activation" address="cee8c">
+		<table name="Engine Speed" address="cee3c" elements="16"/>
+		<table name="Engine Load" address="cee7c" elements="4"/>
+	</table>
+
+	<table name="Timing Compensation A (ECT)" address="cd57d">
+		<table name="Coolant Temperature" address="cd1e0"/>
+	</table>
+
+	<table name="Timing Compensation B (ECT)" address="cd58d">
+		<table name="Coolant Temperature" address="cd1e0"/>
+	</table>
+
+	<table name="Timing Compensation C (ECT)" address="cd59d">
+		<table name="Coolant Temperature" address="cd1e0"/>
+	</table>
+
+	<table name="Timing Compensation D (ECT)" address="cd5ad">
+		<table name="Coolant Temperature" address="cd1e0"/>
+	</table>
+
+	<table name="Timing Compensation Per Cylinder A" address="cf278">
+		<table name="Engine Speed" address="cf22c"/>
+		<table name="Engine Load" address="cf264" elements="5"/>
+	</table>
+
+	<table name="Timing Compensation Per Cylinder B" address="cf30c">
+		<table name="Engine Speed" address="cf2c0"/>
+		<table name="Engine Load" address="cf2f8" elements="5"/>
+	</table>
+
+	<table name="Timing Compensation Per Cylinder C" address="cf3a0">
+		<table name="Engine Speed" address="cf354"/>
+		<table name="Engine Load" address="cf38c" elements="5"/>
+	</table>
+
+	<table name="Timing Compensation Per Cylinder D" address="cf434">
+		<table name="Engine Speed" address="cf3e8"/>
+		<table name="Engine Load" address="cf420" elements="5"/>
+	</table>
+
+	<table name="Timing Compensation Per Cylinder E" address="cf110">
+		<table name="Engine Speed" address="cf0c8" elements="10"/>
+		<table name="Engine Load" address="cf0f0" elements="8"/>
+	</table>
+
+	<table name="Timing Comp Minimum Load (Per Cylinder)" address="cd0e8">
+	</table>
+
+	<table name="Timing Comp Maximum RPM (Per Cylinder)" address="cd0e4">
+	</table>
+
+	<table name="Timing Comp Minimum Coolant Temp (Per Cylinder)" address="cd0ec">
+	</table>
+
+	<table name="Feedback Correction Range (RPM)" address="cd0f4">
+	</table>
+
+	<table name="Feedback Correction Minimum Load_" address="cdcf0">
+		<table name="Engine Speed" address="cdce0"/>
+	</table>
+
+	<table name="Feedback Correction Retard Value_" address="ce608">
+		<table name="Engine Speed" address="ce5d4"/>
+	</table>
+
+	<table name="Feedback Correction Retard Limit" address="cd108">
+	</table>
+
+	<table name="Feedback Correction Negative Advance Value" address="cd10c">
+	</table>
+
+	<table name="Feedback Correction Negative Advance Delay_" address="cdd2c">
+		<table name="Engine Speed" address="cdcf8"/>
+	</table>
+
+	<table name="Extended Feedback Correction High RPM Compensation" address="cd024">
+	</table>
+
+	<table name="Fine Correction Range (RPM)" address="cd1c0">
+	</table>
+
+	<table name="Fine Correction Maximum (RPM)" address="cd1c8">
+	</table>
+
+	<table name="Fine Correction Range (Load)" address="cd1d0">
+	</table>
+
+	<table name="Fine Correction Rows (RPM)" address="cd168">
+	</table>
+
+	<table name="Fine Correction Columns (Load)" address="cd188">
+	</table>
+
+	<table name="Fine Correction Retard Value_" address="ce670">
+		<table name="Engine Speed" address="ce63c"/>
+	</table>
+
+	<table name="Fine Correction Retard Limit" address="cd1b4">
+	</table>
+
+	<table name="Fine Correction Advance Value" address="cd1b0">
+	</table>
+
+	<table name="Fine Correction Advance Limit" address="cd1ac">
+	</table>
+
+	<table name="Fine Correction Advance Delay" address="ccd94">
+	</table>
+
+	<table name="Rough Correction Range (RPM)" address="cd124">
+	</table>
+
+	<table name="Rough Correction Range (Load)" address="cd134">
+	</table>
+
+	<table name="Rough Correction Minimum KC Advance Map Value" address="cd144">
+	</table>
+
+	<table name="Rough Correction Learning Delay (Increasing)_" address="cdd70">
+		<table name="Engine Speed" address="cdd48"/>
+	</table>
+
+	<table name="Advance Multiplier (Initial)" address="cd148">
+	</table>
+
+	<table name="Advance Multiplier Step Value" address="cd14c">
+	</table>
+
+	<table name="Requested Torque A (Accelerator Pedal)" address="dcd50">
+		<table name="Accelerator Pedal Angle" address="dccbc" elements="17"/>
+		<table name="Engine Speed" address="dcd00" elements="20"/>
+	</table>
+
+	<table name="Requested Torque B (Accelerator Pedal)" address="dd0bc">
+		<table name="Accelerator Pedal Angle" address="dd028" elements="17"/>
+		<table name="Engine Speed" address="dd06c" elements="20"/>
+	</table>
+
+	<table name="Requested Torque C (Accelerator Pedal)" address="c36f0">
+		<table name="Accelerator Pedal Angle" address="c365c" elements="17"/>
+		<table name="Engine Speed" address="c36a0" elements="20"/>
+	</table>
+
+	<table name="Requested Torque D (Accelerator Pedal)" address="c3a2c">
+		<table name="Accelerator Pedal Angle" address="c3998" elements="17"/>
+		<table name="Engine Speed" address="c39dc" elements="20"/>
+	</table>
+
+	<table name="Requested Torque E (Accelerator Pedal)" address="c33b4">
+		<table name="Accelerator Pedal Angle" address="c3320" elements="17"/>
+		<table name="Engine Speed" address="c3364" elements="20"/>
+	</table>
+
+	<table name="Requested Torque F (Accelerator Pedal)" address="cc5cc">
+		<table name="Accelerator Pedal Angle" address="cc558" elements="13"/>
+		<table name="Engine Speed" address="cc58c" elements="16"/>
+	</table>
+
+	<table name="Target Throttle Plate Position Cruise (Requested Torque Ratio)" address="dd74c">
+		<table name="'Requested Torque (Accelerator Pedal)' to 'Requested Torque Base (RPM)'" address="dd62c" elements="53"/>
+		<table name="Engine Speed" address="dd700" elements="19"/>
+	</table>
+
+	<table name="Target Throttle Plate Position Non-Cruise (Requested Torque Ratio)" address="de04c">
+		<table name="'Requested Torque (Accelerator Pedal)' to 'Requested Torque Base (RPM)'" address="ddf2c" elements="53"/>
+		<table name="Engine Speed" address="de000" elements="19"/>
+	</table>
+
+	<table name="Target Throttle Plate Position Maximum (Requested Torque Ratio)" address="de964">
+		<table name="'Requested Torque (Accelerator Pedal)' to 'Requested Torque Base (RPM)'" address="de844" elements="53"/>
+		<table name="Engine Speed" address="de918" elements="19"/>
+	</table>
+
+	<table name="Target Throttle Plate Position (Requested Torque)" address="cc5cc">
+		<table name="Requested Torque" address="cc558" elements="13"/>
+		<table name="Engine Speed" address="cc58c"/>
+	</table>
+
+	<table name="Target Throttle Plate Position A (Requested Torque)" address="dd74c">
+		<table name="Requested Torque" address="dd62c" elements="53"/>
+		<table name="Engine Speed" address="dd700" elements="19"/>
+	</table>
+
+	<table name="Target Throttle Plate Position B (Requested Torque)" address="de04c">
+		<table name="Requested Torque" address="ddf2c" elements="53"/>
+		<table name="Engine Speed" address="de000" elements="19"/>
+	</table>
+
+	<table name="Target Throttle Plate Position Maximum (Requested Torque)" address="de964">
+		<table name="Requested Torque" address="de844" elements="53"/>
+		<table name="Engine Speed" address="de918" elements="19"/>
+	</table>
+
+	<table name="Rev Limit (Fuel Cut)" address="c82ac">
+	</table>
+
+	<table name="Rev Limit B" address="c82b4">
+	</table>
+
+	<table name="Rev Limit Fuel Resume (MP)" address="c82bc">
+	</table>
+
+	<table name="Speed Limiting Enable (Fuel Cut)" address="c82c4">
+	</table>
+
+	<table name="Speed Limiting Disable (Fuel Cut)" address="c82cc">
+	</table>
+
+	<table name="Speed Limiting (Throttle)_" address="dc668">
+	</table>
+
+	<table name="Speed Limiting (Throttle)" address="dc650">
+	</table>
+
+	<table name="Speed Limiting A (Throttle)" address="dc644">
+	</table>
+
+	<table name="Speed Limiting B (Throttle)" address="dc65c">
+	</table>
+
+	<table name="Fuel Temp Sensor Scaling" address="c0138">
+		<table name="Fuel Temp Sensor" address="c00c0"/>
+	</table>
+
+	<table name="Intake Temp Sensor Scaling" address="d3398">
+		<table name="Intake Temp Sensor" address="d3320"/>
+	</table>
+
+	<table name="Coolant Temp Sensor Scaling" address="d32b0">
+		<table name="Coolant Temp Sensor" address="d3240"/>
+	</table>
+
+	<table name="Radiator Fan Modes A (ECT)" address="d3760">
+	</table>
+
+	<table name="Radiator Fan Modes B (ECT)" address="d3770">
+	</table>
+
+	<table name="Radiator Fan Modes (Veh. Speed)" address="d3780">
+	</table>
+
+	<table name="Gear Determination Thresholds A" address="c4124">
+	</table>
+
+	<table name="Gear Determination Thresholds B" address="c4138">
+	</table>
+
+	<table name="Idle Speed Target A" address="d0602">
+		<table name="Coolant Temperature" address="d0188"/>
+	</table>
+
+	<table name="Idle Speed Target B" address="d0642">
+		<table name="Coolant Temperature" address="d0188"/>
+	</table>
+
+	<table name="Idle Speed Target C" address="d0682">
+		<table name="Coolant Temperature" address="d0188"/>
+	</table>
+
+	<table name="Idle Speed Target A (MT)" address="d05e2">
+		<table name="Coolant Temperature" address="d0188"/>
+	</table>
+
+	<table name="Idle Speed Target B (MT)" address="d0622">
+		<table name="Coolant Temperature" address="d0188"/>
+	</table>
+
+	<table name="Idle Speed Target C (MT)" address="d0662">
+		<table name="Coolant Temperature" address="d0188"/>
+	</table>
+
+	<table name="(P0000) PASS CODE (NO DTC DETECTED)" address="7344a"/>
+
+	<table name="(P0000) PASS CODE (NO DTC DETECTED)_" address="7344b"/>
+
+	<table name="(P0011) CAMSHAFT POS. - TIMING OVER-ADVANCED 1" address="7342d"/>
+
+	<table name="(P0021) CAMSHAFT POS. - TIMING OVER-ADVANCED 2" address="7342e"/>
+
+	<table name="(P0030) FRONT O2 SENSOR RANGE/PERF" address="7346f"/>
+
+	<table name="(P0031) FRONT O2 SENSOR LOW INPUT" address="73459"/>
+
+	<table name="(P0032) FRONT O2 SENSOR HIGH INPUT" address="73457"/>
+
+	<table name="(P0037) REAR O2 SENSOR LOW INPUT" address="73458"/>
+
+	<table name="(P0038) REAR O2 SENSOR HIGH INPUT" address="73456"/>
+
+	<table name="(P0051) HO2S CIRCUIT LOW B2 S1" address="7345f"/>
+
+	<table name="(P0052) HO2S CIRCUIT HIGH B2 S1" address="7345e"/>
+
+	<table name="(P0076) INTAKE VALVE CIRCUIT LOW (BANK 1)" address="7349e"/>
+
+	<table name="(P0077) INTAKE VALVE CONTROL HIGH (BANK 1)" address="7349d"/>
+
+	<table name="(P0082) INTAKE VALVE CONTROL LOW (BANK 2)" address="7349b"/>
+
+	<table name="(P0083) INTAKE VALVE CONTROL HIGH (BANK 2)" address="7349a"/>
+
+	<table name="(P0102) MAF SENSOR LOW INPUT" address="73409"/>
+
+	<table name="(P0103) MAF SENSOR HIGH INPUT" address="7340a"/>
+
+	<table name="(P0107) MAP SENSOR LOW INPUT" address="7345a"/>
+
+	<table name="(P0108) MAP SENSOR HIGH INPUT" address="7345b"/>
+
+	<table name="(P0112) IAT SENSOR LOW INPUT" address="73453"/>
+
+	<table name="(P0113) IAT SENSOR HIGH INPUT" address="73454"/>
+
+	<table name="(P0117) COOLANT TEMP SENSOR LOW INPUT" address="73412"/>
+
+	<table name="(P0118) COOLANT TEMP SENSOR HIGH INPUT" address="73413"/>
+
+	<table name="(P0122) TPS A LOW INPUT" address="73410"/>
+
+	<table name="(P0123) TPS A HIGH INPUT" address="73411"/>
+
+	<table name="(P0125) INSUFFICIENT COOLANT TEMP (FUELING)" address="73415"/>
+
+	<table name="(P0131) FRONT O2 SENSOR LOW INPUT" address="7344d"/>
+
+	<table name="(P0132) FRONT O2 SENSOR HIGH INPUT" address="7344f"/>
+
+	<table name="(P0133) FRONT O2 SENSOR SLOW RESPONSE" address="73437"/>
+
+	<table name="(P0134) FRONT O2 SENSOR NO ACTIVITY" address="7346d"/>
+
+	<table name="(P0137) REAR O2 SENSOR LOW VOLTAGE" address="7344c"/>
+
+	<table name="(P0138) REAR O2 SENSOR HIGH VOLTAGE" address="73451"/>
+
+	<table name="(P0139) REAR O2 SENSOR SLOW RESPONSE" address="73438"/>
+
+	<table name="(P0140) REAR O2 SENSOR NO ACTIVITY" address="734b9"/>
+
+	<table name="(P0152) O2 SENSOR CIRCUIT HIGH B2 S1" address="73450"/>
+
+	<table name="(P0171) SYSTEM TOO LEAN" address="73441"/>
+
+	<table name="(P0172) SYSTEM TOO RICH" address="73442"/>
+
+	<table name="(P0174) SYSTEM TOO LEAN B2" address="7343b"/>
+
+	<table name="(P0175) SYSTEM TOO RICH B2" address="7343c"/>
+
+	<table name="(P0181) FUEL TEMP SENSOR A RANGE/PERF" address="73421"/>
+
+	<table name="(P0182) FUEL TEMP SENSOR A LOW INPUT" address="7341f"/>
+
+	<table name="(P0183) FUEL TEMP SENSOR A HIGH INPUT" address="73420"/>
+
+	<table name="(P0197) OIL TEMP SENSOR LOW" address="73495"/>
+
+	<table name="(P0198) OIL TEMP SENSOR HIGH" address="734a0"/>
+
+	<table name="(P0222) TPS B LOW INPUT" address="73477"/>
+
+	<table name="(P0223) TPS B HIGH INPUT" address="73478"/>
+
+	<table name="(P0301) MISFIRE CYLINDER 1" address="73443"/>
+
+	<table name="(P0302) MISFIRE CYLINDER 2" address="73444"/>
+
+	<table name="(P0303) MISFIRE CYLINDER 3" address="73445"/>
+
+	<table name="(P0304) MISFIRE CYLINDER 4" address="73446"/>
+
+	<table name="(P0327) KNOCK SENSOR 1 LOW INPUT" address="7340e"/>
+
+	<table name="(P0328) KNOCK SENSOR 1 HIGH INPUT" address="7340f"/>
+
+	<table name="(P0332) KNOCK SENSOR 2 LOW INPUT" address="7340c"/>
+
+	<table name="(P0333) KNOCK SENSOR 2 HIGH INPUT" address="7340d"/>
+
+	<table name="(P0335) CRANKSHAFT POS. SENSOR A MALFUNCTION" address="73404"/>
+
+	<table name="(P0340) CAMSHAFT POS. SENSOR A MALFUNCTION" address="73407"/>
+
+	<table name="(P0400) EGR FLOW" address="73440"/>
+
+	<table name="(P0420) CAT EFFICIENCY BELOW THRESHOLD" address="7343d"/>
+
+	<table name="(P0442) EVAP LEAK DETECTED (SMALL)" address="7343e"/>
+
+	<table name="(P0447) EVAP VENT CONTROL CIRCUIT OPEN" address="73434"/>
+
+	<table name="(P0448) EVAP VENT CONTROL CIRCUIT SHORTED" address="73435"/>
+
+	<table name="(P0451) EVAP PRESSURE SENSOR RANGE/PERF" address="7341d"/>
+
+	<table name="(P0452) EVAP PRESSURE SENSOR LOW INPUT" address="7341b"/>
+
+	<table name="(P0453) EVAP PRESSURE SENSOR HIGH INPUT" address="7341c"/>
+
+	<table name="(P0457) EVAP LEAK DETECTED (FUEL CAP)" address="73449"/>
+
+	<table name="(P0458) EVAP PURGE VALVE CIRCUIT LOW" address="73431"/>
+
+	<table name="(P0459) EVAP PURGE VALVE CIRCUIT HIGH" address="73432"/>
+
+	<table name="(P0461) FUEL LEVEL SENSOR RANGE/PERF" address="73418"/>
+
+	<table name="(P0462) FUEL LEVEL SENSOR LOW INPUT" address="73416"/>
+
+	<table name="(P0463) FUEL LEVEL SENSOR HIGH INPUT" address="73417"/>
+
+	<table name="(P0464) FUEL LEVEL SENSOR INTERMITTENT" address="73414"/>
+
+	<table name="(P0500) VEHICLE SPEED SENSOR A" address="7340b"/>
+
+	<table name="(P0506) IDLE CONTROL RPM LOWER THAN EXPECTED" address="7342b"/>
+
+	<table name="(P0507) IDLE CONTROL RPM HIGH THAN EXPECTED" address="7342c"/>
+
+	<table name="(P0512) STARTER REQUEST CIRCUIT" address="7341a"/>
+
+	<table name="(P0562) SYSTEM VOLTAGE LOW" address="73463"/>
+
+	<table name="(P0563) SYSTEM VOLTAGE HIGH" address="73464"/>
+
+	<table name="(P0604) CONTROL MODULE RAM ERROR" address="73408"/>
+
+	<table name="(P0605) CONTROL MODULE ROM ERROR" address="7348c"/>
+
+	<table name="(P0607) CONTROL MODULE PERFORMANCE" address="7347f"/>
+
+	<table name="(P0638) THROTTLE ACTUATOR RANGE/PERF" address="7347e"/>
+
+	<table name="(P0700) TRANSMISSION CONTROL SYSTEM" address="73498"/>
+
+	<table name="(P0851) NEUTRAL SWITCH INPUT LOW" address="7341e"/>
+
+	<table name="(P0852) NEUTRAL SWITCH INPUT HIGH" address="73422"/>
+
+	<table name="(P1152) FRONT O2 SENSOR RANGE/PERF LOW B1 S1" address="73439"/>
+
+	<table name="(P1153) FRONT O2 SENSOR RANGE/PERF HIGH B1 S1" address="7343a"/>
+
+	<table name="(P1154) O2 SENSOR RANGE/PERF LOW B2 S1" address="7345c"/>
+
+	<table name="(P1155) O2 SENSOR RANGE/PERF HIGH B2 S1" address="7345d"/>
+
+	<table name="(P1160) ABNORMAL RETURN SPRING" address="73479"/>
+
+	<table name="(P1443) VENT CONTROL SOLENOID FUNCTION PROBLEM" address="73433"/>
+
+	<table name="(P1492) EGR SOLENOID SIGNAL 1 MALFUNCTION (LOW)" address="73423"/>
+
+	<table name="(P1493) EGR SOLENOID SIGNAL 1 MALFUNCTION (HIGH)" address="73424"/>
+
+	<table name="(P1494) EGR SOLENOID SIGNAL 2 MALFUNCTION (LOW)" address="73425"/>
+
+	<table name="(P1495) EGR SOLENOID SIGNAL 2 MALFUNCTION (HIGH)" address="73426"/>
+
+	<table name="(P1496) EGR SIGNAL 3 CIRCUIT LOW" address="73427"/>
+
+	<table name="(P1497) EGR SOLENOID SIGNAL 3 MALFUNCTION (HIGH)" address="73428"/>
+
+	<table name="(P1498) EGR SIGNAL 4 CIRCUIT LOW" address="73429"/>
+
+	<table name="(P1499) EGR SIGNAL 4 CIRCUIT HIGH" address="7342a"/>
+
+	<table name="(P1518) STARTER SWITCH LOW INPUT" address="73419"/>
+
+	<table name="(P1519) IMRC STUCK CLOSED" address="734ca"/>
+
+	<table name="(P1520) IMRC CIRCUIT MALFUNCTION" address="734c9"/>
+
+	<table name="(P1560) BACK-UP VOLTAGE MALFUNCTION" address="73462"/>
+
+	<table name="(P1616) SBDS INTERACTIVE CODES" address="734c8"/>
+
+	<table name="(P2101) THROTTLE ACTUATOR CIRCUIT RANGE/PERF" address="7347c"/>
+
+	<table name="(P2102) THROTTLE ACTUATOR CIRCUIT LOW" address="7347a"/>
+
+	<table name="(P2103) THROTTLE ACTUATOR CIRCUIT HIGH" address="7347b"/>
+
+	<table name="(P2109) TPS A MINIMUM STOP PERF" address="73476"/>
+
+	<table name="(P2122) TPS D CIRCUIT LOW INPUT" address="73483"/>
+
+	<table name="(P2123) TPS D CIRCUIT HIGH INPUT" address="73484"/>
+
+	<table name="(P2127) TPS E CIRCUIT LOW INPUT" address="73481"/>
+
+	<table name="(P2128) TPS E CIRCUIT HIGH INPUT" address="73482"/>
+
+	<table name="(P2135) TPS A/B VOLTAGE" address="73485"/>
+
+	<table name="(P2138) TPS D/E VOLTAGE" address="73480"/>
+
+	<table name="AF 3 Correction Limits" address="31f7c">
+	</table>
+
+	<table name="Closed_loop_fueling_target_comp_RearO2" address="3083c" scaling="AF3 Lambda">
+	</table>
+
+	<table name="Af learning Max threshhold" address="c7fcc"/>
+
+	<table name="Af learning Min threshhold" address="c7fbc"/>
+
+	<table name="Speed_Limits_Throttle_reduction_A" address="dc604" scaling="RPM"/>
+
+	<table name="Speed_Limits_Throttle_reduction_B" address="dc608" scaling="RPM"/>
+
+	<table name="Knock_Sensor_Calibration" address="ce340" scaling="rawecuvalue">
+		<table name="Volts" address="ce23c"/>
+	</table>
+
+	<table name="Knock_threshold_filter_Final_Limit_Min" address="ce46c" scaling="Knock">
+		<table name="Volts" address="ce444"/>
+	</table>
+
+	<table name="Knock_threshold_filter_Final_Limit_Max_Cyl_1" address="ce4bc" scaling="Knock">
+		<table name="Volts" address="ce494"/>
+	</table>
+
+	<table name="Knock_threshold_filter_Final_Limit_Max_Cyl_2" address="ce50c" scaling="Knock">
+		<table name="Volts" address="ce4e4"/>
+	</table>
+
+	<table name="Knock_threshold_filter_Final_Limit_Max_Cyl_3" address="ce55c" scaling="Knock">
+		<table name="Volts" address="ce534"/>
+	</table>
+
+	<table name="Knock_threshold_filter_Final_Limit_Max_Cyl_4" address="ce5ac" scaling="Knock">
+		<table name="Volts" address="ce584"/>
+	</table>
+
+	<table name="Knock_threshold_filter_Background_Noise_interval_Weighting_Factor_Low_RPM_Delta" address="cdca4" scaling="Knock4">
+		<table name="Volts" address="cdc88"/>
+	</table>
+
+	<table name="Knock_threshold_filter_Background_Noise_interval_Weighting_Factor_Low_RPM_Delta_" address="cdcd0" scaling="Knock4">
+		<table name="Volts" address="cdcb4"/>
+	</table>
+
+	<table name="Background_Noise_Delta_Smoothing_Weighting_Factor_RPM_Delta_Threshold_Imm" address="cd0ac" scaling="Knock"/>
+
+	<table name="Background_Noise_Delta_Smoothing_Weighting_Factor_RPM_Delta_Threshold_Short" address="cd0b0" scaling="Knock"/>
+
+	<table name="Background_Noise_Delta_Weighting_Factor_Low_RPM_Delta" address="cd0b4" scaling="Knock"/>
+
+	<table name="Background_Noise_Base_Smoothing_Factor_High_Rpm_Delta" address="cd0b8" scaling="Knock"/>
+
+	<table name="Background_Noise_Delta_Weighting_Factor_High_RPM_Delta" address="cd0bc" scaling="Knock"/>
+
+	<table name="Background_Noise_Base_Smoothing_Factor_Low_Rpm_Delta" address="cd0c0" scaling="Knock"/>
+
+	<table name="Knock_threshhold_Filter_background_noise_interv_weight_factor_RPM_Delta_Short" address="cd0c4" scaling="Knock"/>
+
+	<table name="Knock_threshhold_Filter_background_noise_interv_weight_factor_High_RPM_Delta_Limit_max" address="cd0c8" scaling="Knock"/>
+
+	<table name="Knock_threshhold_Filter_background_noise_interv_weight_factor_High_RPM_Delta_Rpm_delta_ratio" address="cd0cc" scaling="Knock"/>
+
+	<table name="Knock_threshhold_Filter_Final_Limit_max_modify_pre_final_limit" address="cd0d0" scaling="Knock"/>
+
+	<table name="Knock_Threshhold_Level_Final_Limit_Min" address="cd0d4" scaling="Knock"/>
+
+	<table name="Knock_Threshhold_Level_Final_Limit_Max" address="cd0d8" scaling="Knock"/>
+
+	<table name="Filter_Noise_Level_Weighting_Factor" address="cd0e0" scaling="Knock"/>
+
+	<table name="Post Cranking Airflow Initial Reference Coolant" address="c4250">
+		<table name="Coolant Temperature" address="c41a0"/>
+	</table>
+
+	<table name="Post Cranking Load Initial Reference Coolant" address="c4324">
+		<table name="Coolant Temperature" address="c42e4"/>
+	</table>
+
+	<table name="Ignition Timing Compensation Idle Target In Error Range A" address="cef60">
+		<table name="Idle Speed Error" address="cef18"/>
+		<table name="Engine Speed Delta" address="cef3c"/>
+	</table>
+
+	<table name="Ignition Timing Compensation Idle Target Out of Error Range A" address="ceefc">
+		<table name="Idle Speed Error" address="ceecc" elements="9"/>
+		<table name="Idle Speed Target" address="ceef0" elements="3"/>
+	</table>
+
+	<table name="Low Pulse Width Fuel Injector Compensation" address="c8b30">
+		<table name="Injector Pulse Width" address="c8b10"/>
+	</table>
+
+	<table name="Ignition Dwell" address="d355c">
+		<table name="Engine Speed" address="d3508"/>
+		<table name="Battery Volts" address="d3548"/>
+	</table>
+
+	<table name="Requested Torque Limit A (Per Gear/Engine Speed)" address="dcae4">
+		<table name="Engine Speed" address="dca8c"/>
+		<table name="Gear" address="dcacc"/>
+	</table>
+
+	<table name="Requested Torque Limit B (Per Gear/Engine Speed)" address="dcbfc">
+		<table name="Engine Speed" address="dcba4"/>
+		<table name="Gear" address="dcbe4"/>
+	</table>
+
+	<table name="AF 3 CL Target Compensation Limits" address="335a0">
+	</table>
+
+	<table name="Front AF Sensor Smoothing Table" address="d361c">
+		<table name="Smoothed MAF" address="d35fc"/>
+		<table name="Engine Load" address="d360c"/>
+	</table>
+
+	<table name="Oil Temp Sensor Scaling" address="d348c">
+		<table name="Coolant Temp Sensor" address="d3410"/>
+	</table>
+
+	<table name="(P0141) REAR O2 SENSOR MALFUNCTION" address="73436"/>
+
+	<table name="(U0073) CAN COMMUNICATION BUS A OFF" address="734d8"/>
+
+	<table name="(U0101) CAN LOST COMMUNICATION WITH TCM" address="734d5"/>
+
+	<table name="(U0122) CAN LOST COMMUNICATION WITH VDC" address="734d7"/>
+
+	<table name="(U0140) CAN LOST COMMUNICATION WITH BIU" address="734d3"/>
+
+	<table name="(U0402) CAN INVALID DATA RECEIVED FROM TCM" address="734d4"/>
+
+	<table name="(U0416) CAN INVALID DATA RECEIVED FROM VDC" address="734d6"/>
+
+	<table name="(U0422) CAN INVALID DATA RECEIVED FROM BIU" address="734d2"/>
+	
+		<!-- ================= IDLE CONTROL (ХОЛОСТОЙ ХОД И ПРОГРЕВ) ================= -->
+	<table name="Idle Airflow Min Target Base A (ECT)" category="Idle Control - Added" address="d044a" type="2D" scaling="Airflow_g_sec_SR">
+		<table name="Coolant Temperature" address="d0188" type="Y Axis" elements="16" scaling="Temp"/>
+	</table>
+
+	<table name="Idle Airflow Min Target Base B (ECT)" category="Idle Control - Added" address="d046a" type="2D" scaling="Airflow_g_sec_SR">
+		<table name="Coolant Temperature" address="d0188" type="Y Axis" elements="16" scaling="Temp"/>
+	</table>
+
+	<table name="Idle Airflow Min Target Base C (ECT)" category="Idle Control - Added" address="d048a" type="2D" scaling="Airflow_g_sec_SR">
+		<table name="Coolant Temperature" address="d0188" type="Y Axis" elements="16" scaling="Temp"/>
+	</table>
+
+	<table name="Idle Airflow Min Target Base D (ECT)" category="Idle Control - Added" address="d04aa" type="2D" scaling="Airflow_g_sec_SR">
+		<table name="Coolant Temperature" address="d0188" type="Y Axis" elements="16" scaling="Temp"/>
+	</table>
+
+	<table name="Idle Airflow Min Target Base E (ECT)" category="Idle Control - Added" address="d04ca" type="2D" scaling="Airflow_g_sec_SR">
+		<table name="Coolant Temperature" address="d0188" type="Y Axis" elements="16" scaling="Temp"/>
+	</table>
+
+	<table name="Idle Airflow Min Target Base F (ECT)" category="Idle Control - Added" address="d04ea" type="2D" scaling="Airflow_g_sec_SR">
+		<table name="Coolant Temperature" address="d0188" type="Y Axis" elements="16" scaling="Temp"/>
+	</table>
+
+	<table name="Idle Airflow Min Target Decel Adder (Veh. Speed)" category="Idle Control - Added" address="d05d0" type="2D" scaling="Airflow_g_sec_SR">
+		<table name="Vehicle Speed" address="d05ac" type="Y Axis" elements="9" scaling="VehicleSpeed(km/h)"/>
+	</table>
+
+	<table name="Idle Airflow Min Target Adder A (ECT)" category="Idle Control - Added" address="d0916" type="2D" scaling="Airflow_g_sec_SR">
+		<table name="Coolant Temperature" address="d0188" type="Y Axis" elements="16" scaling="Temp"/>
+	</table>
+
+	<table name="Idle Airflow Min Target Adder B (ECT)" category="Idle Control - Added" address="d0936" type="2D" scaling="Airflow_g_sec_SR">
+		<table name="Coolant Temperature" address="d0188" type="Y Axis" elements="16" scaling="Temp"/>
+	</table>
+
+	<table name="Idle Airflow Min Target Adder C (ECT)" category="Idle Control - Added" address="d0956" type="2D" scaling="Airflow_g_sec_SR">
+		<table name="Coolant Temperature" address="d0188" type="Y Axis" elements="16" scaling="Temp"/>
+	</table>
+
+	<table name="Idle Airflow Min Target Adder D (ECT)" category="Idle Control - Added" address="d0976" type="2D" scaling="Airflow_g_sec_SR">
+		<table name="Coolant Temperature" address="d0188" type="Y Axis" elements="16" scaling="Temp"/>
+	</table>
+
+	<table name="Cranking Idle Air Initial Position (ECT)" category="Idle Control - Added" address="d0c70" type="2D" scaling="Airflow_g_sec_SR">
+		<table name="Coolant Temperature" address="d0188" type="Y Axis" elements="16" scaling="Temp"/>
+	</table>
+
+	<!-- ================= DBW / TORQUE (ДРОССЕЛЬ И МОМЕНТ) ================= -->
+	<table name="Requested Torque Base (RPM)" category="DBW / Torque - Added" address="dc9bc" type="2D" scaling="Torque_Nm_SR">
+		<table name="Engine Speed" address="dc928" type="Y Axis" elements="37" scaling="RPM"/>
+	</table>
+
+	<table name="Requested Torque Limit A (RPM)" category="DBW / Torque - Added" address="dc7b8" type="2D" scaling="Multiplier_U16_SR">
+		<table name="Engine Speed" address="dc778" type="Y Axis" elements="16" scaling="RPM"/>
+	</table>
+
+	<table name="Requested Torque Limit B (RPM)" category="DBW / Torque - Added" address="dc818" type="2D" scaling="Multiplier_U16_SR">
+		<table name="Engine Speed" address="dc7d8" type="Y Axis" elements="16" scaling="RPM"/>
+	</table>
+
+	<table name="Requested Torque Limit C (RPM)" category="DBW / Torque - Added" address="dc878" type="2D" scaling="Multiplier_U16_SR">
+		<table name="Engine Speed" address="dc838" type="Y Axis" elements="16" scaling="RPM"/>
+	</table>
+
+	<table name="DBW Throttle Damping / Limit A (Gear/RPM)" category="DBW / Torque - Added" address="dd3d0" type="3D" scaling="Multiplier_U16_SR">
+		<table name="Engine Speed" address="dd394" type="X Axis" elements="10" scaling="RPM"/>
+		<table name="Gear" address="dd3bc" type="Y Axis" elements="5" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="DBW Throttle Damping / Limit B (Gear/RPM)" category="DBW / Torque - Added" address="dd470" type="3D" scaling="Multiplier_U16_SR">
+		<table name="Engine Speed" address="dd434" type="X Axis" elements="10" scaling="RPM"/>
+		<table name="Gear" address="dd45c" type="Y Axis" elements="5" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="DBW Throttle Damping / Limit C (Gear/RPM)" category="DBW / Torque - Added" address="dd510" type="3D" scaling="Multiplier_U16_SR">
+		<table name="Engine Speed" address="dd4d4" type="X Axis" elements="10" scaling="RPM"/>
+		<table name="Gear" address="dd4fc" type="Y Axis" elements="5" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="DBW Throttle Damping / Limit D (Gear/RPM)" category="DBW / Torque - Added" address="dd5b0" type="3D" scaling="Multiplier_U16_SR">
+		<table name="Engine Speed" address="dd574" type="X Axis" elements="10" scaling="RPM"/>
+		<table name="Gear" address="dd59c" type="Y Axis" elements="5" scaling="Float_Raw_SR"/>
+	</table>
+
+	<!-- ================= IGNITION (ЗАЖИГАНИЕ И ПРОГРЕВ) ================= -->
+	<table name="Ignition Timing Compensation Idle Target Out of Error Range B" category="Ignition - Added" address="cefe4" type="3D" scaling="Idle_Timing_Comp_SR">
+		<table name="Idle Speed Error" address="cefb4" type="X Axis" elements="9" scaling="RPM"/>
+		<table name="Idle Speed Target" address="cefd8" type="Y Axis" elements="3" scaling="RPM"/>
+	</table>
+
+	<table name="Post-Start / Warmup Timing Compensation A (ECT)" category="Ignition - Added" address="cd32c" type="2D" scaling="Timing_Deg_SR">
+		<table name="Coolant Temperature" address="cd1e0" type="Y Axis" elements="16" scaling="Temp"/>
+	</table>
+
+	<table name="Post-Start / Warmup Timing Compensation B (ECT)" category="Ignition - Added" address="cd33c" type="2D" scaling="Timing_Deg_SR">
+		<table name="Coolant Temperature" address="cd1e0" type="Y Axis" elements="16" scaling="Temp"/>
+	</table>
+
+	<table name="Idle / Warmup Base Timing A (ECT)" category="Ignition - Added" address="cd4cd" type="2D" scaling="Timing_Deg_SR">
+		<table name="Coolant Temperature" address="cd1e0" type="Y Axis" elements="16" scaling="Temp"/>
+	</table>
+
+	<table name="Catalyst Warmup Timing Retard A (ECT)" category="Ignition - Added" address="cd53d" type="2D" scaling="Timing_Deg_SR">
+		<table name="Coolant Temperature" address="cd220" type="Y Axis" elements="16" scaling="Temp"/>
+	</table>
+
+	<table name="Catalyst Warmup Timing Retard B (ECT)" category="Ignition - Added" address="cd54d" type="2D" scaling="Timing_Deg_SR">
+		<table name="Coolant Temperature" address="cd220" type="Y Axis" elements="16" scaling="Temp"/>
+	</table>
+
+	<table name="Catalyst Warmup Timing Retard C (ECT)" category="Ignition - Added" address="cd56d" type="2D" scaling="Timing_Deg_SR">
+		<table name="Coolant Temperature" address="cd1e0" type="Y Axis" elements="16" scaling="Temp"/>
+	</table>
+
+	<table name="Timing Compensation Per Cylinder F (ECT/Load)" category="Ignition - Added" address="cf048" type="3D" scaling="Timing_Deg_SR">
+		<table name="Coolant Temperature" address="cf000" type="X Axis" elements="16" scaling="Temp"/>
+		<table name="Engine Load" address="cf040" type="Y Axis" elements="2" scaling="EngineLoad(g/rev)"/>
+	</table>
+
+	<table name="Timing Compensation Per Cylinder G (ECT/Load)" category="Ignition - Added" address="cf0a8" type="3D" scaling="Timing_Deg_SR">
+		<table name="Coolant Temperature" address="cd1e0" type="X Axis" elements="16" scaling="Temp"/>
+		<table name="Engine Load" address="cf0a0" type="Y Axis" elements="2" scaling="EngineLoad(g/rev)"/>
+	</table>
+
+	<!-- ================= AVLS (ПОДЪЁМ КЛАПАНОВ EJ253) ================= -->
+	<table name="AVLS Switchover Threshold A (RPM)" category="EXPERIMENTAL - AVLS" address="d3d0c" type="2D" scaling="U16_Raw_SR">
+		<table name="Engine Speed" address="d3ce8" type="Y Axis" elements="9" scaling="RPM"/>
+	</table>
+
+	<table name="AVLS Switchover Load Delta A" category="EXPERIMENTAL - AVLS" address="d3d54" type="2D" scaling="Multiplier_U16_305_SR">
+		<table name="Engine Load Delta" address="d3d20" type="Y Axis" elements="13" scaling="Load_Delta_SR"/>
+	</table>
+
+	<table name="AVLS Switchover Load Delta B" category="EXPERIMENTAL - AVLS" address="d3da4" type="2D" scaling="Multiplier_U16_305_SR">
+		<table name="Engine Load Delta" address="d3d70" type="Y Axis" elements="13" scaling="Load_Delta_SR"/>
+	</table>
+
+	<table name="AVLS Switchover Throttle Threshold A" category="EXPERIMENTAL - AVLS" address="d3df0" type="2D" scaling="Multiplier_U16_305_SR">
+		<table name="Throttle Position" address="d3dc0" type="Y Axis" elements="12" scaling="AcceleratorPedalAngle(%)1"/>
+	</table>
+
+	<table name="AVLS Switchover Throttle Threshold B" category="EXPERIMENTAL - AVLS" address="d3e38" type="2D" scaling="Multiplier_U16_305_SR">
+		<table name="Throttle Position" address="d3e08" type="Y Axis" elements="12" scaling="AcceleratorPedalAngle(%)1"/>
+	</table>
+	<!-- ================= FUELING: CRANKING & WARMUP (ПУСК И ПРОГРЕВ) ================= -->
+	<table name="Cranking Fuel Decay / Multiplier A (ECT)" category="Fueling - Cranking Added" address="c855c" type="2D" scaling="Multiplier_U8_SR">
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp"/>
+	</table>
+
+	<table name="Cranking Fuel Decay / Multiplier B (ECT)" category="Fueling - Cranking Added" address="c8619" type="2D" scaling="Multiplier_U8_SR">
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp"/>
+	</table>
+
+	<table name="Cranking Fuel Decay / Multiplier C (ECT)" category="Fueling - Cranking Added" address="c8629" type="2D" scaling="Multiplier_U8_SR">
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp"/>
+	</table>
+
+	<table name="Cranking Fuel Decay / Multiplier D (ECT)" category="Fueling - Cranking Added" address="c86b2" type="2D" scaling="Multiplier_U8_SR">
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp"/>
+	</table>
+
+	<table name="Post-Start Enrichment Initial A (ECT)" category="Fueling - Cranking Added" address="c8e62" type="2D" scaling="Multiplier_U16_SR">
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp"/>
+	</table>
+
+	<table name="Post-Start Enrichment Initial B (ECT)" category="Fueling - Cranking Added" address="c8e82" type="2D" scaling="Multiplier_U16_SR">
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp"/>
+	</table>
+
+	<table name="Post-Start Enrichment Initial C (ECT)" category="Fueling - Cranking Added" address="c8ea2" type="2D" scaling="Multiplier_U16_SR">
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp"/>
+	</table>
+
+	<table name="Post-Start Enrichment Initial D (ECT)" category="Fueling - Cranking Added" address="c8ec2" type="2D" scaling="Multiplier_U16_SR">
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp"/>
+	</table>
+
+	<table name="Warmup Enrichment A (ECT)" category="Fueling - Cranking Added" address="c90c2" type="2D" scaling="Multiplier_U16_488_SR">
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp"/>
+	</table>
+
+	<table name="Warmup Enrichment B (ECT)" category="Fueling - Cranking Added" address="c90e2" type="2D" scaling="Multiplier_U16_488_SR">
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp"/>
+	</table>
+
+	<table name="Warmup Enrichment C (ECT)" category="Fueling - Cranking Added" address="c9102" type="2D" scaling="Multiplier_U16_488_SR">
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp"/>
+	</table>
+
+	<table name="Warmup Enrichment Multiplier (RPM)" category="Fueling - Cranking Added" address="c9174" type="2D" scaling="Multiplier_U16_488_SR">
+		<table name="Engine Speed" address="c9154" type="Y Axis" elements="8" scaling="RPM"/>
+	</table>
+
+	<table name="Cranking Fuel IPW Compensation C (RPM/ECT)" category="Fueling - Cranking Added" address="ca8fc" type="3D" scaling="Multiplier_U8_SR">
+		<table name="Engine Speed" address="ca8cc" type="X Axis" elements="5" scaling="RPM"/>
+		<table name="Coolant Temperature" address="ca8e0" type="Y Axis" elements="7" scaling="Temp"/>
+	</table>
+
+	<table name="Cranking Fuel IPW Compensation D (RPM/ECT)" category="Fueling - Cranking Added" address="ca9ac" type="3D" scaling="Multiplier_U8_SR">
+		<table name="Engine Speed" address="ca974" type="X Axis" elements="5" scaling="RPM"/>
+		<table name="Coolant Temperature" address="ca988" type="Y Axis" elements="9" scaling="Temp"/>
+	</table>
+
+	<!-- ================= FUELING: TIP-IN & ACCELERATION (УСКОРИТЕЛЬНЫЙ НАСОС) ================= -->
+	<table name="Tip-in Enrichment Delay (ECT)" category="Fueling - Tip-in Added" address="ca300" type="2D" scaling="U16_Raw_SR">
+		<table name="Coolant Temperature" address="c83dc" type="Y Axis" elements="16" scaling="Temp"/>
+	</table>
+
+	<table name="Tip-in Enrichment Threshold A (ECT)" category="Fueling - Tip-in Added" address="ca360" type="2D" scaling="Multiplier_U16_SR">
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp"/>
+	</table>
+
+	<table name="Tip-in Enrichment RPM Limit A (ECT)" category="Fueling - Tip-in Added" address="ca380" type="2D" scaling="RPM_U16_195_SR">
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp"/>
+	</table>
+
+	<table name="Tip-in Enrichment RPM Limit B (ECT)" category="Fueling - Tip-in Added" address="ca3a0" type="2D" scaling="RPM_U16_195_SR">
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp"/>
+	</table>
+
+	<table name="Tip-in Enrichment Throttle Adder A" category="Fueling - Tip-in Added" address="ca3d8" type="2D" scaling="RPM_U16_195_SR">
+		<table name="Throttle Angle" address="ca3c0" type="Y Axis" elements="6" scaling="AcceleratorPedalAngle(%)1"/>
+	</table>
+
+	<table name="Tip-in Enrichment Throttle Adder B" category="Fueling - Tip-in Added" address="ca3fc" type="2D" scaling="RPM_U16_195_SR">
+		<table name="Throttle Angle" address="ca3e4" type="Y Axis" elements="6" scaling="AcceleratorPedalAngle(%)1"/>
+	</table>
+
+	<table name="Tip-in Enrichment Minimum RPM (ECT)" category="Fueling - Tip-in Added" address="ca48c" type="2D" scaling="RPM_U16_195_SR">
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp"/>
+	</table>
+
+	<table name="Tip-in Enrichment Compensation E (ECT)" category="Fueling - Tip-in Added" address="ca574" type="2D" scaling="Float_Raw_SR">
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp"/>
+	</table>
+
+	<!-- ================= FUELING: CL/OL & OVERRUN (ЗАКРЫТЫЙ ЦИКЛ И ПХХ) ================= -->
+	<table name="Overrun Fueling RPM Resume Threshold A (ECT)" category="Fueling - CL/OL &amp; Overrun Added" address="c9c5e" type="2D" scaling="Multiplier_U16_305_SR">
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp"/>
+	</table>
+
+	<table name="Overrun Fueling RPM Resume Threshold B (ECT)" category="Fueling - CL/OL &amp; Overrun Added" address="c9c7e" type="2D" scaling="Multiplier_U16_305_SR">
+		<table name="Coolant Temperature" address="c839c" type="Y Axis" elements="16" scaling="Temp"/>
+	</table>
+
+	<table name="CL Fueling Target Compensation E (ECT)" category="Fueling - CL/OL &amp; Overrun Added" address="c9d90" type="2D" scaling="Float_Raw_SR">
+		<table name="Coolant Temperature" address="c9d4c" type="Y Axis" elements="17" scaling="Temp"/>
+	</table>
+
+	<table name="CL Fueling Target Compensation F (ECT)" category="Fueling - CL/OL &amp; Overrun Added" address="c9df8" type="2D" scaling="Float_Raw_SR">
+		<table name="Coolant Temperature" address="c9db4" type="Y Axis" elements="17" scaling="Temp"/>
+	</table>
+
+	<table name="CL Fueling Load Offset A" category="Fueling - CL/OL &amp; Overrun Added" address="c9e50" type="2D" scaling="Offset_U16_305_SR">
+		<table name="Engine Load" address="c9e1c" type="Y Axis" elements="13" scaling="EngineLoad(g/rev)"/>
+	</table>
+
+	<table name="CL Fueling Load Offset B" category="Fueling - CL/OL &amp; Overrun Added" address="c9eac" type="2D" scaling="Offset_U16_305_SR">
+		<table name="Engine Load" address="c9e78" type="Y Axis" elements="13" scaling="EngineLoad(g/rev)"/>
+	</table>
+
+	<table name="CL Fueling Load Offset C" category="Fueling - CL/OL &amp; Overrun Added" address="c9efc" type="2D" scaling="Offset_U16_305_SR">
+		<table name="Engine Load" address="c9ec8" type="Y Axis" elements="13" scaling="EngineLoad(g/rev)"/>
+	</table>
+
+	<table name="Rear O2 Fueling Compensation A" category="Fueling - CL/OL &amp; Overrun Added" address="c9868" type="2D" scaling="Offset_U16_05_SR">
+		<table name="Counter / Time" address="c9838" type="Y Axis" elements="12" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="Rear O2 Fueling Compensation B" category="Fueling - CL/OL &amp; Overrun Added" address="c98b0" type="2D" scaling="Offset_U16_05_SR">
+		<table name="Counter / Time" address="c9880" type="Y Axis" elements="12" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="Primary Open Loop Fueling C (Load/RPM)" category="Fueling - CL/OL &amp; Overrun Added" address="cc218" type="3D" scaling="Float_Raw_SR">
+		<table name="Manifold Pressure" address="cc1a4" type="X Axis" elements="13" scaling="Float_Raw_SR"/>
+		<table name="Engine Speed" address="cc1d8" type="Y Axis" elements="16" scaling="RPM"/>
+	</table>
+
+	<table name="Min Primary Base Enrichment 1 Non-Cruise" category="Fueling - CL/OL &amp; Overrun Added" address="cab8c" type="3D" scaling="Multiplier_U8_SR">
+		<table name="Manifold Pressure" address="cab6c" type="X Axis" elements="5" scaling="Float_Raw_SR"/>
+		<table name="Coolant Temperature" address="cab80" type="Y Axis" elements="3" scaling="Temp"/>
+	</table>
+
+	<table name="Base Enrichment 3D Map A" category="Fueling - CL/OL &amp; Overrun Added" address="cac88" type="3D" scaling="Float_Raw_SR">
+		<table name="Throttle / Airflow" address="cac3c" type="X Axis" elements="10" scaling="Float_Raw_SR"/>
+		<table name="Engine Speed" address="cac64" type="Y Axis" elements="9" scaling="RPM"/>
+	</table>
+
+	<table name="Base Enrichment 3D Map B" category="Fueling - CL/OL &amp; Overrun Added" address="cad4c" type="3D" scaling="Float_Raw_SR">
+		<table name="Counter / Time" address="cace4" type="X Axis" elements="16" scaling="Float_Raw_SR"/>
+		<table name="Coolant Temperature" address="cad24" type="Y Axis" elements="10" scaling="Temp"/>
+	</table>
+
+	<table name="Fueling Compensation 3D Map (Airflow/Temp)" category="Fueling - CL/OL &amp; Overrun Added" address="cb28c" type="3D" scaling="Multiplier_U8_SR">
+
+	<!-- ================= EVAP & FUELING REMAINDER (ПРОДУВКА АДСОРБЕРА И КОРРЕКЦИИ) ================= -->
+	<table name="Fueling Compensation 3D Map (Airflow/Temp)" category="Fueling - CL/OL &amp; Overrun Added" address="cb28c" type="3D" scaling="Multiplier_U8_SR">
+		<table name="Mass Airflow" address="cb21c" type="X Axis" elements="16" scaling="Float_Raw_SR"/>
+		<table name="Coolant Temperature" address="cb25c" type="Y Axis" elements="12" scaling="Temp"/>
+	</table>
+
+	<table name="EVAP Purge Duty Cycle A (MAP/Load)" category="EVAP &amp; Emissions - Added" address="c569c" type="3D" scaling="Multiplier_U16_488_SR">
+		<table name="Manifold Pressure" address="c566c" type="X Axis" elements="7" scaling="Float_Raw_SR"/>
+		<table name="Engine Load" address="c5688" type="Y Axis" elements="5" scaling="EngineLoad(g/rev)"/>
+	</table>
+
+	<table name="EVAP Purge Duty Cycle B (MAP/Load)" category="EVAP &amp; Emissions - Added" address="c575c" type="3D" scaling="Multiplier_U16_305_SR">
+		<table name="Manifold Pressure" address="c56e4" type="X Axis" elements="15" scaling="Float_Raw_SR"/>
+		<table name="Engine Load" address="c5720" type="Y Axis" elements="15" scaling="EngineLoad(g/rev)"/>
+	</table>
+
+	<!-- ================= MISFIRE DETECTION (ДИАГНОСТИКА ПРОПУСКОВ ЗАЖИГАНИЯ) ================= -->
+	<table name="Misfire Detection Threshold A (Load/RPM)" category="Diagnostics - Misfire Added" address="c7228" type="3D" scaling="Misfire_Thresh_SR">
+		<table name="Engine Load" address="c6278" type="X Axis" elements="8" scaling="EngineLoad(g/rev)"/>
+		<table name="Engine Speed" address="c6244" type="Y Axis" elements="13" scaling="RPM"/>
+	</table>
+
+	<table name="Misfire Detection Threshold B (Load/RPM)" category="Diagnostics - Misfire Added" address="c72f8" type="3D" scaling="Misfire_Thresh_SR">
+		<table name="Engine Load" address="c6278" type="X Axis" elements="8" scaling="EngineLoad(g/rev)"/>
+		<table name="Engine Speed" address="c6228" type="Y Axis" elements="7" scaling="RPM"/>
+	</table>
+
+	<table name="Misfire Detection Threshold C (Load/RPM)" category="Diagnostics - Misfire Added" address="c7368" type="3D" scaling="Misfire_Thresh_SR">
+		<table name="Engine Load" address="c6278" type="X Axis" elements="8" scaling="EngineLoad(g/rev)"/>
+		<table name="Engine Speed" address="c61f4" type="Y Axis" elements="13" scaling="RPM"/>
+	</table>
+
+	<table name="Misfire Detection Threshold D (Load/RPM)" category="Diagnostics - Misfire Added" address="c74a8" type="3D" scaling="Misfire_Thresh_SR">
+		<table name="Engine Load" address="c6278" type="X Axis" elements="8" scaling="EngineLoad(g/rev)"/>
+		<table name="Engine Speed" address="c6244" type="Y Axis" elements="13" scaling="RPM"/>
+	</table>
+
+	<table name="Misfire Detection Threshold E (Load/RPM)" category="Diagnostics - Misfire Added" address="c7578" type="3D" scaling="Misfire_Thresh_SR">
+		<table name="Engine Load" address="c6278" type="X Axis" elements="8" scaling="EngineLoad(g/rev)"/>
+		<table name="Engine Speed" address="c6228" type="Y Axis" elements="7" scaling="RPM"/>
+	</table>
+
+	<table name="Misfire Detection Threshold F (Load/RPM)" category="Diagnostics - Misfire Added" address="c75e8" type="3D" scaling="Misfire_Thresh_SR">
+		<table name="Engine Load" address="c6278" type="X Axis" elements="8" scaling="EngineLoad(g/rev)"/>
+		<table name="Engine Speed" address="c61f4" type="Y Axis" elements="13" scaling="RPM"/>
+	</table>
+
+	<table name="Misfire Detection Threshold G (Load/RPM)" category="Diagnostics - Misfire Added" address="c7728" type="3D" scaling="Misfire_Thresh_SR">
+		<table name="Engine Load" address="c6278" type="X Axis" elements="8" scaling="EngineLoad(g/rev)"/>
+		<table name="Engine Speed" address="c6244" type="Y Axis" elements="13" scaling="RPM"/>
+	</table>
+
+	<table name="Misfire Detection Threshold H (Load/RPM)" category="Diagnostics - Misfire Added" address="c77f8" type="3D" scaling="Misfire_Thresh_SR">
+		<table name="Engine Load" address="c6278" type="X Axis" elements="8" scaling="EngineLoad(g/rev)"/>
+		<table name="Engine Speed" address="c6228" type="Y Axis" elements="7" scaling="RPM"/>
+	</table>
+
+	<table name="Misfire Detection Threshold I (Load/RPM)" category="Diagnostics - Misfire Added" address="c7868" type="3D" scaling="Misfire_Thresh_SR">
+		<table name="Engine Load" address="c6278" type="X Axis" elements="8" scaling="EngineLoad(g/rev)"/>
+		<table name="Engine Speed" address="c61f4" type="Y Axis" elements="13" scaling="RPM"/>
+	</table>
+
+	<!-- ================= KNOCK CONTROL & FILTERS (ДЕТОНАЦИЯ И ШУМОВЫЕ ФИЛЬТРЫ) ================= -->
+	<table name="Fine Correction Advance Value (RPM)" category="Knock Control - Added" address="ce6d8" type="2D" scaling="Knock_Noise_Float_SR">
+		<table name="Engine Speed" address="ce6a4" type="Y Axis" elements="13" scaling="RPM"/>
+	</table>
+
+	<table name="Knock Detection Threshold A (RPM)" category="Knock Control - Added" address="ce174" type="2D" scaling="Knock_Noise_Float_SR">
+		<table name="Engine Speed" address="ce12c" type="Y Axis" elements="18" scaling="RPM"/>
+	</table>
+
+	<table name="Knock Detection Threshold B (RPM)" category="Knock Control - Added" address="ce1fc" type="2D" scaling="Knock_Noise_Float_SR">
+		<table name="Engine Speed" address="ce1bc" type="Y Axis" elements="16" scaling="RPM"/>
+	</table>
+
+	<table name="Knock Sensor Filter Multiplier A (RPM)" category="Knock Control - Added" address="cd66c" type="2D" scaling="Knock_Advance_U8_SR">
+		<table name="Engine Speed" address="cd644" type="Y Axis" elements="10" scaling="RPM"/>
+	</table>
+
+	<table name="Knock Sensor Filter Multiplier B (RPM)" category="Knock Control - Added" address="cd6a0" type="2D" scaling="Knock_Advance_U8_SR">
+		<table name="Engine Speed" address="cd678" type="Y Axis" elements="10" scaling="RPM"/>
+	</table>
+
+	<table name="Knock Filter Background Noise 3D A (RPM/Load)" category="Knock Control - Added" address="cf7d4" type="3D" scaling="Knock_Noise_Float_SR">
+		<table name="Engine Speed" address="cd2c4" type="X Axis" elements="16" scaling="RPM"/>
+		<table name="Engine Load" address="cf7cc" type="Y Axis" elements="2" scaling="EngineLoad(g/rev)"/>
+	</table>
+
+	<table name="Knock Filter Background Noise 3D B (RPM/Load)" category="Knock Control - Added" address="cf85c" type="3D" scaling="Knock_Noise_Float_SR">
+		<table name="Engine Speed" address="cd2c4" type="X Axis" elements="16" scaling="RPM"/>
+		<table name="Engine Load" address="cf854" type="Y Axis" elements="2" scaling="EngineLoad(g/rev)"/>
+	</table>
+
+	<table name="Knock Filter Background Noise 3D C (RPM/Load)" category="Knock Control - Added" address="cf8e4" type="3D" scaling="Knock_Noise_Float_SR">
+		<table name="Engine Speed" address="cd2c4" type="X Axis" elements="16" scaling="RPM"/>
+		<table name="Engine Load" address="cf8dc" type="Y Axis" elements="2" scaling="EngineLoad(g/rev)"/>
+	</table>
+
+	<table name="Knock Filter Background Noise 3D D (RPM/Load)" category="Knock Control - Added" address="cf96c" type="3D" scaling="Knock_Noise_Float_SR">
+		<table name="Engine Speed" address="cd2c4" type="X Axis" elements="16" scaling="RPM"/>
+		<table name="Engine Load" address="cf964" type="Y Axis" elements="2" scaling="EngineLoad(g/rev)"/>
+	</table>
+
+	<!-- ================= COOLING, A/C & ENGINE LOAD (ВЕНТИЛЯТОРЫ, КОНДИЦИОНЕР И НАГРУЗКА) ================= -->
+	<table name="Engine Load Compensation C (MAP/RPM)" category="Load &amp; Airflow - Added" address="c4c24" type="3D" scaling="Percent_U8_255_SR">
+		<table name="Engine Speed" address="c4b6c" type="X Axis" elements="15" scaling="RPM"/>
+		<table name="Manifold Pressure" address="c4ba8" type="Y Axis" elements="31" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="Engine Load Compensation D (RPM/Load)" category="Load &amp; Airflow - Added" address="c4e5c" type="3D" scaling="Multiplier_U16_305_SR">
+		<table name="Engine Speed" address="c4df8" type="X Axis" elements="9" scaling="RPM"/>
+		<table name="Throttle Position" address="c4e1c" type="Y Axis" elements="16" scaling="AcceleratorPedalAngle(%)1"/>
+	</table>
+
+	<table name="Volumetric Efficiency / Load Base 3D (MAP/RPM)" category="Load &amp; Airflow - Added" address="c50d4" type="3D" scaling="Float_Raw_SR">
+		<table name="Manifold Pressure" address="c5060" type="X Axis" elements="13" scaling="Float_Raw_SR"/>
+		<table name="Engine Speed" address="c5094" type="Y Axis" elements="16" scaling="RPM"/>
+	</table>
+
+	<table name="Radiator Fan Duty / Mode 3D A (RPM/Gear)" category="Cooling &amp; A/C - Added" address="d12a4" type="3D" scaling="Multiplier_U16_SR">
+		<table name="Engine Speed" address="d1260" type="X Axis" elements="12" scaling="RPM"/>
+		<table name="Gear" address="d1290" type="Y Axis" elements="5" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="Radiator Fan Duty / Mode 3D B (RPM/Gear)" category="Cooling &amp; A/C - Added" address="d1360" type="3D" scaling="Multiplier_U16_SR">
+		<table name="Engine Speed" address="d131c" type="X Axis" elements="12" scaling="RPM"/>
+		<table name="Gear" address="d134c" type="Y Axis" elements="5" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="A/C Compressor Cut / Load Adder 3D A (RPM/Gear)" category="Cooling &amp; A/C - Added" address="d14d8" type="3D" scaling="Multiplier_U16_SR">
+		<table name="Engine Speed" address="d1494" type="X Axis" elements="12" scaling="RPM"/>
+		<table name="Gear" address="d14c4" type="Y Axis" elements="5" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="A/C Compressor Cut / Load Adder 3D B (RPM/Gear)" category="Cooling &amp; A/C - Added" address="d1594" type="3D" scaling="Multiplier_U16_SR">
+		<table name="Engine Speed" address="d1550" type="X Axis" elements="12" scaling="RPM"/>
+		<table name="Gear" address="d1580" type="Y Axis" elements="5" scaling="Float_Raw_SR"/>
+	</table>
+
+	<table name="System Compensation 3D (RPM/ECT)" category="Cooling &amp; A/C - Added" address="d1ce0" type="3D" scaling="Airflow_g_sec_SR">
+
+
+</rom>
