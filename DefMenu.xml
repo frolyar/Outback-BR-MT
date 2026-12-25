@@ -1,0 +1,1526 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ROOT>
+<DATA type="MENU" id="0x02010000" searchkey="menu_mainmenuroot" title="Menu" query="QUERYNOTHOLD">
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="UP" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="DOWN" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="EXIT" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Select" llabel="" action="SELECT" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<MENUINFO count="7">
+<MENUITEM subid="0x00000c0a" label="Personal Directory" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x0a100000" label="Call History" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x06100000" label="User Settings" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x04500000" label="Admin Settings" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x00000302" label="Reboot Phone" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x02200000" label="Status" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x02020000" label="Favorite" labeltype="DEFAULT" icon="93">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+</MENUINFO>
+</DATA>
+<DATA type="MENU" id="0x02070000" searchkey="menu_corpmainmenuroot" title="Menu" query="QUERYNOTHOLD">
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="UP" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="DOWN" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="EXIT" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Select" llabel="" action="SELECT" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<MENUINFO count="7">
+<MENUITEM subid="0x0c000000" label="Directory" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x0a120000" label="Call History" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x06110000" label="User Settings" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x04510000" label="Admin Settings" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x00000303" label="Reboot Phone" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x02210000" label="Status" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x02020000" label="Favorite" labeltype="DEFAULT" icon="93">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+</MENUINFO>
+</DATA>  
+<DATA type="MENU" id="0x02060000" searchkey="menu_Maintenance" title="Maintenance" query="QUERYNOTHOLD">
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="UP" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="DOWN" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Back" llabel="" action="URL" transit="0x02050000" inheri="INHERINO"/>
+<SOFTKEY slabel="OK" llabel="" action="SELECT" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<MENUINFO count="1">
+<MENUITEM subid="0x04010000" label="Configuration" labeltype="DEFAULT" icon="0">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+</MENUINFO>
+</DATA>
+<DATA type="MENU" id="0x02020000" searchkey="menu_favorits" title="Favorite" query="QUERYNOTHOLD">
+<KEYINFO count="4">
+<SOFTKEY slabel="Back" llabel="" action="BACK" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="OK" llabel="" action="SELECT_P" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Edit" llabel="" action="URL_P" transit="0x02040000" inheri="INHERINO"/>
+<SOFTKEY slabel="Delete" llabel="" action="URL_P" transit="0x00000219" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+<PARENT id="0x02010000" inheri="INHERINO"/>
+</NODEPRO>
+</NODEINFO>
+<MENUINFO count="10">
+<MENUITEM subid="0x02040000" label="&lt;Unregistration&gt;" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x02040000" label="&lt;Unregistration&gt;" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x02040000" label="&lt;Unregistration&gt;" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x02040000" label="&lt;Unregistration&gt;" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x02040000" label="&lt;Unregistration&gt;" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x02040000" label="&lt;Unregistration&gt;" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x02040000" label="&lt;Unregistration&gt;" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x02040000" label="&lt;Unregistration&gt;" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x02040000" label="&lt;Unregistration&gt;" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x02040000" label="&lt;Unregistration&gt;" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+</MENUINFO>
+</DATA>
+<DATA type="MENU" id="0x02040000" searchkey="menu_favoritmenuroot" title="Menu" query="QUERYNOTHOLD">
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="UP" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="DOWN" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Back" llabel="" action="EXIT" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="OK" llabel="" action="SELECT" transit="0x00000000" inheri="INHERIYES"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+<PARENT id="0x02020000" inheri="INHERINO"/>
+</NODEPRO>
+</NODEINFO>
+<MENUINFO count="3">
+<MENUITEM subid="0x0a090000" label="Call History" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x0c060000" label="Directory" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x06040000" label="Config" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+</MENUINFO>
+</DATA>
+<DATA type="MENU" id="0x02030000" searchkey="menu_directory" title="Directory" query="QUERYNOTHOLD">
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="UP" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="DOWN" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="EXIT" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Select" llabel="" action="SELECT" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<MENUINFO count="2">
+<MENUITEM subid="0x00000c0a" label="Personal Directory" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x0a110000" label="Call History" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+</MENUINFO>
+</DATA>
+<DATA type="MENU" id="0x02080000" searchkey="menu_corpdirectory" title="Directory" query="QUERYNOTHOLD">
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="UP" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="DOWN" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="EXIT" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Select" llabel="" action="SELECT" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<MENUINFO count="2">
+<MENUITEM subid="0x0c010000" label="Directory" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x0a130000" label="Call History" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+</MENUINFO>
+</DATA>
+<DATA type="STRING" id="0x00000201" searchkey="menu_login_config" title="Login" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>User Name</GS1>
+<GL>User Name</GL>
+<KEYINFO count="4">
+<SOFTKEY slabel="Delete" llabel="" action="BK" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Set" llabel="" action="DOWN" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Cancel" llabel="" action="URL" transit="0x02010000" inheri="INHERINO"/>
+<SOFTKEY slabel="OK" llabel="" action="SUBMIT" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="WIZARD">
+<ATTSET access="USER" eco="RW" value="RW" sophi="RW"/>
+<ATTSET access="ADMIN" eco="RW" value="RW" sophi="RW"/>
+<ATTSET access="SUPERVISOR" eco="RW" value="RW" sophi="RW"/>
+<PARENT id="0x02010000" inheri="INHERINO"/>
+<NEXT id="0x00000213" inheri="INHERIYES"/>
+<PREV id="0x00000000" inheri="INHERINO"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="64"/>
+<CURRENT value="ADMIN"/>
+<DEFAULT value="ADMIN"/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x00000202" searchkey="menu_corp_login_config" title="Login" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>User Name</GS1>
+<GL>User Name</GL>
+<KEYINFO count="4">
+<SOFTKEY slabel="Delete" llabel="" action="BK" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Set" llabel="" action="DOWN" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Cancel" llabel="" action="URL" transit="0x02070000" inheri="INHERINO"/>
+<SOFTKEY slabel="OK" llabel="" action="SUBMIT" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="WIZARD">
+<ATTSET access="USER" eco="RW" value="RW" sophi="RW"/>
+<ATTSET access="ADMIN" eco="RW" value="RW" sophi="RW"/>
+<ATTSET access="SUPERVISOR" eco="RW" value="RW" sophi="RW"/>
+<PARENT id="0x02070000" inheri="INHERINO"/>
+<NEXT id="0x00000213" inheri="INHERIYES"/>
+<PREV id="0x00000000" inheri="INHERINO"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="64"/>
+<CURRENT value="ADMIN"/>
+<DEFAULT value="ADMIN"/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x00000219" searchkey="menu_chk_del_favorite" title="Favorite" query="QUERYNOTHOLD" texttype="ENGLISH1">
+<GS1>Do you delete a favorite </GS1>
+<GS2>data?</GS2>
+<KEYINFO count="4">
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Back" llabel="" action="BACK" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="OK" llabel="" action="URL" transit="0x0000021b" inheri="INHERIYES"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x0000021c" searchkey="menu_login_error" title="Password" query="QUERYNOTHOLD" texttype="ENGLISH1">
+<GS1>Invalid Password</GS1>
+<KEYINFO count="4">
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="OK" llabel="" action="BACK" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="DATANAME" id="0x00000203" searchkey="menu_favoristset" title="Favorite Registration" query="QUERYNOTHOLD">
+<KEYINFO count="4">
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Back" llabel="" action="BACK" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="OK" llabel="" action="URL_P" transit="0x00000217" inheri="INHERIYES"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="RW" value="RW" sophi="RW"/>
+<ATTSET access="ADMIN" eco="RW" value="RW" sophi="RW"/>
+<ATTSET access="SUPERVISOR" eco="RW" value="RW" sophi="RW"/>
+<PARENT id="0x02010000" inheri="INHERINO"/>
+</NODEPRO>
+</NODEINFO>
+<DNAMESET count="10">
+<DATANAME select="SELECTON" defselect="SELECTON" val="0" hw="EVS" icon="96">
+<DATALABEL>&lt;Unregistration&gt;</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="1" hw="EVS" icon="96">
+<DATALABEL>&lt;Unregistration&gt;</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="2" hw="EVS" icon="96">
+<DATALABEL>&lt;Unregistration&gt;</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="3" hw="EVS" icon="96">
+<DATALABEL>&lt;Unregistration&gt;</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="4" hw="EVS" icon="96">
+<DATALABEL>&lt;Unregistration&gt;</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="5" hw="EVS" icon="96">
+<DATALABEL>&lt;Unregistration&gt;</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="6" hw="EVS" icon="96">
+<DATALABEL>&lt;Unregistration&gt;</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="7" hw="EVS" icon="96">
+<DATALABEL>&lt;Unregistration&gt;</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="8" hw="EVS" icon="96">
+<DATALABEL>&lt;Unregistration&gt;</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="9" hw="EVS" icon="96">
+<DATALABEL>&lt;Unregistration&gt;</DATALABEL>
+</DATANAME>
+</DNAMESET>
+<LABELTYPE>DEFAULT</LABELTYPE>
+<UI comp="RADIOBUTTON"/>
+<RESTRICT min="1" max="1"/>
+</DATA>
+<DATA type="SPECIAL" id="0x00000217" searchkey="menu_reg_favorite" title="" query="QUERYNOTHOLD">
+<GS2>********</GS2>
+<KEYINFO count="0">
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+</DATA>
+<DATA type="SPECIAL" id="0x0000021b" searchkey="menu_delete_favorite" title="" query="QUERYNOTHOLD">
+<GS2>********</GS2>
+<KEYINFO count="0">
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+</DATA>
+<DATA type="SPECIAL" id="0x00000213" searchkey="menu_login" title="" query="QUERYNOTHOLD">
+<GS2>********</GS2>
+<KEYINFO count="0">
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+</DATA>
+<DATA type="MENU" id="0x020b0000" searchkey="shortcut_menu" title="Shortcut Menu" query="QUERYNOTHOLD">
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="UP" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="DOWN" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Back" llabel="" action="EXIT" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="OK" llabel="" action="SELECT" transit="0x00000000" inheri="INHERIYES"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<MENUINFO count="5">
+<MENUITEM subid="0x00000a21" label="Missed Calls" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0000000000" label="Voice Mail" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x00000e04" label="Receive IM" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="G" value="G" sophi="G"/>
+<ATTSET access="ADMIN" eco="G" value="G" sophi="G"/>
+<ATTSET access="SUPERVISOR" eco="G" value="G" sophi="G"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x00001001" label="Presence" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="G" value="G" sophi="G"/>
+<ATTSET access="ADMIN" eco="G" value="G" sophi="G"/>
+<ATTSET access="SUPERVISOR" eco="G" value="G" sophi="G"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0000000000" label="Bluetooth" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="G" value="G" sophi="G"/>
+<ATTSET access="ADMIN" eco="G" value="G" sophi="G"/>
+<ATTSET access="SUPERVISOR" eco="G" value="G" sophi="G"/>
+</MENUPRO>
+</MENUITEM>
+</MENUINFO>
+</DATA>
+<DATA type="STRING" id="0x0000030b" searchkey="system_defaultfilename" title="system_defaultfilename" query="QUERYNOTHOLD" texttype="ENGLISH1">
+<KEYINFO count="0">
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="ALONE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="1" max="128"/>
+<CURRENT value="/tffs/System/Config/DefMenu.gz"/>
+<DEFAULT value="/tffs/System/Config/DefMenu.gz"/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x00000301" searchkey="terminal_necs_sip_ph_version" title="terminal_necs_sip_ph_version" query="QUERYNOTHOLD" texttype="ENGLISH1">
+<KEYINFO count="0">
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="ALONE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="1" max="128"/>
+<CURRENT value="F=1;D=47"/>
+<DEFAULT value="F=1;D=47"/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="MENU" id="0x020e0000" searchkey="menu_s_mainmenuroot" title="Menu" query="QUERYNOTHOLD">
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="UP" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="DOWN" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Back" llabel="" action="EXIT" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="OK" llabel="" action="SELECT" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<MENUINFO count="3">
+<MENUITEM subid="0x02050000" label="Setting" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x02100000" label="Tool" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x04010000" label="Maintenance" labeltype="DEFAULT" icon="0">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+</MENUINFO>
+</DATA>
+<DATA type="MENU" id="0x02100000" searchkey="menu_s_tool" title="Tool" query="QUERYNOTHOLD">
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="UP" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="DOWN" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Back" llabel="" action="URL" transit="0x02010000" inheri="INHERINO"/>
+<SOFTKEY slabel="OK" llabel="" action="SELECT" transit="0x00000000" inheri="INHERIYES"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+<PARENT id="0x020e0000" inheri="INHERINO"/>
+</NODEPRO>
+</NODEINFO>
+<MENUINFO count="2">
+<MENUITEM subid="0x02110000" label="Service" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x02120000" label="IM" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="RH" value="G" sophi="G"/>
+<ATTSET access="ADMIN" eco="RH" value="G" sophi="G"/>
+<ATTSET access="SUPERVISOR" eco="RH" value="G" sophi="G"/>
+</MENUPRO>
+</MENUITEM>
+</MENUINFO>
+</DATA>
+<DATA type="MENU" id="0x02110000" searchkey="menu_s_menu_service" title="Service" query="QUERYNOTHOLD">
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="UP" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="DOWN" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Back" llabel="" action="URL" transit="0x02190000" inheri="INHERIYES"/>
+<SOFTKEY slabel="OK" llabel="" action="SELECT" transit="0x00000000" inheri="INHERIYES"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+<PARENT id="0x02100000" inheri="INHERINO"/>
+</NODEPRO>
+</NODEINFO>
+<MENUINFO count="0">
+</MENUINFO>
+</DATA>
+<DATA type="MENU" id="0x02120000" searchkey="menu_s_im_menu" title="IM" query="QUERYNOTHOLD">
+<KEYINFO count="0">
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="RH" value="G" sophi="G"/>
+<ATTSET access="ADMIN" eco="RH" value="G" sophi="G"/>
+<ATTSET access="SUPERVISOR" eco="RH" value="G" sophi="G"/>
+<PARENT id="0x02100000" inheri="INHERINO"/>
+</NODEPRO>
+</NODEINFO>
+<MENUINFO count="0">
+</MENUINFO>
+</DATA>
+<DATA type="MENU" id="0x02130000" searchkey="menu_recep_home_url" title="Menu" query="QUERYNOTHOLD">
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="UP" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="DOWN" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Back" llabel="" action="EXIT" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="OK" llabel="" action="SELECT" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="ALONE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<MENUINFO count="4">
+<MENUITEM subid="0x02050000" label="Setting" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x0c010000" label="Directory" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x02090000" label="Service" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x04010000" label="Maintenance" labeltype="DEFAULT" icon="0">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+</MENUINFO>
+</DATA>
+<DATA type="MENU" id="0x02200000" searchkey="menu_status" title="Status" query="QUERYNOTHOLD">
+<GS1></GS1>
+<GL></GL>
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="UP" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="DOWN" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="URL" transit="0x02010000" inheri="INHERINO"/>
+<SOFTKEY slabel="Select" llabel="" action="SELECT" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<MENUINFO count="0">
+</MENUINFO>
+</DATA>
+<DATA type="MENU" id="0x02210000" searchkey="menu_corp_status" title="Status" query="QUERYNOTHOLD">
+<GS1></GS1>
+<GL></GL>
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="UP" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="DOWN" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="URL" transit="0x02070000" inheri="INHERINO"/>
+<SOFTKEY slabel="Select" llabel="" action="SELECT" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<MENUINFO count="0">
+</MENUINFO>
+</DATA>
+<DATA type="MENU" id="0x020a0000" searchkey="menu_config_status" title="Status" query="QUERYNOTHOLD">
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="UP" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="DOWN" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="BACK" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Select" llabel="" action="SELECT" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<MENUINFO count="3">
+<MENUITEM subid="0x0000030f" label="Terminal Information" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="RW" value="RW" sophi="RW"/>
+<ATTSET access="ADMIN" eco="RW" value="RW" sophi="RW"/>
+<ATTSET access="SUPERVISOR" eco="RW" value="RW" sophi="RW"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x00000304" label="Network Information" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="RW" value="RW" sophi="RW"/>
+<ATTSET access="ADMIN" eco="RW" value="RW" sophi="RW"/>
+<ATTSET access="SUPERVISOR" eco="RW" value="RW" sophi="RW"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x00000318" label="SIP Information" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="RW" value="RW" sophi="RW"/>
+<ATTSET access="ADMIN" eco="RW" value="RW" sophi="RW"/>
+<ATTSET access="SUPERVISOR" eco="RW" value="RW" sophi="RW"/>
+</MENUPRO>
+</MENUITEM>
+</MENUINFO>
+</DATA>
+<DATA type="STRING" id="0x00000302" searchkey="menu_hard_reset" title="Reboot Phone" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>Reboot Phone?</GS1>
+<GL>Reboot Phone?</GL>
+<KEYINFO count="4">
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Cancel" llabel="" action="URL" transit="0x02010000" inheri="INHERINO"/>
+<SOFTKEY slabel="OK" llabel="" action="URL" transit="0x00000320" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x00000303" searchkey="menu_corp_hard_reset" title="Reboot Phone" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>Reboot Phone?</GS1>
+<GL>Reboot Phone?</GL>
+<KEYINFO count="4">
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Cancel" llabel="" action="URL" transit="0x02070000" inheri="INHERINO"/>
+<SOFTKEY slabel="OK" llabel="" action="URL" transit="0x00000320" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x00000320" searchkey="menu_hard_reset_ok" title="Reboot Phone" query="QUERYNOTHOLD" texttype="ENGLISH1">
+<GS1>Rebooting...</GS1>
+<GL>Rebooting...</GL>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="ALONE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x00000304" searchkey="menu_info_dhcp" title="Network Information" query="QUERYNOTHOLD" texttype="ENGLISH1">
+<GS1>DHCP Mode</GS1>
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="URL" transit="0x0000032b" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="URL" transit="0x00000305" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="URL" transit="0x020a0000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x00000305" searchkey="menu_info_ip" title="Network Information" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>IP Address</GS1>
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="URL" transit="0x00000304" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="URL" transit="0x00000306" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="URL" transit="0x020a0000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="ALONE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x00000306" searchkey="menu_info_subnet" title="Network Information" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>Subnet Mask</GS1>
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="URL" transit="0x00000305" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="URL" transit="0x00000307" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="URL" transit="0x020a0000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="ALONE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x00000307" searchkey="menu_info_def_gw" title="Network Information" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>Default Gateway</GS1>
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="URL" transit="0x00000306" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="URL" transit="0x00000308" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="URL" transit="0x020a0000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="ALONE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x00000308" searchkey="menu_info_dns_pri" title="Network Information" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>Primary DNS Server</GS1>
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="URL" transit="0x00000307" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="URL" transit="0x0000032c" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="URL" transit="0x020a0000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="ALONE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x0000032c" searchkey="menu_info_dns_sec" title="Network Information" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>Secondary DNS Server</GS1>
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="URL" transit="0x00000308" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="URL" transit="0x00000309" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="URL" transit="0x020a0000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="ALONE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x00000309" searchkey="menu_info_sntp" title="Network Information" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>SNTP Server</GS1>
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="URL" transit="0x0000032c" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="URL" transit="0x0000030a" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="URL" transit="0x020a0000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="ALONE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x0000030a" searchkey="menu_info_gmt" title="Network Information" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>GMT Offset</GS1>
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="URL" transit="0x00000309" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="URL" transit="0x0000030c" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="URL" transit="0x020a0000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="ALONE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x0000030c" searchkey="menu_info_tos_sip" title="Network Information" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>Call Control QOS</GS1>
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="URL" transit="0x0000030a" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="URL" transit="0x0000030d" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="URL" transit="0x020a0000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="ALONE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x0000030d" searchkey="menu_info_tos_rtp" title="Network Information" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>Voice QOS</GS1>
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="URL" transit="0x0000030c" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="URL" transit="0x00000312" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="URL" transit="0x020a0000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="ALONE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x00000312" searchkey="menu_info_syslog_server" title="Network Information" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>Syslog Server Address</GS1>
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="URL" transit="0x0000030d" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="URL" transit="0x00000313" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="URL" transit="0x020a0000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="ALONE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x00000313" searchkey="menu_info_syslog_port" title="Network Information" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>Syslog Server Port</GS1>
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="URL" transit="0x00000312" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="URL" transit="0x00000314" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="URL" transit="0x020a0000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="ALONE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x00000314" searchkey="menu_info_bootserver_addr" title="Network Information" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>Boot Server Address</GS1>
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="URL" transit="0x00000313" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="URL" transit="0x00000322" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="URL" transit="0x020a0000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="ALONE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x00000322" searchkey="menu_info_bootserver_port" title="Network Information" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>Boot Server Port</GS1>
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="URL" transit="0x00000314" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="URL" transit="0x00000315" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="URL" transit="0x020a0000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="ALONE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x00000315" searchkey="menu_info_bootserver_protocol" title="Network Information" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>Boot Server Protocol</GS1>
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="URL" transit="0x00000322" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="URL" transit="0x00000316" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="URL" transit="0x020a0000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="ALONE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x00000316" searchkey="menu_info_lan_speed_duplex" title="Network Information" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>Speed and Duplex (LAN)</GS1>
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="URL" transit="0x00000315" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="URL" transit="0x00000317" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="URL" transit="0x020a0000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="ALONE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x00000317" searchkey="menu_info_lan_vlanid" title="Network Information" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>VLAN ID (LAN)</GS1>
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="URL" transit="0x00000316" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="URL" transit="0x0000031d" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="URL" transit="0x020a0000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="ALONE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x0000031d" searchkey="menu_info_vlan_priority" title="Network Information" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>VLAN Priority (LAN)</GS1>
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="URL" transit="0x00000317" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="URL" transit="0x00000321" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="URL" transit="0x020a0000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="ALONE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x00000321" searchkey="menu_info_pc_speed_duplex" title="Network Information" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>Speed and Duplex (PC)</GS1>
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="URL" transit="0x0000031d" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="URL" transit="0x0000031e" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="URL" transit="0x020a0000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="ALONE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x0000031e" searchkey="menu_info_home_url" title="Network Information" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>Home URL</GS1>
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="URL" transit="0x00000321" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="URL" transit="0x0000031f" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="URL" transit="0x020a0000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="ALONE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x0000031f" searchkey="menu_info_8021x_status" title="Network Information" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>802.1X Status</GS1>
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="URL" transit="0x0000031e" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="URL" transit="0x0000032a" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="URL" transit="0x020a0000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="ALONE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x0000032a" searchkey="menu_info_rtcpxr_report" title="Network Information" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>RTCP-XR Metrics Reporting</GS1>
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="URL" transit="0x0000031f" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="URL" transit="0x0000032b" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="URL" transit="0x020a0000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="ALONE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x0000032b" searchkey="menu_info_rtcpxr_collector" title="Network Information" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>RTCP-XR Collector Address</GS1>
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="URL" transit="0x0000032a" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="URL" transit="0x00000304" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="URL" transit="0x020a0000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="ALONE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x0000030e" searchkey="menu_info_hw_ver" title="Terminal Information" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>Hardware Version</GS1>
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="URL" transit="0x00000311" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="URL" transit="0x0000030f" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="URL" transit="0x020a0000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x0000030f" searchkey="menu_info_fw_ver" title="Terminal Information" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>Firmware Version</GS1>
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="URL" transit="0x0000030e" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="URL" transit="0x00000310" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="URL" transit="0x020a0000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="ALONE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x00000310" searchkey="menu_info_mac_addr" title="Terminal Information" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>MAC Address</GS1>
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="URL" transit="0x0000030f" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="URL" transit="0x00000311" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="URL" transit="0x020a0000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="ALONE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x00000311" searchkey="menu_info_term_ver" title="Terminal Information" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>Terminal File Version</GS1>
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="URL" transit="0x00000310" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="URL" transit="0x0000030e" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="URL" transit="0x020a0000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="ALONE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x00000318" searchkey="menu_info_sip_accountname" title="SIP Information" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>Account Name</GS1>
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="URL" transit="0x0000031c" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="URL" transit="0x00000319" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="URL" transit="0x020a0000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="ALONE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x00000319" searchkey="menu_info_sip_registrar" title="SIP Information" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>Current Registrar</GS1>
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="URL" transit="0x00000318" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="URL" transit="0x0000031a" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="URL" transit="0x020a0000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="ALONE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x0000031a" searchkey="menu_info_sip_outbound_proxy" title="SIP Information" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>Current Outbound Proxy</GS1>
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="URL" transit="0x00000319" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="URL" transit="0x0000031b" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="URL" transit="0x020a0000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="ALONE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x0000031b" searchkey="menu_info_sip_reg_expiry" title="SIP Information" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>Register Expiry</GS1>
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="URL" transit="0x0000031a" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="URL" transit="0x0000031c" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="URL" transit="0x020a0000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="ALONE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x0000031c" searchkey="menu_info_sip_maxcalls" title="SIP Information" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>Max Calls</GS1>
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="URL" transit="0x0000031b" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="URL" transit="0x00000318" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="URL" transit="0x020a0000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="ALONE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+</ROOT>
