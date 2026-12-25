@@ -1,0 +1,1065 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ROOT>
+<DATA type="MENU" id="0x06100000" searchkey="personal_main_menu" title="User Settings" query="QUERYNOTHOLD">
+<GS1></GS1>
+<GL></GL>
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="UP" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="DOWN" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="URL" transit="0x02010000" inheri="INHERINO"/>
+<SOFTKEY slabel="Select" llabel="" action="SELECT" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<MENUINFO count="0">
+</MENUINFO>
+</DATA>
+<DATA type="MENU" id="0x06110000" searchkey="personal_corp_main_menu" title="User Settings" query="QUERYNOTHOLD">
+<GS1></GS1>
+<GL></GL>
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="UP" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="DOWN" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="URL" transit="0x02070000" inheri="INHERINO"/>
+<SOFTKEY slabel="Select" llabel="" action="SELECT" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<MENUINFO count="0">
+</MENUINFO>
+</DATA>
+<DATA type="MENU" id="0x06010000" searchkey="personal_user_setting" title="User Settings" query="QUERYNOTHOLD">
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="UP" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="DOWN" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="BACK" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Select" llabel="" action="SELECT" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<MENUINFO count="8">
+<MENUITEM subid="0x06060000" label="Ringtone" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="ADMIN" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="SUPERVISOR" eco="RWI" value="RWI" sophi="RWI"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x06020000" label="Headset" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x00000603" label="Language" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x06050000" label="Tone Volumes" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x06030000" label="Date/Time" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x06040000" label="LCD Settings" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x00000609" label="Edit Before Dialing" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="ADMIN" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="SUPERVISOR" eco="RWI" value="RWI" sophi="RWI"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x06070000" label="Clear Settings" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>  
+</MENUINFO>
+</DATA>
+<DATA type="MENU" id="0x06070000" searchkey="personal_clear_settings" title="Clear Settings" query="QUERYNOTHOLD">
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="UP" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="DOWN" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="BACK" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Select" llabel="" action="SELECT" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+<PARENT id="0x06010000" inheri="INHERINO"/>
+</NODEPRO>
+</NODEINFO>
+<MENUINFO count="3">
+<MENUITEM subid="0x00000615" label="Clear User Settings" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x00000616" label="Clear Personal Directory" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x00000617" label="Clear Call History" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+</MENUINFO>
+</DATA>
+<DATA type="STRING" id="0x00000615" searchkey="personal_clear_us_prompt" title="Clear User Settings" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>Clear User Settings?</GS1>
+<GS2></GS2>
+<KEYINFO count="4">
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Cancel" llabel="" action="BACK" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="OK" llabel="" action="URL" transit="0x00000618" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+<PARENT id="0x06070000" inheri="INHERINO"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x00000616" searchkey="personal_clear_pd_prompt" title="Clear Personal Directory" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>Clear Personal Directory And </GS1>
+<GS2>Speed Dial Entries?</GS2>
+<KEYINFO count="4">
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Cancel" llabel="" action="BACK" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="OK" llabel="" action="URL" transit="0x00000619" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+<PARENT id="0x06070000" inheri="INHERINO"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>  
+<DATA type="STRING" id="0x00000617" searchkey="personal_clear_ch_prompt" title="Clear Call History" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>Clear Call History Entries?</GS1>
+<GS2></GS2>
+<KEYINFO count="4">
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Cancel" llabel="" action="BACK" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="OK" llabel="" action="URL" transit="0x0000061a" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+<PARENT id="0x06070000" inheri="INHERINO"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>  
+<DATA type="STRING" id="0x00000618" searchkey="personal_clear_user_settings" title="Clear User Settings" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>User Settings Cleared.</GS1>
+<GS2></GS2>
+<KEYINFO count="4">
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="OK" llabel="" action="URL" transit="0x06070000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+<PARENT id="0x06070000" inheri="INHERINO"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x00000619" searchkey="personal_clear_personal_dir" title="Clear Personal Directory" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>Personal Directory And Speed Dial </GS1>
+<GS2>Entries Cleared.</GS2>
+<KEYINFO count="4">
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="OK" llabel="" action="URL" transit="0x06070000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+<PARENT id="0x06070000" inheri="INHERINO"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x0000061a" searchkey="personal_clear_call_history" title="Clear Call History" query="QUERYHOLD" texttype="ENGLISH1">
+<GS1>Call History Entries Cleared.</GS1>
+<GS2></GS2>
+<KEYINFO count="4">
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="OK" llabel="" action="URL" transit="0x06070000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+<PARENT id="0x06070000" inheri="INHERINO"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="0"/>
+<CURRENT value=""/>
+<DEFAULT value=""/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="MENU" id="0x06040000" searchkey="personal_lcd_settings" title="LCD Settings" query="QUERYNOTHOLD">
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="UP" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="DOWN" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="BACK" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Select" llabel="" action="SELECT" transit="0x00000000" inheri="INHERIYES"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+<PARENT id="0x06010000" inheri="INHERINO"/>
+</NODEPRO>
+</NODEINFO>
+<MENUINFO count="3">
+<MENUITEM subid="0x00000606" label="LCD Contrast" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="ADMIN" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="SUPERVISOR" eco="RWI" value="RWI" sophi="RWI"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x00000608" label="LCD Backlight Timeout" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="RWI" sophi="RWI"/>
+<ATTSET access="ADMIN" eco="R" value="RWI" sophi="RWI"/>
+<ATTSET access="SUPERVISOR" eco="R" value="RWI" sophi="RWI"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x0000060a" label="LCD Inverted Title Bar" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</MENUPRO>
+</MENUITEM>
+</MENUINFO>
+</DATA>
+<DATA type="MENU" id="0x06020000" searchkey="personal_headset_settings" title="Headset" query="QUERYNOTHOLD">
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="UP" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="DOWN" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="BACK" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Select" llabel="" action="SELECT" transit="0x00000000" inheri="INHERIYES"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+<PARENT id="0x06010000" inheri="INHERINO"/>
+</NODEPRO>
+</NODEINFO>
+<MENUINFO count="2">
+<MENUITEM subid="0x00000601" label="Enable/Disable" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="ADMIN" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="SUPERVISOR" eco="RWI" value="RWI" sophi="RWI"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x00000602" label="Ringing" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="ADMIN" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="SUPERVISOR" eco="RWI" value="RWI" sophi="RWI"/>
+</MENUPRO>
+</MENUITEM>
+</MENUINFO>
+</DATA>
+<DATA type="DATANAME" id="0x00000601" searchkey="personal_headset_mode" title="Headset" query="QUERYHOLD">
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="UP" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="DOWN" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Cancel" llabel="" action="BACK" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="OK" llabel="" action="URL_P" transit="0x06020000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="RWI" sophi="RWI"/>
+<ATTSET access="ADMIN" eco="R" value="RWI" sophi="RWI"/>
+<ATTSET access="SUPERVISOR" eco="R" value="RWI" sophi="RWI"/>
+<PARENT id="0x06020000" inheri="INHERINO"/>
+</NODEPRO>
+</NODEINFO>
+<DNAMESET count="2">
+<DATANAME select="SELECTON" defselect="SELECTON" val="0" hw="EVS" icon="96">
+<DATALABEL>Disable</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="1" hw="EVS" icon="96">
+<DATALABEL>Enable</DATALABEL>
+</DATANAME>
+</DNAMESET>
+<LABELTYPE>DEFAULT</LABELTYPE>
+<UI comp="RADIOBUTTON"/>
+<RESTRICT min="1" max="1"/>
+</DATA>
+<DATA type="DATANAME" id="0x00000602" searchkey="personal_headset_ringing" title="Headset Ringing" query="QUERYHOLD">
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="UP" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="DOWN" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Cancel" llabel="" action="BACK" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="OK" llabel="" action="URL_P" transit="0x06020000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="RWI" sophi="RWI"/>
+<ATTSET access="ADMIN" eco="R" value="RWI" sophi="RWI"/>
+<ATTSET access="SUPERVISOR" eco="R" value="RWI" sophi="RWI"/>
+<PARENT id="0x06020000" inheri="INHERINO"/>
+</NODEPRO>
+</NODEINFO>
+<DNAMESET count="3">
+<DATANAME select="SELECTON" defselect="SELECTON" val="0" hw="EVS" icon="96">
+<DATALABEL>Phone</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="1" hw="EVS" icon="96">
+<DATALABEL>Headset</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="2" hw="EVS" icon="96">
+<DATALABEL>Phone and Headset</DATALABEL>
+</DATANAME>
+</DNAMESET>
+<LABELTYPE>DEFAULT</LABELTYPE>
+<UI comp="RADIOBUTTON"/>
+<RESTRICT min="1" max="1"/>
+</DATA>
+<DATA type="DATANAME" id="0x00000603" searchkey="personal_language_menu" title="Language" query="QUERYHOLD">
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="UP" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="DOWN" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Cancel" llabel="" action="URL" transit="0x06010000" inheri="INHERINO"/>
+<SOFTKEY slabel="OK" llabel="" action="URL_P" transit="0x00000607" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="ADMIN" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="SUPERVISOR" eco="RWI" value="RWI" sophi="RWI"/>
+<PARENT id="0x06010000" inheri="INHERINO"/>
+</NODEPRO>
+</NODEINFO>
+<DNAMESET count="10">
+<DATANAME select="SELECTON" defselect="SELECTON" val="0" hw="EVS" icon="96">
+<DATALABEL>English US</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="1" hw="EVS" icon="96">
+<DATALABEL>English UK</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="2" hw="EVS" icon="96">
+<DATALABEL>Italian</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="3" hw="EVS" icon="96">
+<DATALABEL>French</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="4" hw="EVS" icon="96">
+<DATALABEL>German</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="5" hw="EVS" icon="96">
+<DATALABEL>Japanese</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="6" hw="EVS" icon="96">
+<DATALABEL>Dutch</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="7" hw="EVS" icon="96">
+<DATALABEL>Cantonese</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="8" hw="EVS" icon="96">
+<DATALABEL>Mandarin</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="9" hw="EVS" icon="96">
+<DATALABEL>Hindi</DATALABEL>
+</DATANAME>
+</DNAMESET>
+<LABELTYPE>DEFAULT</LABELTYPE>
+<UI comp="RADIOBUTTON"/>
+<RESTRICT min="1" max="1"/>
+</DATA>
+<DATA type="MENU" id="0x06030000" searchkey="personal_date_time" title="Date/Time" query="QUERYNOTHOLD">
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="UP" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="DOWN" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="BACK" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Select" llabel="" action="SELECT" transit="0x00000000" inheri="INHERIYES"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+<PARENT id="0x06010000" inheri="INHERINO"/>
+</NODEPRO>
+</NODEINFO>
+<MENUINFO count="2">
+<MENUITEM subid="0x00000604" label="Date Format" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="ADMIN" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="SUPERVISOR" eco="RWI" value="RWI" sophi="RWI"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x00000605" label="Time Format" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="ADMIN" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="SUPERVISOR" eco="RWI" value="RWI" sophi="RWI"/>
+</MENUPRO>
+</MENUITEM>
+</MENUINFO>
+</DATA>
+<DATA type="DATANAME" id="0x00000604" searchkey="personal_date_format" title="Date Format" query="QUERYHOLD">
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="UP" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="DOWN" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Cancel" llabel="" action="BACK" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="OK" llabel="" action="URL_P" transit="0x06030000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="ADMIN" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="SUPERVISOR" eco="RWI" value="RWI" sophi="RWI"/>
+<PARENT id="0x06030000" inheri="INHERINO"/>
+</NODEPRO>
+</NODEINFO>
+<DNAMESET count="7">
+<DATANAME select="SELECTON" defselect="SELECTON" val="1" hw="EVS" icon="96">
+<DATALABEL>Mon, Jan 1</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="2" hw="EVS" icon="96">
+<DATALABEL>Mon, 1 Jan</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="3" hw="EVS" icon="96">
+<DATALABEL>Jan 1, Mon</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="4" hw="EVS" icon="96">
+<DATALABEL>1 Jan, Mon</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="5" hw="EVS" icon="96">
+<DATALABEL>YYYY/MM/DD</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="6" hw="EVS" icon="96">
+<DATALABEL>MM/DD/YYYY</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="7" hw="EVS" icon="96">
+<DATALABEL>DD/MM/YYYY</DATALABEL>
+</DATANAME>
+</DNAMESET>
+<LABELTYPE>DEFAULT</LABELTYPE>
+<UI comp="RADIOBUTTON"/>
+<RESTRICT min="1" max="1"/>
+</DATA>
+<DATA type="DATANAME" id="0x00000605" searchkey="personal_time_format" title="Time Format" query="QUERYHOLD">
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="UP" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="DOWN" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Cancel" llabel="" action="BACK" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="OK" llabel="" action="URL_P" transit="0x06030000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="ADMIN" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="SUPERVISOR" eco="RWI" value="RWI" sophi="RWI"/>
+<PARENT id="0x06030000" inheri="INHERINO"/>
+</NODEPRO>
+</NODEINFO>
+<DNAMESET count="2">
+<DATANAME select="SELECTON" defselect="SELECTON" val="1" hw="EVS" icon="96">
+<DATALABEL>12 Hour</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="2" hw="EVS" icon="96">
+<DATALABEL>24 Hour</DATALABEL>
+</DATANAME>
+</DNAMESET>
+<LABELTYPE>DEFAULT</LABELTYPE>
+<UI comp="RADIOBUTTON"/>
+<RESTRICT min="1" max="1"/>
+</DATA>
+<DATA type="UNSIGNED" id="0x00000606" searchkey="personal_lcd_contrast" title="LCD Contrast" query="QUERYHOLD">
+<GS1>Range: 0(Low) to 7(High):</GS1>
+<KEYINFO count="4">
+<SOFTKEY slabel="-" llabel="" action="URL" transit="0x00000606" inheri="INHERINO"/>
+<SOFTKEY slabel="+" llabel="" action="URL" transit="0x00000606" inheri="INHERINO"/>
+<SOFTKEY slabel="Cancel" llabel="" action="URL" transit="0x06040000" inheri="INHERINO"/>
+<SOFTKEY slabel="OK" llabel="" action="URL" transit="0x06040000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="TERMINAL" form="TREE">
+<ATTSET access="USER" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="ADMIN" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="SUPERVISOR" eco="RWI" value="RWI" sophi="RWI"/>
+<PARENT id="0x06040000" inheri="INHERINO"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="7" inttype="NON"/>
+<CURRENT value="4"/>
+<DEFAULT value="4"/>
+<UI numtype="DEC"/>
+</DATA>
+<DATA type="MENU" id="0x06060000" searchkey="personal_ringtones" title="Ringtone" query="QUERYNOTHOLD">
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="UP" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="DOWN" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="BACK" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Select" llabel="" action="SELECT" transit="0x00000000" inheri="INHERIYES"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+<PARENT id="0x06010000" inheri="INHERINO"/>
+</NODEPRO>
+</NODEINFO>
+<MENUINFO count="2">
+<MENUITEM subid="0x0000060e" label="Internal Ringtone" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="ADMIN" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="SUPERVISOR" eco="RWI" value="RWI" sophi="RWI"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x0000060f" label="External Ringtone" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="ADMIN" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="SUPERVISOR" eco="RWI" value="RWI" sophi="RWI"/>
+</MENUPRO>
+</MENUITEM>
+</MENUINFO>
+</DATA>
+<DATA type="DATANAME" id="0x0000060e" searchkey="personal_internal_ringtone" title="Internal Ringtone" query="QUERYHOLD">
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="UP" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="DOWN" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Cancel" llabel="" action="URL" transit="0x06060000" inheri="INHERINO"/>
+<SOFTKEY slabel="OK" llabel="" action="URL_P" transit="0x00000610" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="ADMIN" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="SUPERVISOR" eco="RWI" value="RWI" sophi="RWI"/>
+<PARENT id="0x06010000" inheri="INHERINO"/>
+</NODEPRO>
+</NODEINFO>
+<DNAMESET count="17">
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="0" hw="EVS" icon="96">
+<DATALABEL>Ringer 1</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="1" hw="EVS" icon="96">
+<DATALABEL>Ringer 2</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="2" hw="EVS" icon="96">
+<DATALABEL>Ringer 3</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="3" hw="EVS" icon="96">
+<DATALABEL>Ringer 4</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="4" hw="EVS" icon="96">
+<DATALABEL>Ringer 5</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="5" hw="EVS" icon="96">
+<DATALABEL>Ringer 6</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="6" hw="EVS" icon="96">
+<DATALABEL>Ringer 7</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="7" hw="EVS" icon="96">
+<DATALABEL>Ringer 8</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="8" hw="EVS" icon="96">
+<DATALABEL>Ringer 9</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="9" hw="EVS" icon="96">
+<DATALABEL>Ringer 10</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="10" hw="EVS" icon="96">
+<DATALABEL>Ringer 11</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="11" hw="EVS" icon="96">
+<DATALABEL>Ringer 12</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="12" hw="EVS" icon="96">
+<DATALABEL>Ringer 13</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="13" hw="EVS" icon="96">
+<DATALABEL>Ringer 14</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="14" hw="EVS" icon="96">
+<DATALABEL>Ringer 15</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="15" hw="EVS" icon="96">
+<DATALABEL>Ringer 16</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTON" defselect="SELECTON" val="16" hw="EVS" icon="96">
+<DATALABEL>Default</DATALABEL>
+</DATANAME>
+</DNAMESET>
+<LABELTYPE>DEFAULT</LABELTYPE>
+<UI comp="RADIOBUTTON"/>
+<RESTRICT min="1" max="1"/>
+</DATA>
+<DATA type="DATANAME" id="0x0000060f" searchkey="personal_external_ringtone" title="External Ringtone" query="QUERYHOLD">
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="UP" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="DOWN" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Cancel" llabel="" action="URL" transit="0x06060000" inheri="INHERINO"/>
+<SOFTKEY slabel="OK" llabel="" action="URL_P" transit="0x00000611" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="ADMIN" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="SUPERVISOR" eco="RWI" value="RWI" sophi="RWI"/>
+<PARENT id="0x06010000" inheri="INHERINO"/>
+</NODEPRO>
+</NODEINFO>
+<DNAMESET count="17">
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="0" hw="EVS" icon="96">
+<DATALABEL>Ringer 1</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="1" hw="EVS" icon="96">
+<DATALABEL>Ringer 2</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="2" hw="EVS" icon="96">
+<DATALABEL>Ringer 3</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="3" hw="EVS" icon="96">
+<DATALABEL>Ringer 4</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="4" hw="EVS" icon="96">
+<DATALABEL>Ringer 5</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="5" hw="EVS" icon="96">
+<DATALABEL>Ringer 6</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="6" hw="EVS" icon="96">
+<DATALABEL>Ringer 7</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="7" hw="EVS" icon="96">
+<DATALABEL>Ringer 8</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="8" hw="EVS" icon="96">
+<DATALABEL>Ringer 9</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="9" hw="EVS" icon="96">
+<DATALABEL>Ringer 10</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="10" hw="EVS" icon="96">
+<DATALABEL>Ringer 11</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="11" hw="EVS" icon="96">
+<DATALABEL>Ringer 12</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="12" hw="EVS" icon="96">
+<DATALABEL>Ringer 13</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="13" hw="EVS" icon="96">
+<DATALABEL>Ringer 14</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="14" hw="EVS" icon="96">
+<DATALABEL>Ringer 15</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="15" hw="EVS" icon="96">
+<DATALABEL>Ringer 16</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTON" defselect="SELECTON" val="17" hw="EVS" icon="96">
+<DATALABEL>Default</DATALABEL>
+</DATANAME>
+</DNAMESET>
+<LABELTYPE>DEFAULT</LABELTYPE>
+<UI comp="RADIOBUTTON"/>
+<RESTRICT min="1" max="1"/>
+</DATA>
+<DATA type="STRING" id="0x00000610" searchkey="personal_internal_ring_value" title="Internal Ringtone" query="QUERYHOLD" texttype="ENGLISH1">
+<KEYINFO count="4">
+<SOFTKEY slabel="Delete" llabel="" action="BK" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Cancel" llabel="" action="BACK" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="OK" llabel="" action="SUBMIT" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="RWHI" value="RWHI" sophi="RWHI"/>
+<ATTSET access="ADMIN" eco="RWHI" value="RWHI" sophi="RWHI"/>
+<ATTSET access="SUPERVISOR" eco="RWHI" value="RWHI" sophi="RWHI"/>
+<PARENT id="0x06060000" inheri="INHERINO"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="63"/>
+<CURRENT value="internal.wav"/>
+<DEFAULT value="internal.wav"/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x00000611" searchkey="personal_external_ring_value" title="External Ringtone" query="QUERYHOLD" texttype="ENGLISH1">
+<KEYINFO count="4">
+<SOFTKEY slabel="Delete" llabel="" action="BK" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Cancel" llabel="" action="BACK" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="OK" llabel="" action="SUBMIT" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="RWHI" value="RWHI" sophi="RWHI"/>
+<ATTSET access="ADMIN" eco="RWHI" value="RWHI" sophi="RWHI"/>
+<ATTSET access="SUPERVISOR" eco="RWHI" value="RWHI" sophi="RWHI"/>
+<PARENT id="0x06060000" inheri="INHERINO"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="63"/>
+<CURRENT value="external.wav"/>
+<DEFAULT value="external.wav"/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x00000607" searchkey="personal_language_value" title="Personal Language" query="QUERYHOLD" texttype="ENGLISH1">
+<KEYINFO count="4">
+<SOFTKEY slabel="Delete" llabel="" action="BK" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Cancel" llabel="" action="BACK" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="OK" llabel="" action="SUBMIT" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="RWHI" value="RWHI" sophi="RWHI"/>
+<ATTSET access="ADMIN" eco="RWHI" value="RWHI" sophi="RWHI"/>
+<ATTSET access="SUPERVISOR" eco="RWHI" value="RWHI" sophi="RWHI"/>
+<PARENT id="0x00000603" inheri="INHERINO"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="63"/>
+<CURRENT value="en_US"/>
+<DEFAULT value="en_US"/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="STRING" id="0x00000701" searchkey="terminal_necs_sip_ph_version" title="terminal_necs_sip_ph_version" query="QUERYNOTHOLD" texttype="HIRA">
+<KEYINFO count="0">
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="ALONE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="1" max="128"/>
+<CURRENT value="F=1;D=70"/>
+<DEFAULT value="F=1;D=70"/>
+<UI passwdflag="0"/>
+</DATA>
+<DATA type="UNSIGNED" id="0x00000608" searchkey="personal_lcd_backlight_timeout" title="LCD Backlight Timeout" query="QUERYHOLD">
+<GS1>0 (None) to 255 seconds</GS1>
+<KEYINFO count="4">
+<SOFTKEY slabel="Delete" llabel="" action="BK" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Cancel" llabel="" action="BACK" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="OK" llabel="" action="SUBMIT" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="RWI" sophi="RWI"/>
+<ATTSET access="ADMIN" eco="R" value="RWI" sophi="RWI"/>
+<ATTSET access="SUPERVISOR" eco="R" value="RWI" sophi="RWI"/>
+<PARENT id="0x06040000" inheri="INHERINO"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="255" inttype="NON"/>
+<CURRENT value="10"/>
+<DEFAULT value="10"/>
+<UI numtype="DEC"/>
+</DATA>
+<DATA type="DATANAME" id="0x00000609" searchkey="personal_edit_before_dial" title="Edit Before Dialing" query="QUERYHOLD">
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="UP" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="DOWN" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Cancel" llabel="" action="BACK" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="OK" llabel="" action="URL_P" transit="0x06010000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="ADMIN" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="SUPERVISOR" eco="RWI" value="RWI" sophi="RWI"/>
+<PARENT id="0x06010000" inheri="INHERINO"/>
+</NODEPRO>
+</NODEINFO>
+<DNAMESET count="2">
+<DATANAME select="SELECTON" defselect="SELECTON" val="0" hw="EVS" icon="96">
+<DATALABEL>Disable</DATALABEL>
+</DATANAME>
+<DATANAME select="SELECTOFF" defselect="SELECTOFF" val="1" hw="EVS" icon="96">
+<DATALABEL>Enable</DATALABEL>
+</DATANAME>
+</DNAMESET>
+<LABELTYPE>DEFAULT</LABELTYPE>
+<UI comp="RADIOBUTTON"/>
+<RESTRICT min="1" max="1"/>
+</DATA>
+<DATA type="UNSIGNED" id="0x0000060b" searchkey="personal_edit_before_dial_menu" title="Show Edit Before Dial Option" query="QUERYHOLD">
+<KEYINFO count="0">
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="ADMIN" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="SUPERVISOR" eco="RWI" value="RWI" sophi="RWI"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="1" inttype="NON"/>
+<CURRENT value="0"/>
+<DEFAULT value="0"/>
+<UI numtype="DEC"/>
+</DATA>
+<DATA type="UNSIGNED" id="0x0000060a" searchkey="personal_lcd_inverted_title_bar" title="LCD Inverted Title Bar" query="QUERYHOLD">
+<KEYINFO count="0">
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="ADMIN" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="SUPERVISOR" eco="RWI" value="RWI" sophi="RWI"/>
+<PARENT id="0x06040000" inheri="INHERINO"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="1" inttype="NON"/>
+<CURRENT value="0"/>
+<DEFAULT value="0"/>
+<UI numtype="DEC"/>
+</DATA>
+<DATA type="MENU" id="0x06050000" searchkey="personal_tone_volumes" title="Tone Volumes" query="QUERYNOTHOLD">
+<KEYINFO count="4">
+<SOFTKEY slabel="_up" llabel="" action="UP" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="_down" llabel="" action="DOWN" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Exit" llabel="" action="BACK" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Select" llabel="" action="SELECT" transit="0x00000000" inheri="INHERIYES"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="R" sophi="R"/>
+<ATTSET access="ADMIN" eco="R" value="R" sophi="R"/>
+<ATTSET access="SUPERVISOR" eco="R" value="R" sophi="R"/>
+<PARENT id="0x06010000" inheri="INHERINO"/>
+</NODEPRO>
+</NODEINFO>
+<MENUINFO count="2">
+<MENUITEM subid="0x0000060c" label="Call Waiting Volume" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="ADMIN" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="SUPERVISOR" eco="RWI" value="RWI" sophi="RWI"/>
+</MENUPRO>
+</MENUITEM>
+<MENUITEM subid="0x0000060d" label="Hold Reminder Volume" labeltype="DEFAULT" icon="96">
+<MENUPRO accesstype="BOTH">
+<ATTSET access="USER" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="ADMIN" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="SUPERVISOR" eco="RWI" value="RWI" sophi="RWI"/>
+</MENUPRO>
+</MENUITEM>
+</MENUINFO>
+</DATA>
+<DATA type="UNSIGNED" id="0x0000060c" searchkey="personal_call_waiting_volume" title="Call Waiting Volume" query="QUERYHOLD">
+<GS1>0 (Off) to 19</GS1>
+<KEYINFO count="4">
+<SOFTKEY slabel="Delete" llabel="" action="BK" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Cancel" llabel="" action="BACK" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="OK" llabel="" action="SUBMIT" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="RWI" sophi="RWI"/>
+<ATTSET access="ADMIN" eco="R" value="RWI" sophi="RWI"/>
+<ATTSET access="SUPERVISOR" eco="R" value="RWI" sophi="RWI"/>
+<PARENT id="0x06050000" inheri="INHERINO"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="19" inttype="NON"/>
+<CURRENT value="19"/>
+<DEFAULT value="19"/>
+<UI numtype="DEC"/>
+</DATA>
+<DATA type="UNSIGNED" id="0x0000060d" searchkey="personal_hold_reminder_volume" title="Hold Reminder Volume" query="QUERYHOLD">
+<GS1>0 (Off) to 19</GS1>
+<KEYINFO count="4">
+<SOFTKEY slabel="Delete" llabel="" action="BK" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="" llabel="" action="NON" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="Cancel" llabel="" action="BACK" transit="0x00000000" inheri="INHERINO"/>
+<SOFTKEY slabel="OK" llabel="" action="SUBMIT" transit="0x00000000" inheri="INHERINO"/>
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="R" value="RWI" sophi="RWI"/>
+<ATTSET access="ADMIN" eco="R" value="RWI" sophi="RWI"/>
+<ATTSET access="SUPERVISOR" eco="R" value="RWI" sophi="RWI"/>
+<PARENT id="0x06050000" inheri="INHERINO"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="0" max="19" inttype="NON"/>
+<CURRENT value="19"/>
+<DEFAULT value="19"/>
+<UI numtype="DEC"/>
+</DATA>
+<DATA type="UNSIGNED" id="0x0000061b" searchkey="personal_ring_volume" title="Personal Ring Volume" query="QUERYHOLD">
+<KEYINFO count="0">
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="ADMIN" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="SUPERVISOR" eco="RWI" value="RWI" sophi="RWI"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="1" max="19" inttype="NON"/>
+<CURRENT value="9"/>
+<DEFAULT value="9"/>
+<UI numtype="DEC"/>
+</DATA>
+<DATA type="UNSIGNED" id="0x0000061c" searchkey="personal_speaker_volume" title="Personal Speaker Volume" query="QUERYHOLD">
+<KEYINFO count="0">
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="ADMIN" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="SUPERVISOR" eco="RWI" value="RWI" sophi="RWI"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="1" max="19" inttype="NON"/>
+<CURRENT value="14"/>
+<DEFAULT value="14"/>
+<UI numtype="DEC"/>
+</DATA>
+<DATA type="UNSIGNED" id="0x0000061d" searchkey="personal_handset_volume" title="Personal Handset Volume" query="QUERYHOLD">
+<KEYINFO count="0">
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="ADMIN" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="SUPERVISOR" eco="RWI" value="RWI" sophi="RWI"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="1" max="19" inttype="NON"/>
+<CURRENT value="12"/>
+<DEFAULT value="12"/>
+<UI numtype="DEC"/>
+</DATA>
+<DATA type="UNSIGNED" id="0x0000061e" searchkey="personal_headset_volume" title="Personal Headset Volume" query="QUERYHOLD">
+<KEYINFO count="0">
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="ADMIN" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="SUPERVISOR" eco="RWI" value="RWI" sophi="RWI"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="1" max="19" inttype="NON"/>
+<CURRENT value="12"/>
+<DEFAULT value="12"/>
+<UI numtype="DEC"/>
+</DATA>
+<DATA type="UNSIGNED" id="0x0000061f" searchkey="personal_soft_ring_volume" title="Personal Soft Ring Volume" query="QUERYHOLD">
+<KEYINFO count="0">
+</KEYINFO>
+<NODEINFO count="1">
+<NODEPRO accesstype="BOTH" form="TREE">
+<ATTSET access="USER" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="ADMIN" eco="RWI" value="RWI" sophi="RWI"/>
+<ATTSET access="SUPERVISOR" eco="RWI" value="RWI" sophi="RWI"/>
+</NODEPRO>
+</NODEINFO>
+<RESTRICT min="1" max="19" inttype="NON"/>
+<CURRENT value="6"/>
+<DEFAULT value="6"/>
+<UI numtype="DEC"/>
+</DATA>
+</ROOT>
